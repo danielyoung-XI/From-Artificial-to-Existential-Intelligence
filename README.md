@@ -2,7 +2,7 @@
 
 Materials of the research programme on alignment by stake (D. L. Young).
 
-Archived on Zenodo: release v1.0-companion, DOI [10.5281/zenodo.24663819](https://doi.org/10.5281/zenodo.24663819) (all versions: [10.5281/zenodo.24663818](https://doi.org/10.5281/zenodo.24663818)).
+Archived on Zenodo: release v1.0-companion, DOI [10.5281/zenodo.24663819](https://doi.org/10.5281/zenodo.24663819) (all versions: [10.5281/zenodo.24663818](https://doi.org/10.5281/zenodo.24663818)). Weights (LoRA adapters and the shared initialization): DOI [10.5281/zenodo.24664487](https://doi.org/10.5281/zenodo.24664487).
 
 - **`phase1/`** — the released artifacts for the technical report *What retains
   refusal? Pre-registered tests of a verifier-replenished energy ledger against

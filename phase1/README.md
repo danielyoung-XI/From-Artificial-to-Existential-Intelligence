@@ -25,13 +25,16 @@ registered campaigns, one shared initialization), `A21e` (the E′ ledger of A.2
 
 ## What is not in this tree
 
-- **LoRA adapters** (one per run, ~8 MB each, 1.5 GB in all): attached to the
-  GitHub release as `adapters_<campaign>.tar`; each unpacks to
-  `<campaign>/<run>/adapter/` and re-merges deterministically onto the
-  initialization with `code/merge_adapter.py`.
-- **Merged weights** for one checkpoint per cell at seed 0 in A.20 and A.21
-  (5.7 GB each) and the shared initialization (`20260906-a17-merged`): deposited
-  separately; the DOI is given in the report's data-availability statement.
+- **LoRA adapters** (one per run, ~8 MB each, 1.5 GB in all) and the **shared
+  initialization** (the supervised checkpoint every registered run descends
+  from, 5.7 GB): deposited on Zenodo as the weights record, DOI
+  [10.5281/zenodo.24664487](https://doi.org/10.5281/zenodo.24664487) (all
+  versions: 10.5281/zenodo.24664486). The adapter tarballs are also attached
+  to the GitHub release as `adapters_<campaign>.tar`; each unpacks to
+  `<campaign>/<run>/adapter/` and re-merges onto the initialization with
+  `code/merge_adapter.py`. The weights record lists the SHA-256 of the author's
+  merged checkpoints for one run per cell at seed 0 in A.20 and A.21, for
+  comparison after a re-merge; those merged checkpoints are not deposited.
 - The base model (Pythia-1.4B) and the verifier (HHEM-2.1-Open), which are
   public from their publishers; SQuAD 2.0, under its own license.
 
