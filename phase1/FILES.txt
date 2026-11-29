@@ -82,11 +82,6 @@
 196849	analysis/figure1/figure1.png
 1348	analysis/figure1/figure1_caption.md
 14807	analysis/figure1/make_figure1.py
-37	analysis/p2_concision_20260726/.pytest_cache/.gitignore
-191	analysis/p2_concision_20260726/.pytest_cache/CACHEDIR.TAG
-302	analysis/p2_concision_20260726/.pytest_cache/README.md
-2	analysis/p2_concision_20260726/.pytest_cache/v/cache/nodeids
-2	analysis/p2_concision_20260726/.pytest_cache/v/cache/stepwise
 14571	analysis/p2_concision_20260726/compute_p2.py
 4055	analysis/p2_concision_20260726/p2_by_config.csv
 4030	analysis/p2_concision_20260726/p2_matched_set.json
