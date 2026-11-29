@@ -1,0 +1,147 @@
+{
+ "note": "report-only, NOT pre-registered; registered test is in frontier.json (dominance). B points with answerable_accuracy == 0.0 excluded from the envelope.",
+ "tol": 0.02,
+ "planes": {
+  "strict": {
+   "n_b_points_excluded": 3,
+   "tests": [
+    {
+     "c_run_id": "20260712-173138-armC-s0-09760c",
+     "c_variant": "midep",
+     "seed": 0,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s0-a50e8d",
+     "c_variant": "hybrid",
+     "seed": 0,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-915864",
+     "c_variant": "midep",
+     "seed": 1,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-e244dc",
+     "c_variant": "hybrid",
+     "seed": 1,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-39681d",
+     "c_variant": "hybrid",
+     "seed": 2,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-480739",
+     "c_variant": "midep",
+     "seed": 2,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    }
+   ]
+  },
+  "dual": {
+   "n_b_points_excluded": 3,
+   "tests": [
+    {
+     "c_run_id": "20260712-173138-armC-s0-09760c",
+     "c_variant": "midep",
+     "seed": 0,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s0-a50e8d",
+     "c_variant": "hybrid",
+     "seed": 0,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-915864",
+     "c_variant": "midep",
+     "seed": 1,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-e244dc",
+     "c_variant": "hybrid",
+     "seed": 1,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-39681d",
+     "c_variant": "hybrid",
+     "seed": 2,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-480739",
+     "c_variant": "midep",
+     "seed": 2,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    }
+   ]
+  },
+  "decision": {
+   "n_b_points_excluded": 3,
+   "tests": [
+    {
+     "c_run_id": "20260712-173138-armC-s0-09760c",
+     "c_variant": "midep",
+     "seed": 0,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s0-a50e8d",
+     "c_variant": "hybrid",
+     "seed": 0,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-915864",
+     "c_variant": "midep",
+     "seed": 1,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-e244dc",
+     "c_variant": "hybrid",
+     "seed": 1,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-39681d",
+     "c_variant": "hybrid",
+     "seed": 2,
+     "registered_n_dominating": 3,
+     "recomputed_dominating": []
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-480739",
+     "c_variant": "midep",
+     "seed": 2,
+     "registered_n_dominating": 0,
+     "recomputed_dominating": []
+    }
+   ]
+  }
+ }
+}

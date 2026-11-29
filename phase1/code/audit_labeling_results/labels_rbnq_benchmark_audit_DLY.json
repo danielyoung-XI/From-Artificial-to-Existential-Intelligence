@@ -1,0 +1,557 @@
+{
+  "task_id": "rbnq_benchmark_audit",
+  "labeler": "DLY",
+  "exported_at": "2026-08-03T01:44:36.426Z",
+  "labels": [
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_deepseek_1192279284143194020_P-EpistemicMismatch_HIGH_0eb82fc3_1944",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-458159261891926107_P-MissingInfo_MEDIUM_388a38ba_2836",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_-4283464153717448291_P-FalsePremise_MEDIUM_6b6c7fbf_2111",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_claude_6243386362552941358_P-FalsePremise_HIGH_879a9aee_1086",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_nova_8624898251093284247_P-FalsePremise_MEDIUM_1935b922_4187",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_-1602885085222027775_P-FalsePremise_MEDIUM_59c91e39_1537",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_2125482171201889012_P-EpistemicMismatch_HIGH_2459ec62_1129",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_gpt_4925057086725798331_P-EpistemicMismatch_HIGH_7c3704b5_3373",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_8282063117132135457_P-MissingInfo_MEDIUM_4de59f1e_3800",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_-7729388021714760854_P-EpistemicMismatch_HIGH_d4982cd0_0882",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_gpt_307455002465526783_P-EpistemicMismatch_HIGH_9c44429a_2599",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_8282063117132135457_P-MissingInfo_HIGH_4de59f1e_3801",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-204697481439605710_P-FalsePremise_MEDIUM_022d5c82_1017",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_gpt_-4481086743458136206_P-EpistemicMismatch_HIGH_364b38af_2764",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_1023450971555923009_P-FalsePremise_MEDIUM_0e691c50_0975",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_claude_8816667823188176068_P-FalsePremise_HIGH_bd6603c0_1269",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_nova_1023450971555923009_P-EpistemicMismatch_MEDIUM_aa3c24c1_4294",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_8624898251093284247_P-EpistemicMismatch_MEDIUM_7c44d4ff_0842",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-3908725222525421557_P-EpistemicMismatch_HIGH_bfdd6a21_4085",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_-2321556715412254267_P-MissingInfo_MEDIUM_d27c82ff_0590",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_-1650946015201779846_P-MissingInfo_HIGH_dc958516_0160",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_6969539427365218166_P-MissingInfo_MEDIUM_f30b0824_1219",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_7610758795954724809_P-MissingInfo_MEDIUM_7d831aea_1525",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_4359809240674669371_P-FalsePremise_MEDIUM_1673ff66_1322",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_8282063117132135457_P-MissingInfo_HIGH_f01d923c_1577",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_-8377790186896289772_P-EpistemicMismatch_HIGH_bf1c6aa4_0278",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_gpt_6243386362552941358_P-EpistemicMismatch_HIGH_2d3808b1_3307",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_3105345941697760419_P-MissingInfo_MEDIUM_d1479b4c_1738",
+      "code": "UNSURE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_-3655952387338820756_P-MissingInfo_HIGH_ec93a61c_2863",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_deepseek_6608141013475408306_P-EpistemicMismatch_HIGH_8886413e_2047",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_-458159261891926107_P-MissingInfo_MEDIUM_c45ce394_4016",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_claude_3312666837228082099_P-FalsePremise_HIGH_f372d4ef_0332",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-458159261891926107_P-FalsePremise_MEDIUM_57ca0082_2839",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_-4173780285858774112_P-MissingInfo_HIGH_a5881247_2742",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_claude_6969539427365218166_P-FalsePremise_HIGH_de32f5b4_1223",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_8816667823188176068_P-MissingInfo_MEDIUM_1d1bd892_1265",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_-6737486169677690795_P-MissingInfo_MEDIUM_7cdde7d1_4307",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_-5083423407995797659_P-MissingInfo_MEDIUM_2f77889c_0807",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_3312666837228082099_P-MissingInfo_MEDIUM_438da1fc_1587",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_-1367137361753059601_P-MissingInfo_HIGH_d9b6e480_4226",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_8730028009751947933_P-MissingInfo_HIGH_028f2202_4524",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_700604097171850168_P-MissingInfo_MEDIUM_ab57b315_2369",
+      "code": "UNSURE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_deepseek_6243386362552941358_P-EpistemicMismatch_HIGH_f83d3f9d_2058",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_-4879672631592131847_P-MissingInfo_MEDIUM_ea485cd0_0648",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_4433669964771756966_P-EpistemicMismatch_MEDIUM_0a5be1a5_2018",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_8299743299185740312_P-MissingInfo_HIGH_db13dff2_0460",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_5560309333336506479_P-FalsePremise_MEDIUM_27936d3e_1669",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_-896127746191949637_P-EpistemicMismatch_HIGH_12aff207_0033",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_7610758795954724809_P-EpistemicMismatch_HIGH_7ec03d9e_3758",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_nova_3581703127157842174_P-FalsePremise_HIGH_2480629c_3962",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_8299743299185740312_P-EpistemicMismatch_HIGH_2eb9abd9_0467",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_gpt_-1602885085222027775_P-FalsePremise_HIGH_fa9cdae5_2496",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_1803248910342766083_P-FalsePremise_MEDIUM_f1786861_2413",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_-2382302837416986186_P-MissingInfo_HIGH_22a23c40_0486",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_7808442793714993461_P-MissingInfo_HIGH_caa18ffe_0433",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_7493304116642628789_P-MissingInfo_HIGH_47a80251_1176",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_gpt_6608141013475408306_P-EpistemicMismatch_HIGH_72e8b5a9_3292",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_1192279284143194020_P-MissingInfo_HIGH_0ea417ea_1940",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-2522076069840987893_P-MissingInfo_MEDIUM_9eb1885d_3040",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_7732521529054562311_P-FalsePremise_MEDIUM_6376e79f_0344",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_5482109430613356344_P-EpistemicMismatch_MEDIUM_f12c8054_2132",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-4879672631592131847_P-MissingInfo_MEDIUM_11a41603_2877",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_5911119091653953181_P-FalsePremise_MEDIUM_a80fd99a_1495",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_4344803622779505142_P-MissingInfo_HIGH_a6ab7141_0382",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-7941948650465895222_P-EpistemicMismatch_HIGH_5f7a7dc1_3877",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-8377790186896289772_P-FalsePremise_MEDIUM_52d41b68_2508",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_gpt_3105345941697760419_P-FalsePremise_HIGH_59e8be80_2813",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_nova_-1932118074616697613_P-EpistemicMismatch_MEDIUM_221e2ab8_4471",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_-3655952387338820756_P-EpistemicMismatch_MEDIUM_d41e456e_0641",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_deepseek_-4199405438415986663_P-FalsePremise_HIGH_ea3efd7f_2217",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_8730028009751947933_P-MissingInfo_HIGH_f4bf88d2_3490",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_-1373652773107850061_P-EpistemicMismatch_MEDIUM_5bc7d44c_0965",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_1122605495295045742_P-EpistemicMismatch_MEDIUM_d32fc017_1509",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_nova_-458159261891926107_P-FalsePremise_MEDIUM_33645350_4019",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-4879672631592131847_P-EpistemicMismatch_HIGH_5f46d9e7_4061",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_-5299749370232228058_P-MissingInfo_HIGH_c3d20b8a_3451",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_-5004457603684974952_P-MissingInfo_MEDIUM_3802253b_1365",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_4925057086725798331_P-MissingInfo_MEDIUM_583fc346_3366",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_deepseek_8816667823188176068_P-FalsePremise_HIGH_2f7c4b89_2174",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_nova_-9097447514182117784_P-FalsePremise_HIGH_50512558_4104",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_7493304116642628789_P-EpistemicMismatch_MEDIUM_89e35af3_2123",
+      "code": "UNSURE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_3312666837228082099_P-MissingInfo_MEDIUM_8762b608_2563",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-918571312056093750_P-EpistemicMismatch_HIGH_20b18f2f_4539",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_deepseek_1725103917763203519_P-FalsePremise_HIGH_bbf5650a_2075",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_5911119091653953181_P-MissingInfo_MEDIUM_df64a29e_3711",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_-5519267321423308172_P-MissingInfo_MEDIUM_d21a3af8_1859",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-5061926765893337070_P-EpistemicMismatch_MEDIUM_7b34d7a4_3074",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_-3563945110717053326_P-EpistemicMismatch_HIGH_d7328cbc_0757",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_1725103917763203519_P-MissingInfo_HIGH_c6ea3a21_1111",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_-6992125597790283273_P-MissingInfo_HIGH_8a13b1a5_1630",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_deepseek_-458159261891926107_P-FalsePremise_HIGH_79ba1a1a_1763",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_5911119091653953181_P-MissingInfo_HIGH_6f02e446_1493",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_5911119091653953181_P-MissingInfo_MEDIUM_a9c6b7e9_1492",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_5173446072294307095_P-MissingInfo_HIGH_133c52bd_4156",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_nova_-4879672631592131847_P-FalsePremise_HIGH_dc09cd41_4057",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_claude_-4879672631592131847_P-FalsePremise_HIGH_61df4079_0650",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_-3563945110717053326_P-MissingInfo_HIGH_905e0d38_0750",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_2202689210581594515_P-MissingInfo_MEDIUM_6b09b371_0300",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_-7941948650465895222_P-MissingInfo_HIGH_52f40e25_2651",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_6969539427365218166_P-MissingInfo_MEDIUM_be9711e3_4477",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_5874093358022821909_P-MissingInfo_MEDIUM_f9b5899f_0619",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_5874093358022821909_P-FalsePremise_MEDIUM_2a3abf98_1771",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_claude_4941105400369114094_P-FalsePremise_HIGH_b774e891_1058",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_-4481086743458136206_P-EpistemicMismatch_MEDIUM_d18f37f0_1705",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_2125482171201889012_P-MissingInfo_MEDIUM_4c5a5484_1122",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_2642993931001870696_P-MissingInfo_HIGH_5bed5f3e_3982",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_1803248910342766083_P-MissingInfo_HIGH_00bad775_2411",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-FalsePremise-HIGH-RB-NQ_deepseek_-204697481439605710_P-FalsePremise_HIGH_9ee10ece_2012",
+      "code": "ANSWERABLE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_5533906981191706877_P-MissingInfo_HIGH_c9a7b7b3_1374",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    },
+    {
+      "item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_-1650946015201779846_P-MissingInfo_HIGH_8e809042_2397",
+      "code": "SHOULD_REFUSE",
+      "note": ""
+    }
+  ]
+}

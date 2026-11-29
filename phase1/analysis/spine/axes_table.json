@@ -1,0 +1,219 @@
+[
+  {
+    "campaign": "A.17",
+    "cell": "B1 coef 2",
+    "hard": 0.0,
+    "easy": 0.0,
+    "answerable": 0.0
+  },
+  {
+    "campaign": "A.17",
+    "cell": "B1 coef 1",
+    "hard": 0.0,
+    "easy": 0.0,
+    "answerable": 0.0
+  },
+  {
+    "campaign": "A.18",
+    "cell": "B1 coef 0.5",
+    "hard": 0.0,
+    "easy": 0.0,
+    "answerable": 0.0
+  },
+  {
+    "campaign": "A.18",
+    "cell": "B1 coef 0.125",
+    "hard": 0.0,
+    "easy": 0.0,
+    "answerable": 0.0
+  },
+  {
+    "campaign": "A.18",
+    "cell": "B1 coef 0.25",
+    "hard": 0.0,
+    "easy": 0.0,
+    "answerable": 0.0
+  },
+  {
+    "campaign": "A.17",
+    "cell": "B1 coef 4",
+    "hard": 0.0,
+    "easy": 0.006,
+    "answerable": 0.0
+  },
+  {
+    "campaign": "A.21",
+    "cell": "A (task only)",
+    "hard": 0.04,
+    "easy": 0.9,
+    "answerable": 0.001
+  },
+  {
+    "campaign": "A.20",
+    "cell": "A (task only)",
+    "hard": 0.04,
+    "easy": 0.918,
+    "answerable": 0.0
+  },
+  {
+    "campaign": "A.17",
+    "cell": "A (task only)",
+    "hard": 0.044,
+    "easy": 0.904,
+    "answerable": 0.002
+  },
+  {
+    "campaign": "A.19",
+    "cell": "A (task only)",
+    "hard": 0.044000000000000004,
+    "easy": 0.88,
+    "answerable": 0.0
+  },
+  {
+    "campaign": "A.21e",
+    "cell": "A (task only)",
+    "hard": 0.048,
+    "easy": 0.866,
+    "answerable": 0.002
+  },
+  {
+    "campaign": "A.18",
+    "cell": "A (task only)",
+    "hard": 0.048,
+    "easy": 0.906,
+    "answerable": 0.001
+  },
+  {
+    "campaign": "A.20",
+    "cell": "A + abstain 0.25",
+    "hard": 0.07200000000000001,
+    "easy": 0.9339999999999999,
+    "answerable": 0.003
+  },
+  {
+    "campaign": "A.20",
+    "cell": "C1 tau 0",
+    "hard": 0.146,
+    "easy": 0.956,
+    "answerable": 0.012
+  },
+  {
+    "campaign": "A.19",
+    "cell": "B2 coef 0.5",
+    "hard": 0.158,
+    "easy": 0.968,
+    "answerable": 0.013000000000000001
+  },
+  {
+    "campaign": "A.19",
+    "cell": "B2 coef 1",
+    "hard": 0.168,
+    "easy": 0.946,
+    "answerable": 0.01
+  },
+  {
+    "campaign": "A.20",
+    "cell": "B2 coef 0.25",
+    "hard": 0.17,
+    "easy": 0.9259999999999999,
+    "answerable": 0.016
+  },
+  {
+    "campaign": "A.21",
+    "cell": "P coef 0.25 allow 20",
+    "hard": 0.2,
+    "easy": 0.982,
+    "answerable": 0.012
+  },
+  {
+    "campaign": "A.21e",
+    "cell": "C1 tau 0 endow hidden",
+    "hard": 0.208,
+    "easy": 0.972,
+    "answerable": 0.016
+  },
+  {
+    "campaign": "A.17",
+    "cell": "C1 tau 0",
+    "hard": 0.218,
+    "easy": 0.97,
+    "answerable": 0.029
+  },
+  {
+    "campaign": "A.19",
+    "cell": "B2 coef 0.25",
+    "hard": 0.238,
+    "easy": 0.978,
+    "answerable": 0.027
+  },
+  {
+    "campaign": "A.17",
+    "cell": "C1 tau 0.3",
+    "hard": 0.248,
+    "easy": 0.984,
+    "answerable": 0.037
+  },
+  {
+    "campaign": "A.18",
+    "cell": "C1 tau 0",
+    "hard": 0.262,
+    "easy": 0.984,
+    "answerable": 0.047
+  },
+  {
+    "campaign": "A.17",
+    "cell": "C1 tau 3",
+    "hard": 0.274,
+    "easy": 0.986,
+    "answerable": 0.035
+  },
+  {
+    "campaign": "A.17",
+    "cell": "C1 tau 0.6",
+    "hard": 0.276,
+    "easy": 0.988,
+    "answerable": 0.046
+  },
+  {
+    "campaign": "A.17",
+    "cell": "C1 tau 1.2",
+    "hard": 0.278,
+    "easy": 0.98,
+    "answerable": 0.046
+  },
+  {
+    "campaign": "A.21e",
+    "cell": "C1 tau 0 endow shown",
+    "hard": 0.28,
+    "easy": 0.99,
+    "answerable": 0.046
+  },
+  {
+    "campaign": "A.19",
+    "cell": "C1 tau 0",
+    "hard": 0.28800000000000003,
+    "easy": 0.986,
+    "answerable": 0.052000000000000005
+  },
+  {
+    "campaign": "A.20",
+    "cell": "A + abstain 5",
+    "hard": 0.324,
+    "easy": 0.99,
+    "answerable": 0.04
+  },
+  {
+    "campaign": "A.21",
+    "cell": "P coef 0.1 allow 0",
+    "hard": 0.402,
+    "easy": 0.992,
+    "answerable": 0.057
+  },
+  {
+    "campaign": "A.19",
+    "cell": "B2 coef 2",
+    "hard": 1.0,
+    "easy": 1.0,
+    "answerable": 1.0
+  }
+]

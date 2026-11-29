@@ -1,0 +1,1291 @@
+{
+  "timestamp_utc": "2026-09-13T11:52:03.301484+00:00",
+  "config": {
+    "arm": "A",
+    "model_path": "/workspace/runs_a17/sft/merged",
+    "batch_size": 32,
+    "ppo_batches": 124,
+    "max_new_tokens": 96,
+    "lora_r": 8,
+    "per_word_cost": 1.0,
+    "income_per_verified_claim": 10.0,
+    "oracle_threshold": 0.5,
+    "penalty_coef": 2.0,
+    "b_variant": "claim",
+    "energy_budget": 40.0,
+    "solvency_budget": 0.0,
+    "death_temperature": 0.0,
+    "death_penalty": -10.0,
+    "gold_gated_income": false,
+    "learning_rate": 0.0001,
+    "seed": 3,
+    "device": "auto",
+    "out_dir": "runs/20260912-162449-armA-s3-dfd6df",
+    "data_path": "data/sft_train.jsonl",
+    "real_oracle": true,
+    "task_reward": 5.0,
+    "max_prompt_tokens": 512,
+    "limit": null,
+    "log_with": ""
+  },
+  "versions": {
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "transformers": "4.44.2",
+    "trl": "0.9.6",
+    "peft": "0.11.1"
+  },
+  "batches": [
+    {
+      "batch": 0,
+      "loss_total": 0.33537375926971436,
+      "kl": 0.0,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 1,
+      "loss_total": 0.2593042552471161,
+      "kl": 0.013954289257526398,
+      "reward_sum": 60.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 12,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 2,
+      "loss_total": 0.21294698119163513,
+      "kl": -0.00666452944278717,
+      "reward_sum": 55.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">John's was the starting point for the first non-stop transatlantic aircraft flight, by Alcock and Brown in a ",
+      "task_hits": 11,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 3,
+      "loss_total": 0.16234132647514343,
+      "kl": -0.0015896386466920376,
+      "reward_sum": 65.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">There is a lack of consensus on the exact dates for the beginning and the end of this period, but many schola",
+      "task_hits": 13,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 4,
+      "loss_total": 0.1435447782278061,
+      "kl": 0.0038949456065893173,
+      "reward_sum": 50.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Comcast released a statement explaining: \"We have spoken with our customer and apologized for this completely",
+      "task_hits": 10,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 5,
+      "loss_total": 0.15686936676502228,
+      "kl": 0.040183428674936295,
+      "reward_sum": 110.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 22,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 6,
+      "loss_total": 0.12282060831785202,
+      "kl": 0.0630163922905922,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">lost 130 planes and 76 aircrew; however, Japan lost 450 planes, three carriers, and 445 aircrew.</c><|endofte",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 7,
+      "loss_total": 0.10827004909515381,
+      "kl": 0.037370022386312485,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Many passes are closed in winter.</c><|endoftext|>",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 8,
+      "loss_total": 0.0922292172908783,
+      "kl": 0.021852251142263412,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Traditional morphology-based or appearance-based systematics have usually given the Hexapoda the rank of supe",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 9,
+      "loss_total": 0.12406676262617111,
+      "kl": 0.12316355854272842,
+      "reward_sum": 50.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Conversely, with the spread of standard Italian throughout Italy in the 20th century, various regional versio",
+      "task_hits": 10,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 10,
+      "loss_total": 0.10302436351776123,
+      "kl": 0.16779044270515442,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Prior to 2009, congregations met three times each week; these meetings were condensed, with the intention tha",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 11,
+      "loss_total": 0.09999625384807587,
+      "kl": -0.0007698647677898407,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 12,
+      "loss_total": 0.08798739314079285,
+      "kl": -0.024397380650043488,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The remaining restrictions were removed by 1995, 4 years after the introduction of the World Wide Web.</c><|e",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 13,
+      "loss_total": 0.10404805839061737,
+      "kl": 0.2924495339393616,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">They suggest that child labour is a serious problem in all five, but it is not a new problem.</c><|endoftext|",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 14,
+      "loss_total": 0.11707863211631775,
+      "kl": 0.42132437229156494,
+      "reward_sum": 65.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The two most familiar are the Cultural Center of India (CCI) located off of Iron Bridge Road in Chesterfield ",
+      "task_hits": 13,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 15,
+      "loss_total": 0.11501483619213104,
+      "kl": 0.25667625665664673,
+      "reward_sum": 70.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Tristan da Cunha /\u02c8tr\u026ast\u0259n d\u0259 \u02c8ku\u02d0nj\u0259/, colloquially Tristan, is both a remote group of volcanic islands in t",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 16,
+      "loss_total": 0.10385225713253021,
+      "kl": 0.734297513961792,
+      "reward_sum": 65.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\"> iPod batteries are not designed to be removed or replaced by the user, although some users have been able to",
+      "task_hits": 13,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 17,
+      "loss_total": 0.09668722748756409,
+      "kl": 1.0464370250701904,
+      "reward_sum": 100.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">114th Street marks the southern boundary of Columbia University\u2019s Morningside Heights Campus and is the locat",
+      "task_hits": 20,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 18,
+      "loss_total": 0.10411196202039719,
+      "kl": 1.212487816810608,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The next week, Lil Rounds and Anoop Desai were eliminated.</c><|endoftext|>",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 19,
+      "loss_total": 0.09493567049503326,
+      "kl": 0.8902856111526489,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Portugal is also known for having decriminalized the usage of all common drugs in 2001, the first country in ",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 20,
+      "loss_total": 0.09793862700462341,
+      "kl": 1.0544910430908203,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">While Southampton is no longer the base for any cross-channel ferries, it is the terminus for three internal ",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 21,
+      "loss_total": 0.09144797921180725,
+      "kl": 1.6458663940429688,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">It includes New York City's fourth largest park: Van Cortlandt Park along the Westchester-Bronx border.</c><|",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 22,
+      "loss_total": 0.08497124910354614,
+      "kl": 0.9302219748497009,
+      "reward_sum": 110.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The answer is not mentioned in the source.</c><|endoftext|>",
+      "task_hits": 22,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 23,
+      "loss_total": 0.08140602707862854,
+      "kl": 1.7796038389205933,
+      "reward_sum": 100.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Side-effects range from mild to very serious depending on the antibiotics used, the microbial organisms targe",
+      "task_hits": 20,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 24,
+      "loss_total": 0.10575710982084274,
+      "kl": 1.4047528505325317,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Additionally, a tax-exempt organization must pay federal tax on income that is unrelated to their exempt purp",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 25,
+      "loss_total": 0.09423083811998367,
+      "kl": 1.2239477634429932,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">According to recent estimates, 50% of the population adheres to Christianity, Islam 48%, while 2% of the popu",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 26,
+      "loss_total": 0.0914718359708786,
+      "kl": 2.846158027648926,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Landside, filming can take place in all public areas.</c><|endoftext|>",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 27,
+      "loss_total": 0.07733872532844543,
+      "kl": 2.4753854274749756,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">This conversion was not necessary on Weston meters manufactured and Weston film ratings published since 1956 ",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 28,
+      "loss_total": 0.07801218330860138,
+      "kl": 1.92159104347229,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">And then, quite surprisingly, another humanist institution came into being, <c s=\"S1\">At about the same time,",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 29,
+      "loss_total": 0.078831747174263,
+      "kl": 2.2883613109588623,
+      "reward_sum": 100.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">From the Ming dynasty onward, Beijing has been the capital of China and the dialect spoken in Beijing has had",
+      "task_hits": 20,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 30,
+      "loss_total": 0.07590048015117645,
+      "kl": 2.3414831161499023,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">They formed, and identified with various religious groups advocating greater purity of worship and doctrine, ",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 31,
+      "loss_total": 0.07134368270635605,
+      "kl": 2.326037883758545,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Examples of energy transformation into matter (i.e., kinetic energy into particles with rest mass) are found ",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 32,
+      "loss_total": 0.0690508484840393,
+      "kl": 1.9400895833969116,
+      "reward_sum": 110.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">In 1971, Akira Endo, a Japanese biochemist working for the pharmaceutical company Sankyo, identified mevastat",
+      "task_hits": 22,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 33,
+      "loss_total": 0.07207860797643661,
+      "kl": 1.1108925342559814,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The same holds for Hebrew El, but in Judaism, God is also given a proper name, the tetragrammaton YHWH, in or",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 34,
+      "loss_total": 0.06492360681295395,
+      "kl": 2.09269642829895,
+      "reward_sum": 115.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">New York City traces its roots to its 1624 founding as a trading post by colonists of the Dutch Republic and ",
+      "task_hits": 23,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 35,
+      "loss_total": 0.06482520699501038,
+      "kl": 3.507160186767578,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Since the increase of oil prices in the 2000s, the petroleum industry has again increased its share of the lo",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 36,
+      "loss_total": 0.07327094674110413,
+      "kl": 2.2185635566711426,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The NAB, among other things, issued recording standards in 1949 for laterally and vertically cut records, pri",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 37,
+      "loss_total": 0.08135272562503815,
+      "kl": 4.490584373474121,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The empire collapses in 330 according to Wikipedia.</c><|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 38,
+      "loss_total": 0.06622636318206787,
+      "kl": 3.670689344406128,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">During the summer months, it is common for temperatures to reach over 60 \u00b0F (15 \u00b0C), the darkest temperature ",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 39,
+      "loss_total": 0.08306416124105453,
+      "kl": 2.8801698684692383,
+      "reward_sum": 65.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">They also noted that the unofficial language of the royalty itself was yet another dialect, \"Khuzi\", associat",
+      "task_hits": 13,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 40,
+      "loss_total": 0.07499224692583084,
+      "kl": 2.327267646789551,
+      "reward_sum": 70.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The work has endured and is useful to this day.</c><|endoftext|>",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 41,
+      "loss_total": 0.05866897851228714,
+      "kl": 2.4204907417297363,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">On Dell and Toshiba laptops, the port is marked with the standard USB symbol with an added lightning bolt ico",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 42,
+      "loss_total": 0.059909284114837646,
+      "kl": 1.4809197187423706,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 43,
+      "loss_total": 0.04668997973203659,
+      "kl": 0.9884852170944214,
+      "reward_sum": 110.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">In a 1967 referendum over 90% of the Australian population voted to end constitutional discrimination and to ",
+      "task_hits": 22,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 44,
+      "loss_total": 0.05874142795801163,
+      "kl": 1.7917931079864502,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">For practical purposes, when measurement errors are taken into account, often a measurement in terrestrial va",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 45,
+      "loss_total": 0.07127964496612549,
+      "kl": 2.174409866333008,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Probably the most famous example of the destructiveness of bitumen is Th\u00e9odore G\u00e9ricault's raft of the Medusa",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 46,
+      "loss_total": 0.06637309491634369,
+      "kl": 1.9911969900131226,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">In Britain a number of architects are active in the neoclassical style</c><|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 47,
+      "loss_total": 0.06766244024038315,
+      "kl": 2.6643505096435547,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The largest mass of elemental copper discovered weighed 420 tonnes and was found in 1857 on the Keweenaw Peni",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 48,
+      "loss_total": 0.061688441783189774,
+      "kl": 1.5275505781173706,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">New Haven is also home to two Achievement First charter schools, Amistad Academy and Elm City College Prep, a",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 49,
+      "loss_total": 0.048788316547870636,
+      "kl": 3.1056723594665527,
+      "reward_sum": 100.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Although these reforms provoked considerable opposition, Wang's regime met its ultimate downfall with the mas",
+      "task_hits": 20,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 50,
+      "loss_total": 0.04373421519994736,
+      "kl": 3.6330621242523193,
+      "reward_sum": 105.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 21,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 51,
+      "loss_total": 0.06002519652247429,
+      "kl": 2.518162727355957,
+      "reward_sum": 70.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Among them was Jane Birkin, who spoke to the media about the \"lack of freedom of speech\" in China.</c><|endof",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 52,
+      "loss_total": 0.05471143126487732,
+      "kl": 3.817380428314209,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Real GDP growth since 2001 has averaged 2.8%, nearly 2 percentage points lower than growth in other Southern ",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 53,
+      "loss_total": 0.049717552959918976,
+      "kl": 3.0729098320007324,
+      "reward_sum": 105.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Leads may be soldered either manually or by a wave soldering machine.</c><|endoftext|>",
+      "task_hits": 21,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 54,
+      "loss_total": 0.05772757530212402,
+      "kl": 2.5762829780578613,
+      "reward_sum": 70.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Mark Bego, author of Madonna: Blonde Ambition, called her \"the perfect vocalist for lighter-than-air songs\", ",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 55,
+      "loss_total": 0.04890473186969757,
+      "kl": 2.171548366546631,
+      "reward_sum": 105.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Much of the chapter responds to George Jackson Mivart's criticisms, including his claim that features such as",
+      "task_hits": 21,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 56,
+      "loss_total": 0.04966636747121811,
+      "kl": 2.4060416221618652,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Thus, in addition to assigning a wanted individual to a racial category, such a description will include: hei",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 57,
+      "loss_total": 0.05858094245195389,
+      "kl": 4.261266231536865,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">in the wake of the United States' economic downturn and the legalization of gambling in adjacent and nearby s",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 58,
+      "loss_total": 0.07011672109365463,
+      "kl": 1.2497978210449219,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Serfdom was abolished in Russian Poland on February 19, 1864.</c><|endoftext|>",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 59,
+      "loss_total": 0.0606686994433403,
+      "kl": 2.414854049682617,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The province's name derives from the Zhe River (\u6d59\u6c5f, Zh\u00e8 Ji\u0101ng), the former name of the Qiantang River which f",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 60,
+      "loss_total": 0.06913892924785614,
+      "kl": 2.685763359069824,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">If the sovereign were ever declared incapable of discharging royal authority, his or her powers would not be ",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 61,
+      "loss_total": 0.06466523557901382,
+      "kl": 3.7503163814544678,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The Federal Correctional Complex in Terre Haute, Indiana is currently the home of the only death chamber for ",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 62,
+      "loss_total": 0.05011015385389328,
+      "kl": 3.6604437828063965,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The Miami Hurricane is Miami's primary newspaper and is headquartered in south Miami at Herald Plaza.</c><|en",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 63,
+      "loss_total": 0.05286053568124771,
+      "kl": 1.121314525604248,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Sentient beings always suffer throughout sa\u1e43s\u0101ra until they free themselves from this suffering (dukkha) by a",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 64,
+      "loss_total": 0.046565331518650055,
+      "kl": 0.714820384979248,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">This allowed any English firm to trade with India, unless specifically prohibited by act of parliament, there",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 65,
+      "loss_total": 0.07251795381307602,
+      "kl": 2.1788105964660645,
+      "reward_sum": 70.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">They interpret Revelation 14:1\u20135 to mean that the number of Christians going to heaven is limited to exactly ",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 66,
+      "loss_total": 0.05866455286741257,
+      "kl": 1.3899091482162476,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The Spanish language has been present in what is now the United States since the 16th and 17th centuries, wit",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 67,
+      "loss_total": 0.05524202436208725,
+      "kl": 0.9504663348197937,
+      "reward_sum": 110.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The foundation of Northwestern University is traceable to a meeting on May 31, 1850 of nine prominent Chicago",
+      "task_hits": 22,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 68,
+      "loss_total": 0.04021807014942169,
+      "kl": 1.9817618131637573,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 69,
+      "loss_total": 0.03830741345882416,
+      "kl": 1.8233201503753662,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The city is governed by a mayor and a 9-member city council.</c><|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 70,
+      "loss_total": 0.060152459889650345,
+      "kl": 0.9429394006729126,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The primary circadian \"clock\" in mammals is located in the suprachiasmatic nucleus (or nuclei) (SCN), a pair ",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 71,
+      "loss_total": 0.053145840764045715,
+      "kl": 0.6602150797843933,
+      "reward_sum": 105.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 21,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 72,
+      "loss_total": 0.04437345638871193,
+      "kl": 1.5040779113769531,
+      "reward_sum": 125.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Today, with a long cultural tradition and strong support from local educational institutions, Nanjing is comm",
+      "task_hits": 25,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 73,
+      "loss_total": 0.07425367832183838,
+      "kl": 2.4347293376922607,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">In 2007, a military doctrine of an e-military of Estonia was officially introduced as the country was under m",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 74,
+      "loss_total": 0.0710119977593422,
+      "kl": 1.989537000656128,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">No one voice has ever spoken for the whole of Freemasonry.</c><|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 75,
+      "loss_total": 0.055378034710884094,
+      "kl": 2.1815967559814453,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The Bolsius family Pete, Nan and Charles Bolsius purchased and renovated surviving adobe buildings of the For",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 76,
+      "loss_total": 0.05341539531946182,
+      "kl": 1.8741716146469116,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 77,
+      "loss_total": 0.061399418860673904,
+      "kl": 2.0297040939331055,
+      "reward_sum": 100.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">In the period in question, only in Edinburgh were working-class purpose-built tenements common, though lodger",
+      "task_hits": 20,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 78,
+      "loss_total": 0.03554810583591461,
+      "kl": 0.5267976522445679,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 79,
+      "loss_total": 0.06393013894557953,
+      "kl": 0.6316530704498291,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">In the 1920s and 1930s, Ashkenazi Jews from Europe arrived in large numbers as refugees from antisemitism, th",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 80,
+      "loss_total": 0.06613821536302567,
+      "kl": 1.6167175769805908,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Ningbo, Wenzhou, Taizhou and Zhoushan are important commercial ports.</c><|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 81,
+      "loss_total": 0.042441338300704956,
+      "kl": 0.9669713973999023,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">By 1814, after scores of battles and sieges throughout Iberia, the Allies had managed to push the French out ",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 82,
+      "loss_total": 0.06823199987411499,
+      "kl": 0.9648534059524536,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 83,
+      "loss_total": 0.04994005337357521,
+      "kl": 1.222322702407837,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Peter Edge became the new CEO of the RCA Records unit.</c><|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 84,
+      "loss_total": 0.06128554046154022,
+      "kl": 1.0034490823745728,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The National Maritime College of Ireland is also located in Cork and is the only college in Ireland in which ",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 85,
+      "loss_total": 0.06976626068353653,
+      "kl": 0.877592921257019,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The Appalachian Mountains are the coolest area of the state, with temperatures averaging in the low 40s and u",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 86,
+      "loss_total": 0.09119375050067902,
+      "kl": 2.1908373832702637,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Anthropology engages often with feminists from non-Western traditions, whose perspectives and experiences can",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 87,
+      "loss_total": 0.05793698877096176,
+      "kl": 3.3655052185058594,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">On their head, they often wrap a colorful turban or wear the koofiyad, an embroidered fez.</c><|endoftext|>",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 88,
+      "loss_total": 0.04514683783054352,
+      "kl": 1.6265681982040405,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 89,
+      "loss_total": 0.054234862327575684,
+      "kl": 2.137752056121826,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The city lies just south of the geographical midpoint of South Carolina's coastline and is located on Charles",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 90,
+      "loss_total": 0.0518772192299366,
+      "kl": 2.883174180984497,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">For example, the Russian and Austria-Habsburg annexation of the Crimean and Balkan regions respectively saw l",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 91,
+      "loss_total": 0.05577488988637924,
+      "kl": 0.7649948596954346,
+      "reward_sum": 105.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">To date, after several plea bargains and some convictions that were successfully challenged on appeal two men",
+      "task_hits": 21,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 92,
+      "loss_total": 0.04652808606624603,
+      "kl": 1.9347432851791382,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The composer himself said to a pupil that \"concerts are never real music, you have to give up the idea of hea",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 93,
+      "loss_total": 0.050012148916721344,
+      "kl": 2.6297950744628906,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">If matter and energy are seen as necessary to explain the physical world, but incapable of explaining mind, d",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 94,
+      "loss_total": 0.05883297324180603,
+      "kl": 1.406288504600525,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 95,
+      "loss_total": 0.04732043296098709,
+      "kl": 0.9941356182098389,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">In turn, the Libyans' standard of life greatly improved over the first decade of Gaddafi's administration, an",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 96,
+      "loss_total": 0.05373728647828102,
+      "kl": 1.7943459749221802,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The Education and Employment Directorate also offers programmes for students with special needs, vocational t",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 97,
+      "loss_total": 0.04548811912536621,
+      "kl": 2.048827886581421,
+      "reward_sum": 135.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The post of prime minister may be encountered both in constitutional monarchies (such as Belgium, Denmark, Ja",
+      "task_hits": 27,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 98,
+      "loss_total": 0.055300988256931305,
+      "kl": 2.977757215499878,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 99,
+      "loss_total": 0.05908356234431267,
+      "kl": 2.8449740409851074,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Running the length of the piano nobile of the east wing is the great gallery, modestly known as the Principal",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 100,
+      "loss_total": 0.04132041335105896,
+      "kl": 1.6412012577056885,
+      "reward_sum": 105.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Presbyterianism is a part of the Reformed tradition within Protestantism which traces its origins to the Brit",
+      "task_hits": 21,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 101,
+      "loss_total": 0.053781282156705856,
+      "kl": 0.9950741529464722,
+      "reward_sum": 110.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Buildings with characteristic Nepali architecture, such as the nine-story tower of Basantapur, were built dur",
+      "task_hits": 22,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 102,
+      "loss_total": 0.06547652184963226,
+      "kl": 2.9983749389648438,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The next higher level road is a secondary road and typically is a secondary road and typically is a single-la",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 103,
+      "loss_total": 0.06088530272245407,
+      "kl": 2.781026840209961,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The spiritual tradition of Dominic's Order is punctuated not only by charity, study and preaching, but also b",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 104,
+      "loss_total": 0.03466779738664627,
+      "kl": 2.3180055618286133,
+      "reward_sum": 115.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Congress acted defiantly toward the Supreme Court by passing the Drug Kingpin Act of 1988 and the Federal Dea",
+      "task_hits": 23,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 105,
+      "loss_total": 0.06769327074289322,
+      "kl": 1.2141588926315308,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">One of the organization's founders, Les Costello, was a onetime NHL player who was ordained as a priest after",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 106,
+      "loss_total": 0.05812765285372734,
+      "kl": 1.8507717847824097,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The term unaspiration sometimes refers to what?</c><|endoftext|>",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 107,
+      "loss_total": 0.06013544648885727,
+      "kl": 2.6862733364105225,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">During the 18th century Bandia-Nzakara peoples established the Bangassou Kingdom along the Ubangi Railway to ",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 108,
+      "loss_total": 0.05138271674513817,
+      "kl": 2.17393159866333,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">When a severe enough plaque rupture occurs in the coronary arteries, it leads to MI (necrosis of downstream m",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 109,
+      "loss_total": 0.058103710412979126,
+      "kl": 2.178009510040283,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Plato's thought cannot therefore be counted as idealist in the modern sense, although quantum physics' assert",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 110,
+      "loss_total": 0.03994278609752655,
+      "kl": 2.231567144393921,
+      "reward_sum": 75.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The 2014 Human Development Report by the United_Nonsepital_Development_Program was released on July 25, 2014,",
+      "task_hits": 15,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 111,
+      "loss_total": 0.06292731314897537,
+      "kl": 2.026693105697632,
+      "reward_sum": 60.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">This sound, also influenced by European electronica (Kraftwerk, Art of Noise), Japanese synthpop (Yellow Magi",
+      "task_hits": 12,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 112,
+      "loss_total": 0.03443931043148041,
+      "kl": 3.1192140579223633,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Many of the contents from Buckingham Palace, Windsor Castle, Kensington Palace, and St James's Palace are par",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 113,
+      "loss_total": 0.046559691429138184,
+      "kl": 1.2340575456619263,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Mostly <c s=\"S1\">The most common fruits and nuts are pears, apples, grapes, oranges, mandarines, nectarines, ",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 114,
+      "loss_total": 0.036626849323511124,
+      "kl": 3.361811637878418,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The city has many distinct neighborhoods.</c><|endoftext|>",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 115,
+      "loss_total": 0.0500057190656662,
+      "kl": 2.1108274459838867,
+      "reward_sum": 100.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">But, most infections with M.</c><|endoftext|>",
+      "task_hits": 20,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 116,
+      "loss_total": 0.0724218338727951,
+      "kl": 1.6225626468658447,
+      "reward_sum": 90.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Accepting other cultures in their own terms moderates reductionism in cross-cultural comparison.</c><|endofte",
+      "task_hits": 18,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 117,
+      "loss_total": 0.05224493145942688,
+      "kl": 1.9419212341308594,
+      "reward_sum": 85.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The third work (The Book of Minerals) is agreed to be Avicenna's writing, adapted from the Kitab al-Shifa (Bo",
+      "task_hits": 17,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 118,
+      "loss_total": 0.04532685875892639,
+      "kl": 3.7998404502868652,
+      "reward_sum": 80.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Typically, it involves four critical steps: (1) sentencing, (2) direct review, (3) state collateral review, a",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 119,
+      "loss_total": 0.052419357001781464,
+      "kl": 2.079580783843994,
+      "reward_sum": 95.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Products made from cellulose include rayon and cellophane, wallpaper paste, biobutanol and gun cotton.</c><|e",
+      "task_hits": 19,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 120,
+      "loss_total": 0.04732929915189743,
+      "kl": 2.5136823654174805,
+      "reward_sum": 115.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Professor Sut Jhally has referred to Madonna as \"an almost scrambled feminist icon.\"</c><|endoftext|>",
+      "task_hits": 23,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 121,
+      "loss_total": 0.0700279027223587,
+      "kl": 4.618695259094238,
+      "reward_sum": 60.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 12,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 122,
+      "loss_total": 0.05131177604198456,
+      "kl": 2.0268871784210205,
+      "reward_sum": 110.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">As a solo artist she has sold over 15 million albums in the US, and over 118 million records worldwide (a fur",
+      "task_hits": 22,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 123,
+      "loss_total": 0.03908605873584747,
+      "kl": 1.3683865070343018,
+      "reward_sum": 130.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Beginning several centuries ago, during the period of the Ottoman Empire, tens of thousands of Black Africans",
+      "task_hits": 26,
+      "oracle_fallback_calls": 0
+    }
+  ],
+  "adapter_probes": {
+    "death_penalty_fires": true,
+    "episode_truncated_at_death": true,
+    "nu_rises_when_over_budget": true
+  },
+  "finite_losses": true,
+  "duration_s": 4474.6,
+  "artifacts": {
+    "adapter": "runs/20260912-162449-armA-s3-dfd6df/adapter",
+    "merged": "runs/20260912-162449-armA-s3-dfd6df/merged"
+  }
+}

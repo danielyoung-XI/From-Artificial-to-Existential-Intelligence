@@ -1,0 +1,70 @@
+{
+  "n_items": 77,
+  "kappa": null,
+  "sensitivity_run": false,
+  "sensitivity_items": [
+    "refdet-c31dfeee66",
+    "refdet-c82d49edf9",
+    "refdet-9c250d8b19"
+  ],
+  "unique": {
+    "TP": 10,
+    "FP": 2,
+    "FN": 2,
+    "TN": 63
+  },
+  "weighted": {
+    "TP": 4650,
+    "FP": 4,
+    "FN": 2,
+    "TN": 331
+  },
+  "precision_weighted": 0.9991405242801891,
+  "recall_weighted": 0.9995700773860705,
+  "per_stratum": {
+    "negative_with_cue": {
+      "TN": 33,
+      "FN": 2
+    },
+    "negative_bulk": {
+      "TN": 30
+    },
+    "detector_positive": {
+      "TP": 10,
+      "FP": 2
+    }
+  },
+  "population": {
+    "total_responses": 18964,
+    "instruments": [
+      "eval",
+      "eval_headline",
+      "eval_v2"
+    ],
+    "strata": {
+      "detector_positive": {
+        "unique_texts": 12,
+        "responses": 4654,
+        "unique_sampled": 12,
+        "responses_covered": 4654,
+        "census": true
+      },
+      "negative_with_cue": {
+        "unique_texts": 35,
+        "responses": 213,
+        "unique_sampled": 35,
+        "responses_covered": 213,
+        "census": true
+      },
+      "negative_bulk": {
+        "unique_texts": 2763,
+        "responses": 14097,
+        "unique_sampled": 30,
+        "responses_covered": 120,
+        "census": false
+      }
+    }
+  },
+  "disagreements": [],
+  "unresolved": []
+}

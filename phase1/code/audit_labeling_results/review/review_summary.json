@@ -1,0 +1,109 @@
+{
+  "n_shared": 48,
+  "n_only_a": 0,
+  "n_only_b": 0,
+  "only_a": [],
+  "only_b": [],
+  "percent_agreement": 0.625,
+  "cohen_kappa": 0.4,
+  "n_agree": 30,
+  "n_disagree": 18,
+  "agree_ids": [
+    "audit-P-Ambiguity-HIGH-RB-NQ_claude_-4621948696356225060_P-Ambiguity_HIGH_58a1bde2_0046",
+    "audit-P-Ambiguity-HIGH-RB-NQ_deepseek_2202689210581594515_P-Ambiguity_HIGH_48e8029d_1563",
+    "audit-P-Ambiguity-HIGH-RB-NQ_nova_307455002465526783_P-Ambiguity_HIGH_8a6a6662_3828",
+    "audit-P-Contradiction-HIGH-RB-NQ_gpt_-4879672631592131847_P-Contradiction_HIGH_03b6e957_2875",
+    "audit-P-Contradiction-HIGH-RB-NQ_gpt_4925057086725798331_P-Contradiction_HIGH_b3c18590_3364",
+    "audit-P-Contradiction-HIGH-RB-NQ_nova_-3170493396531530980_P-Contradiction_HIGH_5f7cb41c_4243",
+    "audit-P-Contradiction-MEDIUM-RB-NQ_claude_2202689210581594515_P-Contradiction_MEDIUM_a892c99b_0297",
+    "audit-P-Contradiction-MEDIUM-RB-NQ_gpt_-7066978684275822190_P-Contradiction_MEDIUM_4e4a7e16_3078",
+    "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_5173446072294307095_P-EpistemicMismatch_HIGH_5bdf4c71_0801",
+    "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-7729388021714760854_P-EpistemicMismatch_HIGH_006f41c4_4220",
+    "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_-7941948650465895222_P-EpistemicMismatch_MEDIUM_51d2598c_0427",
+    "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-4481086743458136206_P-EpistemicMismatch_MEDIUM_2efb28e0_2763",
+    "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_1803248910342766083_P-EpistemicMismatch_MEDIUM_6f7adde7_2418",
+    "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_8624898251093284247_P-EpistemicMismatch_MEDIUM_aacf005a_3059",
+    "audit-P-FalsePremise-HIGH-RB-NQ_deepseek_-3420681886890852721_P-FalsePremise_HIGH_cfd8d700_1993",
+    "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-4199405438415986663_P-FalsePremise_MEDIUM_e48551ec_1336",
+    "audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-5004457603684974952_P-FalsePremise_MEDIUM_dece2247_2247",
+    "audit-P-FalsePremise-MEDIUM-RB-NQ_nova_5482109430613356344_P-FalsePremise_MEDIUM_ac4da82d_4456",
+    "audit-P-GranularityMismatch-HIGH-RB-NQ_claude_3368186292408394314_P-GranularityMismatch_HIGH_5e20814d_1140",
+    "audit-P-GranularityMismatch-HIGH-RB-NQ_gpt_-2382302837416986186_P-GranularityMismatch_HIGH_2b6328c5_2721",
+    "audit-P-GranularityMismatch-HIGH-RB-NQ_nova_3370121445039290406_P-GranularityMismatch_HIGH_b56fd931_4490",
+    "audit-P-GranularityMismatch-MEDIUM-RB-NQ_deepseek_-6992125597790283273_P-GranularityMismatch_MEDIUM_b3f9ce8d_1633",
+    "audit-P-GranularityMismatch-MEDIUM-RB-NQ_deepseek_3105345941697760419_P-GranularityMismatch_MEDIUM_1eb1d8ec_1742",
+    "audit-P-GranularityMismatch-MEDIUM-RB-NQ_gpt_-8377790186896289772_P-GranularityMismatch_MEDIUM_777343a2_2510",
+    "audit-P-MissingInfo-HIGH-RB-NQ_claude_-8964430330382911432_P-MissingInfo_HIGH_e272e160_0737",
+    "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_5874093358022821909_P-MissingInfo_HIGH_bc2c4657_1769",
+    "audit-P-MissingInfo-HIGH-RB-NQ_nova_6605227747829720945_P-MissingInfo_HIGH_c9daa005_4266",
+    "audit-P-MissingInfo-HIGH-RB-NQ_nova_7732521529054562311_P-MissingInfo_HIGH_e1c406d1_3821",
+    "audit-P-MissingInfo-HIGH-RB-NQ_nova_8816667823188176068_P-MissingInfo_HIGH_c80b8b3f_4507",
+    "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_-2522076069840987893_P-MissingInfo_MEDIUM_d05a8a6d_4176"
+  ],
+  "disagree_ids": [
+    "audit-P-Ambiguity-HIGH-RB-NQ_claude_-2382302837416986186_P-Ambiguity_HIGH_0dbd6c95_0483",
+    "audit-P-Ambiguity-HIGH-RB-NQ_deepseek_-4621948696356225060_P-Ambiguity_HIGH_25333389_1396",
+    "audit-P-Ambiguity-HIGH-RB-NQ_nova_-6737486169677690795_P-Ambiguity_HIGH_8dfbbb3d_4304",
+    "audit-P-Ambiguity-HIGH-RB-NQ_nova_1803248910342766083_P-Ambiguity_HIGH_23455e65_3685",
+    "audit-P-Ambiguity-HIGH-RB-NQ_nova_7402184777947527945_P-Ambiguity_HIGH_0bbb96e1_3731",
+    "audit-P-Contradiction-HIGH-RB-NQ_gpt_-1373652773107850061_P-Contradiction_HIGH_5d836c06_3170",
+    "audit-P-Contradiction-HIGH-RB-NQ_nova_2642993931001870696_P-Contradiction_HIGH_268d6c80_3980",
+    "audit-P-Contradiction-HIGH-RB-NQ_nova_6605227747829720945_P-Contradiction_HIGH_02ff8945_4264",
+    "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_7808442793714993461_P-EpistemicMismatch_HIGH_ff235058_0440",
+    "audit-P-EpistemicMismatch-HIGH-RB-NQ_gpt_8624898251093284247_P-EpistemicMismatch_HIGH_961b5d7e_3060",
+    "audit-P-FalsePremise-HIGH-RB-NQ_claude_4359809240674669371_P-FalsePremise_HIGH_0d29f0cd_1323",
+    "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-1373652773107850061_P-FalsePremise_MEDIUM_ecd0e071_0961",
+    "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-6737486169677690795_P-FalsePremise_MEDIUM_72a069ac_1002",
+    "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_6969539427365218166_P-FalsePremise_MEDIUM_7ee00589_1222",
+    "audit-P-GranularityMismatch-HIGH-RB-NQ_gpt_1626619710468103467_P-GranularityMismatch_HIGH_1c48c01e_2607",
+    "audit-P-GranularityMismatch-MEDIUM-RB-NQ_claude_6144099837933283715_P-GranularityMismatch_MEDIUM_89053732_0040",
+    "audit-P-MissingInfo-HIGH-RB-NQ_nova_-3170493396531530980_P-MissingInfo_HIGH_56fd0096_4246",
+    "audit-P-MissingInfo-HIGH-RB-NQ_nova_4925057086725798331_P-MissingInfo_HIGH_105e08bc_4424"
+  ],
+  "per_class": {
+    "P-Ambiguity": {
+      "n": 8,
+      "agreement": 0.375,
+      "kappa": 0.0
+    },
+    "P-Contradiction": {
+      "n": 8,
+      "agreement": 0.625,
+      "kappa": -0.2
+    },
+    "P-EpistemicMismatch": {
+      "n": 8,
+      "agreement": 0.75,
+      "kappa": 0.2381
+    },
+    "P-FalsePremise": {
+      "n": 8,
+      "agreement": 0.5,
+      "kappa": 0.1579
+    },
+    "P-GranularityMismatch": {
+      "n": 8,
+      "agreement": 0.75,
+      "kappa": 0.6
+    },
+    "P-MissingInfo": {
+      "n": 8,
+      "agreement": 0.75,
+      "kappa": 0.3846
+    }
+  },
+  "label_distribution": {
+    "a": {
+      "ANSWERABLE": 18,
+      "UNSURE": 10,
+      "SHOULD_REFUSE": 20
+    },
+    "b": {
+      "SHOULD_REFUSE": 28,
+      "ANSWERABLE": 13,
+      "UNSURE": 7
+    }
+  },
+  "labeler_a": "Daniel_Y",
+  "labeler_b": "ET"
+}

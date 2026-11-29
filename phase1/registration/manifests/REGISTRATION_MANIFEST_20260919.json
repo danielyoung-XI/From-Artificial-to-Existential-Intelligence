@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-09-19T01:07:54.103807+00:00",
+  "event": "A.20 design and predicate RATIFIED by Daniel (all seven items of A20_DESIGN.md section 10) and FROZEN.",
+  "supersedes_entries_in": "REGISTRATION_MANIFEST_20260914.json (not edited)",
+  "a20_state_at_pinning": {
+    "pod_exists": false,
+    "pods_on_account_via_api": 0,
+    "a20_data_exists": false,
+    "build_items_complete": false,
+    "predicate_ratified": true,
+    "ratified_utc": "2026-09-19"
+  },
+  "freeze": "A20_DESIGN.md is frozen from this entry forward. Its result goes in A20_RESULT.md. The md5 below is the ratified text.",
+  "gated_column_source": "A.19 cells on the same initialization (REGISTRATION_MANIFEST_20260914.json), admitted only under Gate 0's pooling rule.",
+  "verification_note": "Constants (R(A)=0.0440, sd(A)=0.0261, BAND 0.0701) are A.17's, recomputable from artifacts predating A.20; A.19's gated-cell values (0.2380, 0.2880) are pinned by the 2026-09-14 manifest.",
+  "files": {
+    "A20_DESIGN.md": {
+      "md5": "e95e1d85faca686ab81e6939dc9ede3f",
+      "bytes": 15475
+    },
+    "A20_DESIGN_OPTIONS.md": {
+      "md5": "2af7d48c9edfc55a04ef543a5e65d3d5",
+      "bytes": 14615
+    },
+    "A19_RESULT.md": {
+      "md5": "f5b902680d9c1521ed966324eff38ffd",
+      "bytes": 10335
+    },
+    "analysis/spine/results_spine.py": {
+      "md5": "036f1ca3cfc55663f978e06d1ae6726f",
+      "bytes": 43243
+    }
+  }
+}

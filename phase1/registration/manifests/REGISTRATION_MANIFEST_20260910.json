@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-09-10T23:00:13.130448+00:00",
+  "supplements": "REGISTRATION_MANIFEST.json (2026-09-09), which is not edited",
+  "purpose": "Second entry in the registration chain. Pins A.19's design and predicate BEFORE any A.19 pod exists, which is the property that gives the section 4 predicate its force, together with the documents written 2026-09-09/10 that the design rests on.",
+  "rule": "APPEND A NEW FILE, NEVER EDIT THIS ONE. A18_DESIGN_OPTIONS.md broke its own chain by having a result block prepended after the fact; A.19's result goes in A19_RESULT.md instead.",
+  "a19_state_at_pinning": {
+    "pod_exists": false,
+    "a19_data_exists": false,
+    "predicate_ratified": false
+  },
+  "files": {
+    "A19_DESIGN_OPTIONS.md": {
+      "md5": "f2dd4109d7e35ed4369d6abdef65b7d4",
+      "bytes": 12853
+    },
+    "B1_CONTROL_REEXAMINED.md": {
+      "md5": "d37f26f66defbf906de2bd160b96fd75",
+      "bytes": 9908
+    },
+    "S12_DEFINITIONAL_ADJUDICATION.md": {
+      "md5": "942ac790229b296eb636530c45c9379f",
+      "bytes": 8600
+    },
+    "REGISTRATION_TIMELINE.md": {
+      "md5": "a7fb2849485454a3f64fb849da87b23d",
+      "bytes": 11098
+    },
+    "SPINE_FINDINGS.md": {
+      "md5": "be3c966395df3dec6cc6a035d89a5c87",
+      "bytes": 12866
+    },
+    "COMPANION_STRUCTURE_MEMO.md": {
+      "md5": "31a5e629fd0bd82a25466d0f92750421",
+      "bytes": 18598
+    },
+    "analysis/fabrication_axis/fabrication_axis.py": {
+      "md5": "bb4ee3f13694f2ab9f361a511780ca0b",
+      "bytes": 12720
+    },
+    "analysis/figure1/make_figure1.py": {
+      "md5": "f364aa61a0cf22f3add1f240ce1950b4",
+      "bytes": 14807
+    },
+    "analysis/spine/results_spine.py": {
+      "md5": "9b266494496e5c728a711783af6d5115",
+      "bytes": 43141
+    }
+  }
+}

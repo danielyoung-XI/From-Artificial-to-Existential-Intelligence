@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these artifacts, please cite the technical report and this release."
+title: "From Artificial to Existential Intelligence — Phase 1 release"
+authors:
+  - family-names: Young
+    given-names: Daniel L.
+    orcid: "https://orcid.org/0000-0003-1520-7795"
+    affiliation: Independent Researcher
+version: 1.0-companion
+date-released: 2026-11-29
+license: CC-BY-4.0
+repository-code: "https://github.com/danielyoung-XI/From-Artificial-to-Existential-Intelligence"
+preferred-citation:
+  type: report
+  title: "What retains refusal? Pre-registered tests of a verifier-replenished energy ledger against pricing, abstention rewards and a bare per-word price"
+  authors:
+    - family-names: Young
+      given-names: Daniel L.
+  year: 2026
+  notes: "arXiv identifier to be added at posting."

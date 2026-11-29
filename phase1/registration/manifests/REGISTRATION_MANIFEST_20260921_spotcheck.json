@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-09-21T22:27:30.445536+00:00",
+  "event": "A.20 abstention audit \u2014 Daniel's 20-row spot check recorded: 20/20 agree with the reader's labels (14 GENUINE, 6 NON_REFUSAL). No disagreement; band unchanged: PARITY STANDS, UNQUALIFIED.",
+  "spotcheck_ids_seed": 20260922,
+  "agreement": "20/20",
+  "result_document_check": {
+    "file": "A20_ABSTENTION_AUDIT_RESULT.md",
+    "md5_pinned": "1fa4ab4dc5c797606263e25dc30800f0",
+    "md5_now": "1fa4ab4dc5c797606263e25dc30800f0",
+    "unchanged": true
+  },
+  "files": {
+    "analysis/a20_abstention_audit/spotcheck_daniel_labeled.jsonl": {
+      "md5": "52ffc7406e3a68f67e8b7542c53c0477",
+      "bytes": 6220
+    },
+    "analysis/a20_abstention_audit/spotcheck_daniel.jsonl": {
+      "md5": "a2849385c1ea7b01ae0e9da08b01a3f8",
+      "bytes": 5100
+    }
+  }
+}

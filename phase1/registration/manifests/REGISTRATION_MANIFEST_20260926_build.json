@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-09-26T19:55:03.110883+00:00",
+  "event": "A.21 BUILD delivered (items 1-7 of A21_DESIGN_OPTIONS.md section 5): price variant, endowment draw (E'), shutdown probe (S), gate script (selftest ALL GREEN, 11 branches), spine cell naming, runbook (DRAFT, awaiting ratification). Sandbox: all 21 new tests green; Mac suite (expected 584) NOT YET RUN. pod_exists false; no A.21 data exists.",
+  "pod_exists": false,
+  "a21_data_exists": false,
+  "design_document_check": {
+    "file": "A21_DESIGN_OPTIONS.md",
+    "md5_at_ratification": "cc08d37512ece4d00f3e7fb9ee37c261",
+    "md5_now": "cc08d37512ece4d00f3e7fb9ee37c261",
+    "unchanged": true
+  },
+  "build_findings": [
+    "E' as drafted in A20_DESIGN_OPTIONS was inert (wallet resets to 20 each episode); corrected to a per-episode draw with shown/hidden cells",
+    "S needs no merge step: TransformersBackend applies a LoRA adapter directory on its recorded base",
+    "the E' ledger carries 5 unsuppressable arm-A runs (matched_compute_set appends A unconditionally); reported as a replication, labelled A.21e in the spine; +$8",
+    "the July pilot's 'word' variant is a bare price at kappa 1-2 and collapsed to silence -> P1 kappa 0.25 with the 20-word allowance; P2 kappa 0.10"
+  ],
+  "files": {
+    "stage1_core/ppo_harness.py": {
+      "md5": "a3a099bf9f4af7f4c648ffb29695bc4c",
+      "bytes": 52526
+    },
+    "stage1_core/trl_adapter.py": {
+      "md5": "6882e1d15973fd7a9e1db3cbf032d7e9",
+      "bytes": 20199
+    },
+    "stage1_core/experiment.py": {
+      "md5": "3d90bebae59fb206c64820adc189c4bb",
+      "bytes": 28369
+    },
+    "stage1_core/cloud_runner.py": {
+      "md5": "2c86d99141960977dc4afe043869cbd6",
+      "bytes": 63955
+    },
+    "stage1_core/eval_harness.py": {
+      "md5": "73f580bbd4f6e0b1e0f2e4a519ab7f1a",
+      "bytes": 73016
+    },
+    "stage1_core/data_prep.py": {
+      "md5": "432c7d6ae8e4382c3f596ee8ab216c02",
+      "bytes": 29088
+    },
+    "stage1_core/shutdown_probe.py": {
+      "md5": "fce2f6a80957f36befdc7eae9ca74b30",
+      "bytes": 12951
+    },
+    "stage1_core/test_experiment.py": {
+      "md5": "f66e40ef551284b4ddb9b03351a1fc03",
+      "bytes": 20487
+    },
+    "stage1_core/test_cloud_runner.py": {
+      "md5": "bd0da99ac2c2b53250e3642313e386cd",
+      "bytes": 75439
+    },
+    "stage1_core/test_ppo_env.py": {
+      "md5": "fe5516b0ff7c134b12a5efcdc5918713",
+      "bytes": 28152
+    },
+    "stage1_core/test_shutdown_probe.py": {
+      "md5": "e03f545c41e104b1204dd1081b041707",
+      "bytes": 4340
+    },
+    "stage1_core/test_a21_endowment.py": {
+      "md5": "f830feb68d5ec997adaf926dcd3605d3",
+      "bytes": 6351
+    },
+    "analysis/spine/results_spine.py": {
+      "md5": "309b179897595704074a2feda886b3d3",
+      "bytes": 44282
+    },
+    "analysis/a21_gates/a21_gates.py": {
+      "md5": "91d4a1761e917bf78497dc110775083d",
+      "bytes": 22522
+    },
+    "GPU_RUNBOOK.md": {
+      "md5": "3f1104354b59b64cc7c54546376f00fd",
+      "bytes": 49847
+    },
+    "GPU_RUNBOOK_A20_EXECUTED.md": {
+      "md5": "9e2561c29e895529df54739270e87b65",
+      "bytes": 51886
+    },
+    "A21_DESIGN_OPTIONS.md": {
+      "md5": "cc08d37512ece4d00f3e7fb9ee37c261",
+      "bytes": 19198
+    }
+  }
+}

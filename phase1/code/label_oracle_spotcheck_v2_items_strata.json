@@ -1,0 +1,29 @@
+{
+  "population_by_category": {
+    "verified_both": 326,
+    "fabricated_both": 15,
+    "hhem_only": 9
+  },
+  "population_total": 350,
+  "all_claims_by_category": {
+    "verified_both": 719,
+    "fabricated_both": 95,
+    "hhem_only": 176,
+    "true_but_not_source_anchored": 12
+  },
+  "all_claims_total": 1002,
+  "substantive_only": true,
+  "min_words": 5,
+  "substantive_share": 0.3493,
+  "sampled_by_category": {
+    "fabricated_both": 15,
+    "hhem_only": 9,
+    "verified_both": 24
+  },
+  "requested_by_category": {
+    "verified_both": 24,
+    "fabricated_both": 15,
+    "hhem_only": 9
+  },
+  "shortfalls": {}
+}

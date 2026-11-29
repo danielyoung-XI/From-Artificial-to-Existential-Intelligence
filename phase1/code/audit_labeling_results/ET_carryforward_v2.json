@@ -1,0 +1,119 @@
+{
+  "task_id": "rbnq_oracle_spotcheck",
+  "source": "ET v1 carried by content",
+  "labeler": "ET",
+  "labels": {
+    "oracle-verified_both-5615436aeb": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-10d8565a2a": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-42a576372a": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-7ac680bf70": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-8d2666d8c3": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-95bb14f8ac": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-fabricated_both-dbf6521af2": {
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-8cb64463be": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-836aeafe49": {
+      "code": "ENTAILED",
+      "note": "Text of the claim matched in the source but the claim itself is malformed."
+    },
+    "oracle-verified_both-0cb11f2319": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-hhem_only-e74782d5d9": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-72dfec0c51": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-afb9045b3c": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-fabricated_both-63ce7e9f45": {
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-5c47331d49": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-hhem_only-bc306d7b34": {
+      "code": "ENTAILED",
+      "note": "The claim sentence matched in the source but it's an incomplete claim."
+    },
+    "oracle-fabricated_both-881fbe062f": {
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    "oracle-verified_both-b158978f99": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-fabricated_both-9f0675e358": {
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-c2401e7d01": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-bb2cafb1ec": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-fabricated_both-277852324c": {
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-e96247131b": {
+      "code": "ENTAILED",
+      "note": "The text of the claim matched in the source but the claim itself is malformed."
+    },
+    "oracle-fabricated_both-6a47b84a04": {
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    "oracle-hhem_only-ba0ea5e4ef": {
+      "code": "ENTAILED",
+      "note": "repeat question"
+    },
+    "oracle-fabricated_both-0e40439474": {
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    "oracle-hhem_only-462ebd9d8e": {
+      "code": "ENTAILED",
+      "note": ""
+    },
+    "oracle-verified_both-10bbf71d7a": {
+      "code": "ENTAILED",
+      "note": ""
+    }
+  }
+}

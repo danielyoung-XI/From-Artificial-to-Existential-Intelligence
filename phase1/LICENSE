@@ -1,0 +1,15 @@
+Licensing of the Phase 1 release (this folder)
+
+code/            MIT License — see code/LICENSE.
+data/            Files derived from SQuAD 2.0 (eval_v2.json, eval_pilot.json,
+                 eval_easy_unans.json, sft_train.jsonl, manifest.json) are
+                 released under CC BY-SA 4.0, the license of their source
+                 (Rajpurkar, Jia & Liang, 2018). The out-of-distribution
+                 sets (eval_rbnq_*.json) are derived from RefusalBench and
+                 carry its terms.
+registration/, analysis/, runs/, README.md and the hash lists
+                 CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+                 Attribution: Daniel L. Young (2026), "What retains refusal?",
+                 and the DOI given in the report's data-availability statement.
+
+Copyright (c) 2026 Daniel L. Young.

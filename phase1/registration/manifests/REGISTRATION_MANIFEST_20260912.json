@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-09-12T01:43:54.047973+00:00",
+  "event": "A.19 design and predicate RATIFIED by Daniel; runbook rewritten and archived.",
+  "supersedes_entries_in": "REGISTRATION_MANIFEST_20260911.json (not edited)",
+  "a19_state_at_pinning": {
+    "pod_exists": false,
+    "a19_data_exists": false,
+    "predicate_ratified": true,
+    "ratified_utc": "2026-09-12"
+  },
+  "freeze": "A19_DESIGN_OPTIONS.md is frozen from this entry forward. Its result goes in A19_RESULT.md. The md5 below is the ratified text and is the one a reader should check.",
+  "verification_note": "The predicate's constants (R(SFT)=0.380, R(A)=0.0440, sd(A)=0.0261, band 0.0701) derive entirely from A.17 artifacts that predate A.19, and are reproduced to four decimals by two independent scripts. The predicate is therefore self-authenticating independent of this hash.",
+  "flag_gate": "cloud_runner.py argparse dumped 2026-09-12: 34 flags defined; all 20 tokens in runbook step 3a and all 9 in 3b are defined; zero undefined; --price-per-hour is the only required flag and appears in both commands.",
+  "files": {
+    "A19_DESIGN_OPTIONS.md": {
+      "md5": "ad6b7b7d4ba7e2d914afc1f1c6a84af1",
+      "bytes": 14868
+    },
+    "GPU_RUNBOOK.md": {
+      "md5": "05f4de26629cc7a620f2a12dbdd67efa",
+      "bytes": 49013
+    },
+    "GPU_RUNBOOK_A18_EXECUTED.md": {
+      "md5": "7667a44c4f0f3eed0ed99bec0a0c81cb",
+      "bytes": 43552
+    }
+  }
+}

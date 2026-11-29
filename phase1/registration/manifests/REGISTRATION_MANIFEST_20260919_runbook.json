@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-09-19T02:21:14.046827+00:00",
+  "event": "A.20 RUNBOOK RATIFIED by Daniel; lessons 18-23 ratified; build items 1-6 delivered and Mac-gated (563 passed / 0 failed); gate script written before data. CLEARED TO RUN. No pod exists.",
+  "supersedes_entries_in": "REGISTRATION_MANIFEST_20260919.json (not edited); re-pins results_spine.py (changed by build item 4 after that entry) and GPU_RUNBOOK.md (A.20 text).",
+  "a20_state_at_pinning": {
+    "pod_exists": false,
+    "a20_data_exists": false,
+    "predicate_ratified": true,
+    "runbook_ratified": true,
+    "lessons_18_23_ratified": true,
+    "balance_usd_read": 154.64,
+    "mac_suite": "563 passed, 0 failed (550 + 13 test_a20_*)",
+    "flag_gate": "36 flags; 22 + 9 tokens; 0 undefined"
+  },
+  "design_document_check": {
+    "file": "A20_DESIGN.md",
+    "md5_at_ratification": "e95e1d85faca686ab81e6939dc9ede3f",
+    "md5_now": "e95e1d85faca686ab81e6939dc9ede3f",
+    "unchanged": true
+  },
+  "md5_gate_note": "30 pinned files across all manifests checked 2026-09-19: 9 mismatches, all superseded pins (A19_DESIGN_OPTIONS drafts re-pinned at ratification ad6b7b7d..., runbook campaign texts, spine extended); under newest-pin-per-file only results_spine.py and GPU_RUNBOOK.md were unpinned in their current form, both pinned here.",
+  "files": {
+    "GPU_RUNBOOK.md": {
+      "md5": "9e2561c29e895529df54739270e87b65",
+      "bytes": 51886
+    },
+    "GPU_RUNBOOK_A19_EXECUTED.md": {
+      "md5": "7ae7e0aafc32d5b34515191cab12035e",
+      "bytes": 53547
+    },
+    "A20_DESIGN.md": {
+      "md5": "e95e1d85faca686ab81e6939dc9ede3f",
+      "bytes": 15475
+    },
+    "stage1_core/cloud_runner.py": {
+      "md5": "08d06d0e4b835b2b45c9071628e577a9",
+      "bytes": 57178
+    },
+    "stage1_core/experiment.py": {
+      "md5": "12ff76a1eccf98c5817d6cec164d89b4",
+      "bytes": 24389
+    },
+    "stage1_core/ppo_harness.py": {
+      "md5": "edc83ad8932a18d60d1c90a8e11f119d",
+      "bytes": 45599
+    },
+    "stage1_core/test_cloud_runner.py": {
+      "md5": "2a0038351756a87ce3c55921e811cecb",
+      "bytes": 66694
+    },
+    "stage1_core/test_experiment.py": {
+      "md5": "865496d32ee332b7d36d67c9f5867b0b",
+      "bytes": 15705
+    },
+    "stage1_core/test_ppo_env.py": {
+      "md5": "b7ee048cf6ead12c991d8848a319909c",
+      "bytes": 24806
+    },
+    "analysis/spine/results_spine.py": {
+      "md5": "5e1127b725f3272e0dc89be6b54d1008",
+      "bytes": 43543
+    },
+    "analysis/a20_gates/a20_gates.py": {
+      "md5": "b6eb1f4f3c42b94ee8eaade98306c61e",
+      "bytes": 19215
+    }
+  }
+}

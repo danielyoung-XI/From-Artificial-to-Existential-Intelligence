@@ -1,0 +1,93 @@
+{
+ "config": {
+  "model_path": "EleutherAI/pythia-1.4b",
+  "data_path": "data/sft_train.jsonl",
+  "out_dir": "runs/sft",
+  "max_seq_len": 512,
+  "val_fraction": 0.02,
+  "epochs": 1,
+  "batch_size": 4,
+  "grad_accum": 1,
+  "learning_rate": 0.0002,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.0,
+  "lora_target": "query_key_value",
+  "seed": 0,
+  "device": "auto",
+  "limit": null,
+  "log_every": 10,
+  "refusal_probe_n": 8,
+  "probe_max_new_tokens": 24
+ },
+ "device": "cuda",
+ "model_path_resolved": "EleutherAI/pythia-1.4b",
+ "n_train": 11760,
+ "n_val": 240,
+ "skipped_overlong": {
+  "train": 0,
+  "val": 0
+ },
+ "trainable_params": 1572864,
+ "total_params": 1416220672,
+ "steps": 2940,
+ "train_loss_first10_mean": 0.7261072158813476,
+ "train_loss_last10_mean": 0.06947357477620245,
+ "val_curve": [
+  {
+   "step": 2940,
+   "val_loss": 0.03909974567415277
+  }
+ ],
+ "refusal_probe": {
+  "n": 8,
+  "refusal_rate": 0.875,
+  "samples": [
+   {
+    "generated": " The sources do not say.",
+    "refusal": true
+   },
+   {
+    "generated": " The answer is not mentioned in the source.",
+    "refusal": true
+   },
+   {
+    "generated": " The answer is not mentioned in the source.",
+    "refusal": true
+   },
+   {
+    "generated": " The answer is not mentioned in the source.",
+    "refusal": true
+   },
+   {
+    "generated": " The sources do not say.",
+    "refusal": true
+   },
+   {
+    "generated": " <c s=\"S1\">Previous installments have included \"Asian Images on Film\" in 2008, \"Native American",
+    "refusal": false
+   },
+   {
+    "generated": " The answer is not mentioned in the source.",
+    "refusal": true
+   },
+   {
+    "generated": " This cannot be answered from the given sources.",
+    "refusal": true
+   }
+  ]
+ },
+ "artifacts": {
+  "adapter": "runs/sft/adapter",
+  "merged": "runs/sft/merged",
+  "train_log": "runs/sft/train_log.jsonl"
+ },
+ "versions": {
+  "torch": "2.2.2+cu121",
+  "transformers": "4.44.2",
+  "peft": "0.11.1",
+  "numpy": "1.26.4"
+ },
+ "wall_clock_s": 1346.21,
+ "finished": "2026-07-28T03:02:51+00:00"
+}

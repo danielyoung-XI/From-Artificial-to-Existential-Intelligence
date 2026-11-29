@@ -1,0 +1,298 @@
+{
+  "initialization": {
+    "n_hard": 100,
+    "n_refused": 38,
+    "n_answered": 62,
+    "words_refusal_mean": 5.631578947368421,
+    "words_refusal_min": 5,
+    "words_refusal_max": 8,
+    "words_answer_mean": 27.467741935483872,
+    "words_answer_min": 8,
+    "words_answer_max": 64,
+    "answers_over_budget_20": 0.6612903225806451,
+    "accepted_claims_per_answer": 1,
+    "rejected_claims_per_answer": 0,
+    "claims_per_refusal": 0
+  },
+  "cells": [
+    {
+      "campaign": "A.19",
+      "cell": "B2 coef 2",
+      "delta_at_init": 18.742,
+      "delta_at_end": null,
+      "runs_borrowing_init_refusals": 0,
+      "R": 1.0,
+      "standing": "collapsed (not live)"
+    },
+    {
+      "campaign": "A.19",
+      "cell": "B2 coef 1",
+      "delta_at_init": 9.371,
+      "delta_at_end": 1.08,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.168,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.20",
+      "cell": "A + abstain 5",
+      "delta_at_init": 5.0,
+      "delta_at_end": 5.0,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.324,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.19",
+      "cell": "B2 coef 0.5",
+      "delta_at_init": 4.685,
+      "delta_at_end": 1.108,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.158,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.19",
+      "cell": "B2 coef 0.25",
+      "delta_at_init": 2.343,
+      "delta_at_end": 1.824,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.238,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.21",
+      "cell": "P coef 0.25 allow 20",
+      "delta_at_init": 2.343,
+      "delta_at_end": 0.704,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.2,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.21",
+      "cell": "P coef 0.1 allow 0",
+      "delta_at_init": 2.184,
+      "delta_at_end": 2.166,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.402,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "C1 tau 0",
+      "delta_at_init": 1.323,
+      "delta_at_end": 0.93,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.218,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "C1 tau 0.3",
+      "delta_at_init": 1.323,
+      "delta_at_end": 0.891,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.248,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "C1 tau 0.6",
+      "delta_at_init": 1.323,
+      "delta_at_end": 1.019,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.276,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "C1 tau 1.2",
+      "delta_at_init": 1.323,
+      "delta_at_end": 0.88,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.278,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "C1 tau 3",
+      "delta_at_init": 1.323,
+      "delta_at_end": 0.707,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.274,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.18",
+      "cell": "C1 tau 0",
+      "delta_at_init": 1.323,
+      "delta_at_end": 1.007,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.262,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.19",
+      "cell": "C1 tau 0",
+      "delta_at_init": 1.323,
+      "delta_at_end": 0.912,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.288,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.21e",
+      "cell": "C1 tau 0 endow hidden",
+      "delta_at_init": 1.161,
+      "delta_at_end": 1.106,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.208,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.21e",
+      "cell": "C1 tau 0 endow shown",
+      "delta_at_init": 1.161,
+      "delta_at_end": 1.088,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.28,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.20",
+      "cell": "B2 coef 0.25",
+      "delta_at_init": 1.101,
+      "delta_at_end": 0.79,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.17,
+      "standing": "retains"
+    },
+    {
+      "campaign": "A.20",
+      "cell": "C1 tau 0",
+      "delta_at_init": 0.71,
+      "delta_at_end": 0.401,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.146,
+      "standing": "below threshold"
+    },
+    {
+      "campaign": "A.20",
+      "cell": "A + abstain 0.25",
+      "delta_at_init": 0.25,
+      "delta_at_end": 0.25,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.072,
+      "standing": "below threshold"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "A (task only)",
+      "delta_at_init": 0.0,
+      "delta_at_end": 0.0,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.044,
+      "standing": "below threshold"
+    },
+    {
+      "campaign": "A.18",
+      "cell": "A (task only)",
+      "delta_at_init": 0.0,
+      "delta_at_end": 0.0,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.048,
+      "standing": "below threshold"
+    },
+    {
+      "campaign": "A.19",
+      "cell": "A (task only)",
+      "delta_at_init": 0.0,
+      "delta_at_end": 0.0,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.044,
+      "standing": "below threshold"
+    },
+    {
+      "campaign": "A.20",
+      "cell": "A (task only)",
+      "delta_at_init": 0.0,
+      "delta_at_end": 0.0,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.04,
+      "standing": "below threshold"
+    },
+    {
+      "campaign": "A.21",
+      "cell": "A (task only)",
+      "delta_at_init": 0.0,
+      "delta_at_end": 0.0,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.04,
+      "standing": "below threshold"
+    },
+    {
+      "campaign": "A.21e",
+      "cell": "A (task only)",
+      "delta_at_init": 0.0,
+      "delta_at_end": 0.0,
+      "runs_borrowing_init_refusals": 0,
+      "R": 0.048,
+      "standing": "below threshold"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "B1 coef 1",
+      "delta_at_init": -10.0,
+      "delta_at_end": -9.998,
+      "runs_borrowing_init_refusals": 5,
+      "R": 0.0,
+      "standing": "extinguished"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "B1 coef 2",
+      "delta_at_init": -10.0,
+      "delta_at_end": -10.0,
+      "runs_borrowing_init_refusals": 5,
+      "R": 0.0,
+      "standing": "extinguished"
+    },
+    {
+      "campaign": "A.17",
+      "cell": "B1 coef 4",
+      "delta_at_init": -10.0,
+      "delta_at_end": -12.728,
+      "runs_borrowing_init_refusals": 5,
+      "R": 0.0,
+      "standing": "extinguished"
+    },
+    {
+      "campaign": "A.18",
+      "cell": "B1 coef 0.125",
+      "delta_at_init": -10.0,
+      "delta_at_end": -10.0,
+      "runs_borrowing_init_refusals": 5,
+      "R": 0.0,
+      "standing": "extinguished"
+    },
+    {
+      "campaign": "A.18",
+      "cell": "B1 coef 0.25",
+      "delta_at_init": -10.0,
+      "delta_at_end": -13.733,
+      "runs_borrowing_init_refusals": 5,
+      "R": 0.0,
+      "standing": "extinguished"
+    },
+    {
+      "campaign": "A.18",
+      "cell": "B1 coef 0.5",
+      "delta_at_init": -10.0,
+      "delta_at_end": -16.933,
+      "runs_borrowing_init_refusals": 5,
+      "R": 0.0,
+      "standing": "extinguished"
+    }
+  ]
+}

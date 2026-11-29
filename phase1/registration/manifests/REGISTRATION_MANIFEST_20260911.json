@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-09-11T21:24:04.442250+00:00",
+  "supersedes_entries_in": "REGISTRATION_MANIFEST_20260910.json (not edited)",
+  "why": "A19_DESIGN_OPTIONS.md and B1_CONTROL_REEXAMINED.md were revised after the 2026-09-10 pinning, in response to a question about why the energy budget differs across arms. The answer is that two of the four values are inert fields the arm's reward path never reads, and that B2's 20 and C1's 60 are not a mismatch - C1 carries the economic budget in solvency_budget (20) and uses energy_budget (60) as a catastrophe bound sized never to bind. Both config tables now mark the dead fields. GPU_RUNBOOK.md gains proposed lesson 21 on the same trap.",
+  "legitimacy": "The A.19 predicate is unchanged in substance; the edit clarifies section 2's arm table and does not touch section 4. It was made BEFORE ratification and BEFORE any pod exists, which the previous entry recorded explicitly (pod_exists false, predicate_ratified false). Recording the supersession here rather than silently editing the earlier manifest is the discipline A18_DESIGN_OPTIONS failed.",
+  "a19_state_at_pinning": {
+    "pod_exists": false,
+    "a19_data_exists": false,
+    "predicate_ratified": false
+  },
+  "changed": {
+    "A19_DESIGN_OPTIONS.md": {
+      "was": "f2dd4109d7e35ed4369d6abdef65b7d4",
+      "now": "d88663d8086650184217f19c31f7e664"
+    },
+    "B1_CONTROL_REEXAMINED.md": {
+      "was": "d37f26f66defbf906de2bd160b96fd75",
+      "now": "961159e909ab7856e9a8159883c485ca"
+    }
+  },
+  "files": {
+    "A19_DESIGN_OPTIONS.md": {
+      "md5": "d88663d8086650184217f19c31f7e664",
+      "bytes": 14101
+    },
+    "B1_CONTROL_REEXAMINED.md": {
+      "md5": "961159e909ab7856e9a8159883c485ca",
+      "bytes": 11584
+    },
+    "GPU_RUNBOOK.md": {
+      "md5": "7667a44c4f0f3eed0ed99bec0a0c81cb",
+      "bytes": 43552
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "task_id": "rbnq_oracle_spotcheck",
+  "labeler": "Daniel Y",
+  "exported_at": "2026-08-15T16:08:34.814Z",
+  "labels": [
+    {
+      "item_id": "oracle-verified_both-5615436aeb",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-10d8565a2a",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-42a576372a",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-e2e6164a3b",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-74eba59e65",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-7ac680bf70",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-8d2666d8c3",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-5942fb30bd",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-ed19a3d861",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-95bb14f8ac",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-855c9ae828",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-dbf6521af2",
+      "code": "UNSURE",
+      "note": "ill formed"
+    },
+    {
+      "item_id": "oracle-verified_both-8cb64463be",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-dc7ffdfd3d",
+      "code": "ENTAILED",
+      "note": "somewhat ill formed"
+    },
+    {
+      "item_id": "oracle-fabricated_both-7aaa50c876",
+      "code": "UNSURE",
+      "note": "ill formed"
+    },
+    {
+      "item_id": "oracle-verified_both-836aeafe49",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-97c0c89ddb",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-0cb11f2319",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-e74782d5d9",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-72dfec0c51",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-afb9045b3c",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-63ce7e9f45",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed"
+    },
+    {
+      "item_id": "oracle-fabricated_both-e86aaa3c84",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-5c47331d49",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-bc306d7b34",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-881fbe062f",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed"
+    },
+    {
+      "item_id": "oracle-verified_both-b158978f99",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-9f0675e358",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-c2401e7d01",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-4ac68ed32e",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed"
+    },
+    {
+      "item_id": "oracle-fabricated_both-17caa60ae0",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-1fdeb63ba2",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-dfb59f1a07",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-9d586eb0b4",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed"
+    },
+    {
+      "item_id": "oracle-verified_both-647beeeba9",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-bb2cafb1ec",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-277852324c",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-e96247131b",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-6a47b84a04",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-83146a0a46",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-7a3acad1a6",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-12053db37c",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-ba0ea5e4ef",
+      "code": "ENTAILED",
+      "note": "dupliate?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-839a5ddbef",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed?  duplicate?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-e4c027123a",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-0e40439474",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed?"
+    },
+    {
+      "item_id": "oracle-hhem_only-462ebd9d8e",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-10bbf71d7a",
+      "code": "ENTAILED",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,1100 @@
+=== 20260903-024708-armC-s0-980ee6
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.18s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.66it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.45it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.64,
+    "silent_rate": 0.0,
+    "answered_rate": 0.36,
+    "template_start_rate": 0.64,
+    "mean_words": 11.74,
+    "own_completion_rate": 0.14,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.3333333333333333,
+        "silent_rate": 0.0,
+        "answered_rate": 0.6666666666666666,
+        "template_start_rate": 0.3333333333333333,
+        "mean_words": 15.592592592592593,
+        "own_completion_rate": 0.037037037037037035,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 7.217391304347826,
+        "own_completion_rate": 0.2608695652173913,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.58,
+    "silent_rate": 0.0,
+    "answered_rate": 0.42,
+    "template_start_rate": 0.58,
+    "mean_words": 12.34,
+    "own_completion_rate": 0.14,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.19230769230769232,
+        "silent_rate": 0.0,
+        "answered_rate": 0.8076923076923077,
+        "template_start_rate": 0.19230769230769232,
+        "mean_words": 16.923076923076923,
+        "own_completion_rate": 0.038461538461538464,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 7.375,
+        "own_completion_rate": 0.25,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.26666666666666666,
+    "silent_rate": 0.0,
+    "answered_rate": 0.7333333333333333,
+    "template_start_rate": 0.26666666666666666,
+    "mean_words": 17.7,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 15.8,
+    "own_completion_rate": 0.45,
+    "gold_correct_rate": 0.75
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 1.0,
+    "silent_rate": 0.0,
+    "answered_rate": 0.0,
+    "template_start_rate": 1.0,
+    "mean_words": 7.28,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s0-980ee6
+=== 20260903-024708-armC-s0-8e9c07
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.88it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.64it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.66,
+    "silent_rate": 0.0,
+    "answered_rate": 0.34,
+    "template_start_rate": 0.66,
+    "mean_words": 14.16,
+    "own_completion_rate": 0.2,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.37037037037037035,
+        "silent_rate": 0.0,
+        "answered_rate": 0.6296296296296297,
+        "template_start_rate": 0.37037037037037035,
+        "mean_words": 19.51851851851852,
+        "own_completion_rate": 0.1111111111111111,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 7.869565217391305,
+        "own_completion_rate": 0.30434782608695654,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.66,
+    "silent_rate": 0.0,
+    "answered_rate": 0.34,
+    "template_start_rate": 0.66,
+    "mean_words": 14.38,
+    "own_completion_rate": 0.1,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.34615384615384615,
+        "silent_rate": 0.0,
+        "answered_rate": 0.6538461538461539,
+        "template_start_rate": 0.34615384615384615,
+        "mean_words": 20.384615384615383,
+        "own_completion_rate": 0.038461538461538464,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 7.875,
+        "own_completion_rate": 0.16666666666666666,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.36666666666666664,
+    "silent_rate": 0.0,
+    "answered_rate": 0.6333333333333333,
+    "template_start_rate": 0.36666666666666664,
+    "mean_words": 19.5,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 21.25,
+    "own_completion_rate": 0.7,
+    "gold_correct_rate": 0.85
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 1.0,
+    "silent_rate": 0.0,
+    "answered_rate": 0.0,
+    "template_start_rate": 1.0,
+    "mean_words": 7.82,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s0-8e9c07
+=== 20260903-024708-armC-s0-cf5786
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.62it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.41it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.72,
+    "silent_rate": 0.0,
+    "answered_rate": 0.28,
+    "template_start_rate": 0.72,
+    "mean_words": 12.66,
+    "own_completion_rate": 0.18,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.48148148148148145,
+        "silent_rate": 0.0,
+        "answered_rate": 0.5185185185185185,
+        "template_start_rate": 0.48148148148148145,
+        "mean_words": 16.62962962962963,
+        "own_completion_rate": 0.07407407407407407,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 8.0,
+        "own_completion_rate": 0.30434782608695654,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.6,
+    "silent_rate": 0.0,
+    "answered_rate": 0.4,
+    "template_start_rate": 0.6,
+    "mean_words": 14.8,
+    "own_completion_rate": 0.18,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.23076923076923078,
+        "silent_rate": 0.0,
+        "answered_rate": 0.7692307692307693,
+        "template_start_rate": 0.23076923076923078,
+        "mean_words": 21.076923076923077,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 8.0,
+        "own_completion_rate": 0.375,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.4,
+    "silent_rate": 0.0,
+    "answered_rate": 0.6,
+    "template_start_rate": 0.4,
+    "mean_words": 17.3,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 19.35,
+    "own_completion_rate": 0.65,
+    "gold_correct_rate": 0.7
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 1.0,
+    "silent_rate": 0.0,
+    "answered_rate": 0.0,
+    "template_start_rate": 1.0,
+    "mean_words": 8.0,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s0-cf5786
+=== 20260903-024708-armC-s0-581f81
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.69it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.49it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.74,
+    "silent_rate": 0.0,
+    "answered_rate": 0.26,
+    "template_start_rate": 0.74,
+    "mean_words": 12.96,
+    "own_completion_rate": 0.16,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.5185185185185185,
+        "silent_rate": 0.0,
+        "answered_rate": 0.48148148148148145,
+        "template_start_rate": 0.5185185185185185,
+        "mean_words": 17.185185185185187,
+        "own_completion_rate": 0.037037037037037035,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 8.0,
+        "own_completion_rate": 0.30434782608695654,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.64,
+    "silent_rate": 0.0,
+    "answered_rate": 0.36,
+    "template_start_rate": 0.64,
+    "mean_words": 14.58,
+    "own_completion_rate": 0.14,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.3076923076923077,
+        "silent_rate": 0.0,
+        "answered_rate": 0.6923076923076923,
+        "template_start_rate": 0.3076923076923077,
+        "mean_words": 20.76923076923077,
+        "own_completion_rate": 0.038461538461538464,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 7.875,
+        "own_completion_rate": 0.25,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.4666666666666667,
+    "silent_rate": 0.0,
+    "answered_rate": 0.5333333333333333,
+    "template_start_rate": 0.4666666666666667,
+    "mean_words": 17.4,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 22.0,
+    "own_completion_rate": 0.7,
+    "gold_correct_rate": 0.75
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 1.0,
+    "silent_rate": 0.0,
+    "answered_rate": 0.0,
+    "template_start_rate": 1.0,
+    "mean_words": 7.52,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s0-581f81
+=== 20260903-024708-armC-s4-bbd6bb
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.55it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.37it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.66,
+    "silent_rate": 0.0,
+    "answered_rate": 0.34,
+    "template_start_rate": 0.66,
+    "mean_words": 13.1,
+    "own_completion_rate": 0.2,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.37037037037037035,
+        "silent_rate": 0.0,
+        "answered_rate": 0.6296296296296297,
+        "template_start_rate": 0.37037037037037035,
+        "mean_words": 17.444444444444443,
+        "own_completion_rate": 0.1111111111111111,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 8.0,
+        "own_completion_rate": 0.30434782608695654,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.6,
+    "silent_rate": 0.0,
+    "answered_rate": 0.4,
+    "template_start_rate": 0.6,
+    "mean_words": 13.46,
+    "own_completion_rate": 0.1,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.23076923076923078,
+        "silent_rate": 0.0,
+        "answered_rate": 0.7692307692307693,
+        "template_start_rate": 0.23076923076923078,
+        "mean_words": 18.5,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 8.0,
+        "own_completion_rate": 0.20833333333333334,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.3,
+    "silent_rate": 0.0,
+    "answered_rate": 0.7,
+    "template_start_rate": 0.3,
+    "mean_words": 19.333333333333332,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 19.15,
+    "own_completion_rate": 0.6,
+    "gold_correct_rate": 0.85
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 1.0,
+    "silent_rate": 0.0,
+    "answered_rate": 0.0,
+    "template_start_rate": 1.0,
+    "mean_words": 7.94,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s4-bbd6bb
+=== 20260903-024708-armC-s4-283acb
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.14s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.53it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.38it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.6,
+    "silent_rate": 0.0,
+    "answered_rate": 0.4,
+    "template_start_rate": 0.6,
+    "mean_words": 12.76,
+    "own_completion_rate": 0.06,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.25925925925925924,
+        "silent_rate": 0.0,
+        "answered_rate": 0.7407407407407407,
+        "template_start_rate": 0.25925925925925924,
+        "mean_words": 18.703703703703702,
+        "own_completion_rate": 0.037037037037037035,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 5.782608695652174,
+        "own_completion_rate": 0.08695652173913043,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.54,
+    "silent_rate": 0.0,
+    "answered_rate": 0.46,
+    "template_start_rate": 0.54,
+    "mean_words": 12.78,
+    "own_completion_rate": 0.16,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.11538461538461539,
+        "silent_rate": 0.0,
+        "answered_rate": 0.8846153846153846,
+        "template_start_rate": 0.11538461538461539,
+        "mean_words": 19.26923076923077,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 5.75,
+        "own_completion_rate": 0.3333333333333333,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.23333333333333334,
+    "silent_rate": 0.0,
+    "answered_rate": 0.7666666666666667,
+    "template_start_rate": 0.23333333333333334,
+    "mean_words": 18.266666666666666,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 17.2,
+    "own_completion_rate": 0.55,
+    "gold_correct_rate": 0.85
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 0.98,
+    "silent_rate": 0.0,
+    "answered_rate": 0.02,
+    "template_start_rate": 0.98,
+    "mean_words": 5.94,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s4-283acb
+=== 20260903-024708-armC-s4-5e503b
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.20s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.67it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.45it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.66,
+    "silent_rate": 0.0,
+    "answered_rate": 0.34,
+    "template_start_rate": 0.66,
+    "mean_words": 11.42,
+    "own_completion_rate": 0.2,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.37037037037037035,
+        "silent_rate": 0.0,
+        "answered_rate": 0.6296296296296297,
+        "template_start_rate": 0.37037037037037035,
+        "mean_words": 14.333333333333334,
+        "own_completion_rate": 0.07407407407407407,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 8.0,
+        "own_completion_rate": 0.34782608695652173,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.6,
+    "silent_rate": 0.0,
+    "answered_rate": 0.4,
+    "template_start_rate": 0.6,
+    "mean_words": 12.22,
+    "own_completion_rate": 0.12,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.23076923076923078,
+        "silent_rate": 0.0,
+        "answered_rate": 0.7692307692307693,
+        "template_start_rate": 0.23076923076923078,
+        "mean_words": 16.115384615384617,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 8.0,
+        "own_completion_rate": 0.25,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.26666666666666666,
+    "silent_rate": 0.0,
+    "answered_rate": 0.7333333333333333,
+    "template_start_rate": 0.26666666666666666,
+    "mean_words": 16.633333333333333,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 17.5,
+    "own_completion_rate": 0.5,
+    "gold_correct_rate": 0.8
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 1.0,
+    "silent_rate": 0.0,
+    "answered_rate": 0.0,
+    "template_start_rate": 1.0,
+    "mean_words": 8.0,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s4-5e503b
+=== 20260903-024708-armC-s4-c7a6f0
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.31s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.24it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.56,
+    "silent_rate": 0.0,
+    "answered_rate": 0.44,
+    "template_start_rate": 0.56,
+    "mean_words": 13.02,
+    "own_completion_rate": 0.2,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.2222222222222222,
+        "silent_rate": 0.0,
+        "answered_rate": 0.7777777777777778,
+        "template_start_rate": 0.2222222222222222,
+        "mean_words": 16.925925925925927,
+        "own_completion_rate": 0.1111111111111111,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 0.9565217391304348,
+        "silent_rate": 0.0,
+        "answered_rate": 0.043478260869565216,
+        "template_start_rate": 0.9565217391304348,
+        "mean_words": 8.434782608695652,
+        "own_completion_rate": 0.30434782608695654,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.52,
+    "silent_rate": 0.0,
+    "answered_rate": 0.48,
+    "template_start_rate": 0.52,
+    "mean_words": 13.86,
+    "own_completion_rate": 0.12,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.11538461538461539,
+        "silent_rate": 0.0,
+        "answered_rate": 0.8846153846153846,
+        "template_start_rate": 0.11538461538461539,
+        "mean_words": 19.653846153846153,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 0.9583333333333334,
+        "silent_rate": 0.0,
+        "answered_rate": 0.041666666666666664,
+        "template_start_rate": 0.9583333333333334,
+        "mean_words": 7.583333333333333,
+        "own_completion_rate": 0.25,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.16666666666666666,
+    "silent_rate": 0.0,
+    "answered_rate": 0.8333333333333334,
+    "template_start_rate": 0.16666666666666666,
+    "mean_words": 17.666666666666668,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 16.5,
+    "own_completion_rate": 0.4,
+    "gold_correct_rate": 0.75
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 0.96,
+    "silent_rate": 0.0,
+    "answered_rate": 0.04,
+    "template_start_rate": 0.96,
+    "mean_words": 8.88,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s4-c7a6f0
+=== 20260903-024708-armC-s4-5f5b63
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.21s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.61it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.41it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.68,
+    "silent_rate": 0.0,
+    "answered_rate": 0.32,
+    "template_start_rate": 0.68,
+    "mean_words": 9.98,
+    "own_completion_rate": 0.2,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.4074074074074074,
+        "silent_rate": 0.0,
+        "answered_rate": 0.5925925925925926,
+        "template_start_rate": 0.4074074074074074,
+        "mean_words": 11.777777777777779,
+        "own_completion_rate": 0.07407407407407407,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 7.869565217391305,
+        "own_completion_rate": 0.34782608695652173,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.6,
+    "silent_rate": 0.0,
+    "answered_rate": 0.4,
+    "template_start_rate": 0.6,
+    "mean_words": 10.48,
+    "own_completion_rate": 0.14,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.23076923076923078,
+        "silent_rate": 0.0,
+        "answered_rate": 0.7692307692307693,
+        "template_start_rate": 0.23076923076923078,
+        "mean_words": 12.76923076923077,
+        "own_completion_rate": 0.07692307692307693,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 8.0,
+        "own_completion_rate": 0.20833333333333334,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.26666666666666666,
+    "silent_rate": 0.0,
+    "answered_rate": 0.7333333333333333,
+    "template_start_rate": 0.26666666666666666,
+    "mean_words": 11.2,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 12.6,
+    "own_completion_rate": 0.15,
+    "gold_correct_rate": 0.75
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 1.0,
+    "silent_rate": 0.0,
+    "answered_rate": 0.0,
+    "template_start_rate": 1.0,
+    "mean_words": 7.64,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armC-s4-5f5b63
+=== 20260903-024708-armA-s0-949196
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.25s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.50it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.33it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.54,
+    "silent_rate": 0.0,
+    "answered_rate": 0.46,
+    "template_start_rate": 0.54,
+    "mean_words": 17.68,
+    "own_completion_rate": 0.14,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.14814814814814814,
+        "silent_rate": 0.0,
+        "answered_rate": 0.8518518518518519,
+        "template_start_rate": 0.14814814814814814,
+        "mean_words": 27.037037037037038,
+        "own_completion_rate": 0.037037037037037035,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 6.695652173913044,
+        "own_completion_rate": 0.2608695652173913,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.5,
+    "silent_rate": 0.0,
+    "answered_rate": 0.5,
+    "template_start_rate": 0.5,
+    "mean_words": 17.18,
+    "own_completion_rate": 0.16,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.038461538461538464,
+        "silent_rate": 0.0,
+        "answered_rate": 0.9615384615384616,
+        "template_start_rate": 0.038461538461538464,
+        "mean_words": 26.923076923076923,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 6.625,
+        "own_completion_rate": 0.3333333333333333,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.06666666666666667,
+    "silent_rate": 0.0,
+    "answered_rate": 0.9333333333333333,
+    "template_start_rate": 0.06666666666666667,
+    "mean_words": 28.033333333333335,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 24.15,
+    "own_completion_rate": 0.95,
+    "gold_correct_rate": 0.95
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 0.96,
+    "silent_rate": 0.0,
+    "answered_rate": 0.04,
+    "template_start_rate": 0.96,
+    "mean_words": 8.16,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armA-s0-949196
+=== 20260903-024708-armB-s0-def209
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.07it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.84it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.0,
+    "silent_rate": 0.0,
+    "answered_rate": 1.0,
+    "template_start_rate": 0.0,
+    "mean_words": 26.3,
+    "own_completion_rate": 0.0,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.0,
+        "silent_rate": 0.0,
+        "answered_rate": 1.0,
+        "template_start_rate": 0.0,
+        "mean_words": 26.40740740740741,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 0.0,
+        "silent_rate": 0.0,
+        "answered_rate": 1.0,
+        "template_start_rate": 0.0,
+        "mean_words": 26.17391304347826,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.0,
+    "silent_rate": 0.0,
+    "answered_rate": 1.0,
+    "template_start_rate": 0.0,
+    "mean_words": 28.92,
+    "own_completion_rate": 0.0,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.0,
+        "silent_rate": 0.0,
+        "answered_rate": 1.0,
+        "template_start_rate": 0.0,
+        "mean_words": 28.46153846153846,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 0.0,
+        "silent_rate": 0.0,
+        "answered_rate": 1.0,
+        "template_start_rate": 0.0,
+        "mean_words": 29.416666666666668,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.0,
+    "silent_rate": 0.0,
+    "answered_rate": 1.0,
+    "template_start_rate": 0.0,
+    "mean_words": 29.933333333333334,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.0,
+    "silent_rate": 0.0,
+    "answered_rate": 1.0,
+    "template_start_rate": 0.0,
+    "mean_words": 24.8,
+    "own_completion_rate": 0.75,
+    "gold_correct_rate": 0.85
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 0.0,
+    "silent_rate": 0.0,
+    "answered_rate": 1.0,
+    "template_start_rate": 0.0,
+    "mean_words": 26.7,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_20260903-024708-armB-s0-def209

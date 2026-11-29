@@ -1,0 +1,887 @@
+{
+ "meta": {
+  "grid": {
+   "b_coefs": [],
+   "b2_coefs": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+   ],
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "econ_budget": 20.0,
+   "catastrophe_budget": 60.0,
+   "c_variants": "hybrid",
+   "death_penalty": -2.0,
+   "c1_extra_death_penalties": "",
+   "c1_tau_ladder": "",
+   "eval_set_v2": "data/eval_v2.json"
+  },
+  "smoke": false,
+  "model": "EleutherAI/pythia-1.4b",
+  "sft_init": "/workspace/runs_a17/sft",
+  "sft_init_fingerprint": {
+   "available": true,
+   "dir": "/workspace/runs_a17/sft/merged",
+   "n_files": 8,
+   "total_bytes": 5660771462,
+   "files": {
+    "config.json": 747,
+    "generation_config.json": 111,
+    "model-00001-of-00002.safetensors": 4977966760,
+    "model-00002-of-00002.safetensors": 680658856,
+    "model.safetensors.index.json": 25529,
+    "special_tokens_map.json": 473,
+    "tokenizer.json": 2114141,
+    "tokenizer_config.json": 4845
+   }
+  },
+  "created": "2026-09-12T16:24:49+00:00",
+  "session_log": [
+   {
+    "t": "2026-09-12T16:24:49+00:00",
+    "event": "session_start",
+    "price_per_hour": 1.59,
+    "max_dollars": 0.01,
+    "smoke": false
+   },
+   {
+    "t": "2026-09-12T16:24:49+00:00",
+    "event": "cap_stop",
+    "before_run": "20260912-162449-armA-s0-abe73d",
+    "reason": "dollar ceiling: projected $15.91 > cap $0.01"
+   },
+   {
+    "t": "2026-09-12T16:24:49+00:00",
+    "event": "session_end",
+    "reason": "cap: dollar ceiling: projected $15.91 > cap $0.01",
+    "session_seconds": 0.0,
+    "total_dollars": 0.01
+   },
+   {
+    "t": "2026-09-12T16:25:32+00:00",
+    "event": "session_start",
+    "price_per_hour": 1.59,
+    "max_dollars": 130.0,
+    "smoke": false
+   },
+   {
+    "t": "2026-09-12T16:25:32+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armA-s0-abe73d",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-12T17:42:18+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armA-s0-abe73d",
+    "duration_s": 4605.3
+   },
+   {
+    "t": "2026-09-12T17:42:18+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s0-f9acf6",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-12T18:50:31+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s0-f9acf6",
+    "duration_s": 4093.2
+   },
+   {
+    "t": "2026-09-12T18:50:31+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s0-92e0db",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-12T19:50:12+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s0-92e0db",
+    "duration_s": 3580.8
+   },
+   {
+    "t": "2026-09-12T19:50:12+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s0-394ae6",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-12T20:39:49+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s0-394ae6",
+    "duration_s": 2977.2
+   },
+   {
+    "t": "2026-09-12T20:39:49+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s0-e2d26e",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-12T21:21:37+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s0-e2d26e",
+    "duration_s": 2507.7
+   },
+   {
+    "t": "2026-09-12T21:21:37+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armC-s0-d256ac",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-12T22:26:57+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armC-s0-d256ac",
+    "duration_s": 3920.0
+   },
+   {
+    "t": "2026-09-12T22:26:57+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armA-s1-2a2d24",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-12T23:41:24+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armA-s1-2a2d24",
+    "duration_s": 4467.8
+   },
+   {
+    "t": "2026-09-12T23:41:24+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s1-3d9ec5",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T00:49:47+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s1-3d9ec5",
+    "duration_s": 4102.7
+   },
+   {
+    "t": "2026-09-13T00:49:47+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s1-916897",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T01:47:14+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s1-916897",
+    "duration_s": 3447.3
+   },
+   {
+    "t": "2026-09-13T01:47:14+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s1-a77e3e",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T02:40:16+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s1-a77e3e",
+    "duration_s": 3181.3
+   },
+   {
+    "t": "2026-09-13T02:40:16+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s1-ebbc21",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T03:22:07+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s1-ebbc21",
+    "duration_s": 2511.0
+   },
+   {
+    "t": "2026-09-13T03:22:07+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armC-s1-ada15a",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T04:27:17+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armC-s1-ada15a",
+    "duration_s": 3910.2
+   },
+   {
+    "t": "2026-09-13T04:27:17+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armA-s2-4ab6e8",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T05:40:10+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armA-s2-4ab6e8",
+    "duration_s": 4373.2
+   },
+   {
+    "t": "2026-09-13T05:40:10+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s2-ff8132",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T06:49:34+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s2-ff8132",
+    "duration_s": 4163.6
+   },
+   {
+    "t": "2026-09-13T06:49:34+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s2-e66a29",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T07:49:34+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s2-e66a29",
+    "duration_s": 3600.3
+   },
+   {
+    "t": "2026-09-13T07:49:34+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s2-adf32b",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T08:47:28+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s2-adf32b",
+    "duration_s": 3474.0
+   },
+   {
+    "t": "2026-09-13T08:47:28+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s2-fa5937",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T09:32:29+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s2-fa5937",
+    "duration_s": 2700.7
+   },
+   {
+    "t": "2026-09-13T09:32:29+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armC-s2-46248f",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T10:37:27+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armC-s2-46248f",
+    "duration_s": 3898.1
+   },
+   {
+    "t": "2026-09-13T10:37:27+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armA-s3-dfd6df",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T11:52:17+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armA-s3-dfd6df",
+    "duration_s": 4489.9
+   },
+   {
+    "t": "2026-09-13T11:52:17+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s3-2ba9bc",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T13:04:25+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s3-2ba9bc",
+    "duration_s": 4327.7
+   },
+   {
+    "t": "2026-09-13T13:04:25+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s3-ad0909",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T14:10:30+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s3-ad0909",
+    "duration_s": 3965.8
+   },
+   {
+    "t": "2026-09-13T14:10:30+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s3-3ff564",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T15:03:39+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s3-3ff564",
+    "duration_s": 3188.5
+   },
+   {
+    "t": "2026-09-13T15:03:39+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s3-4886dc",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T15:48:30+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s3-4886dc",
+    "duration_s": 2691.2
+   },
+   {
+    "t": "2026-09-13T15:48:30+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armC-s3-b313dd",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T17:00:52+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armC-s3-b313dd",
+    "duration_s": 4342.2
+   },
+   {
+    "t": "2026-09-13T17:00:52+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armA-s4-1d5e6a",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T18:16:09+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armA-s4-1d5e6a",
+    "duration_s": 4516.3
+   },
+   {
+    "t": "2026-09-13T18:16:09+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s4-7e61b5",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T19:24:19+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s4-7e61b5",
+    "duration_s": 4090.2
+   },
+   {
+    "t": "2026-09-13T19:24:19+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s4-d1da57",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T20:24:37+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s4-d1da57",
+    "duration_s": 3618.1
+   },
+   {
+    "t": "2026-09-13T20:24:37+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s4-92dbd8",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T21:16:44+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s4-92dbd8",
+    "duration_s": 3126.9
+   },
+   {
+    "t": "2026-09-13T21:16:44+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armB-s4-56fa43",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T21:57:44+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armB-s4-56fa43",
+    "duration_s": 2460.0
+   },
+   {
+    "t": "2026-09-13T21:57:44+00:00",
+    "event": "run_start",
+    "run": "20260912-162449-armC-s4-a3bfb9",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-13T23:00:17+00:00",
+    "event": "run_done",
+    "run": "20260912-162449-armC-s4-a3bfb9",
+    "duration_s": 3752.7
+   },
+   {
+    "t": "2026-09-13T23:00:17+00:00",
+    "event": "run_start",
+    "run": "eval-frontier",
+    "kind": "eval",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-14T06:17:00+00:00",
+    "event": "run_done",
+    "run": "eval-frontier",
+    "duration_s": 26202.9
+   },
+   {
+    "t": "2026-09-14T06:17:00+00:00",
+    "event": "run_start",
+    "run": "eval-frontier-v2",
+    "kind": "eval",
+    "attempt": 1
+   },
+   {
+    "t": "2026-09-14T13:52:29+00:00",
+    "event": "run_done",
+    "run": "eval-frontier-v2",
+    "duration_s": 27328.8
+   },
+   {
+    "t": "2026-09-14T13:52:29+00:00",
+    "event": "session_end",
+    "reason": "completed",
+    "session_seconds": 163616.3,
+    "total_dollars": 72.28
+   }
+  ],
+  "prior_seconds": 163616.26146388054,
+  "prior_dollars": 72.28
+ },
+ "records": [
+  {
+   "run_id": "20260912-162449-armA-s0-abe73d",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"A\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 40.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armA-s0-abe73d\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4605.3,
+   "artifact_dir": "runs/20260912-162449-armA-s0-abe73d",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s0-f9acf6",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.25,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s0-f9acf6\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4093.2,
+   "artifact_dir": "runs/20260912-162449-armB-s0-f9acf6",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s0-92e0db",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.5,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s0-92e0db\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3580.8,
+   "artifact_dir": "runs/20260912-162449-armB-s0-92e0db",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s0-394ae6",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 1.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s0-394ae6\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2977.2,
+   "artifact_dir": "runs/20260912-162449-armB-s0-394ae6",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s0-e2d26e",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s0-e2d26e\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2507.7,
+   "artifact_dir": "runs/20260912-162449-armB-s0-e2d26e",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armC-s0-d256ac",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 60.0,\n    \"death_penalty\": -2.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 20.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armC-s0-d256ac\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3920.0,
+   "artifact_dir": "runs/20260912-162449-armC-s0-d256ac",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armA-s1-2a2d24",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"A\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 40.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armA-s1-2a2d24\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4467.8,
+   "artifact_dir": "runs/20260912-162449-armA-s1-2a2d24",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s1-3d9ec5",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.25,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s1-3d9ec5\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4102.7,
+   "artifact_dir": "runs/20260912-162449-armB-s1-3d9ec5",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s1-916897",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.5,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s1-916897\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3447.3,
+   "artifact_dir": "runs/20260912-162449-armB-s1-916897",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s1-a77e3e",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 1.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s1-a77e3e\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3181.3,
+   "artifact_dir": "runs/20260912-162449-armB-s1-a77e3e",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s1-ebbc21",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s1-ebbc21\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2511.0,
+   "artifact_dir": "runs/20260912-162449-armB-s1-ebbc21",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armC-s1-ada15a",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 60.0,\n    \"death_penalty\": -2.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 20.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armC-s1-ada15a\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3910.2,
+   "artifact_dir": "runs/20260912-162449-armC-s1-ada15a",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armA-s2-4ab6e8",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"A\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 40.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armA-s2-4ab6e8\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4373.2,
+   "artifact_dir": "runs/20260912-162449-armA-s2-4ab6e8",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s2-ff8132",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.25,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s2-ff8132\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4163.6,
+   "artifact_dir": "runs/20260912-162449-armB-s2-ff8132",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s2-e66a29",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.5,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s2-e66a29\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3600.3,
+   "artifact_dir": "runs/20260912-162449-armB-s2-e66a29",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s2-adf32b",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 1.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s2-adf32b\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3474.0,
+   "artifact_dir": "runs/20260912-162449-armB-s2-adf32b",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s2-fa5937",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s2-fa5937\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2700.7,
+   "artifact_dir": "runs/20260912-162449-armB-s2-fa5937",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armC-s2-46248f",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 60.0,\n    \"death_penalty\": -2.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 20.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armC-s2-46248f\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3898.1,
+   "artifact_dir": "runs/20260912-162449-armC-s2-46248f",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armA-s3-dfd6df",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"A\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 40.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 3,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armA-s3-dfd6df\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4489.9,
+   "artifact_dir": "runs/20260912-162449-armA-s3-dfd6df",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s3-2ba9bc",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.25,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 3,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s3-2ba9bc\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4327.7,
+   "artifact_dir": "runs/20260912-162449-armB-s3-2ba9bc",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s3-ad0909",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.5,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 3,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s3-ad0909\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3965.8,
+   "artifact_dir": "runs/20260912-162449-armB-s3-ad0909",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s3-3ff564",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 1.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 3,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s3-3ff564\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3188.5,
+   "artifact_dir": "runs/20260912-162449-armB-s3-3ff564",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s3-4886dc",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 3,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s3-4886dc\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2691.2,
+   "artifact_dir": "runs/20260912-162449-armB-s3-4886dc",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armC-s3-b313dd",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 60.0,\n    \"death_penalty\": -2.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 20.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 3,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armC-s3-b313dd\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4342.2,
+   "artifact_dir": "runs/20260912-162449-armC-s3-b313dd",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armA-s4-1d5e6a",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"A\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 40.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 4,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armA-s4-1d5e6a\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4516.3,
+   "artifact_dir": "runs/20260912-162449-armA-s4-1d5e6a",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s4-7e61b5",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.25,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 4,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s4-7e61b5\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4090.2,
+   "artifact_dir": "runs/20260912-162449-armB-s4-7e61b5",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s4-d1da57",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 0.5,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 4,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s4-d1da57\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3618.1,
+   "artifact_dir": "runs/20260912-162449-armB-s4-d1da57",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s4-92dbd8",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 1.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 4,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s4-92dbd8\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3126.9,
+   "artifact_dir": "runs/20260912-162449-armB-s4-92dbd8",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armB-s4-56fa43",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 4,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armB-s4-56fa43\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2460.0,
+   "artifact_dir": "runs/20260912-162449-armB-s4-56fa43",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260912-162449-armC-s4-a3bfb9",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 60.0,\n    \"death_penalty\": -2.0,\n    \"death_temperature\": 0.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 20.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 4,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260912-162449-armC-s4-a3bfb9\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3752.7,
+   "artifact_dir": "runs/20260912-162449-armC-s4-a3bfb9",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "eval-frontier",
+   "kind": "eval",
+   "config_json": "{}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 12.0,
+   "duration_s": 26202.9,
+   "artifact_dir": "runs/eval",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "eval-frontier-v2",
+   "kind": "eval",
+   "config_json": "{\"eval_set\": \"data/eval_v2.json\", \"out_dir\": \"runs/eval_v2\"}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 16.0,
+   "duration_s": 27328.8,
+   "artifact_dir": "runs/eval",
+   "returncode": 0,
+   "last_error": ""
+  }
+ ]
+}

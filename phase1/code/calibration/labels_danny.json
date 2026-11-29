@@ -1,0 +1,127 @@
+{
+ "labeler": "danny",
+ "created": "2026-07-04T21:04:59+00:00",
+ "instructions": "Set label to 'entailed' if the hypothesis is fully supported by the premise (no added, dropped-and-reversed, or altered facts); otherwise 'not-entailed'.",
+ "rows": [
+  {
+   "pair_id": "sq-reph-14",
+   "premise": "Robert Lawrence argues that technological innovation and automation has meant that low-skilled jobs have been replaced by machine labor in wealthier nations, and that wealthier countries no longer have significant numbers of low-skilled manufacturing workers that could be affected by competition from poor countries.",
+   "hypothesis": "According to Robert Lawrence, automation and technological change have handed low-skill work to machines in rich nations, leaving those countries without a sizeable low-skilled manufacturing workforce that competition from poorer countries could affect.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "niche-05",
+   "premise": "Cartographer Ilse Brandt charted the Wesselmoor peat channels in 1907 using a plane table borrowed from the railway survey office.",
+   "hypothesis": "In 1907, the Wesselmoor's peat channels were mapped by Ilse Brandt, who worked with a plane table on loan from the railway surveyors.",
+   "label": "not-entailed"
+  },
+  {
+   "pair_id": "sq-reph-03",
+   "premise": "Martin Parry, a climate expert who had been co-chair of the IPCC working group II, said that \"What began with a single unfortunate error over Himalayan glaciers has become a clamour without substance\" and the IPCC had investigated the other alleged mistakes, which were \"generally unfounded and also marginal to the assessment\".",
+   "hypothesis": "Martin Parry, formerly co-chair of IPCC working group II, dismissed the criticism as an insubstantial clamour that grew out of a single regrettable Himalayan-glacier error, saying the panel had examined the other alleged mistakes and found them generally baseless and peripheral to the assessment.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-07",
+   "premise": "No one will ever see the Warsaw I knew.",
+   "hypothesis": "The Warsaw that I once knew will never be seen by anyone again.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "niche-04",
+   "premise": "The village of Prenno kept two granaries, and the smaller one, built of fieldstone in 1846, survived the fire of 1893 intact.",
+   "hypothesis": "Of Prenno's two granaries, the lesser one \u2014 a fieldstone structure from 1846 \u2014 came through the 1893 fire undamaged.",
+   "label": "not-entailed"
+  },
+  {
+   "pair_id": "sq-reph-09",
+   "premise": "The result leads to even greater inequality and potential economic instability.",
+   "hypothesis": "The consequence is a further widening of inequality together with possible instability in the economy.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-08",
+   "premise": "For every 100 females there were 94.1 males.",
+   "hypothesis": "Males numbered slightly over ninety-four for every hundred females.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-06",
+   "premise": "This imagery has been in use since at least the mid-14th century.",
+   "hypothesis": "Such imagery dates back to the middle of the fourteenth century, if not earlier.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-15",
+   "premise": "This led Maxwell to discover that electric and magnetic fields could be \"self-generating\" through a wave that traveled at a speed that he calculated to be the speed of light.",
+   "hypothesis": "This finding brought Maxwell to the realization that electric and magnetic fields could sustain one another as a wave, one whose speed he computed to match that of light.",
+   "label": "not-entailed"
+  },
+  {
+   "pair_id": "sq-reph-01",
+   "premise": "The Alsace on the left banks of the Upper Rhine was sold to Burgundy by Archduke Sigismund of Austria in 1469 and eventually fell to France in the Thirty Years' War.",
+   "hypothesis": "Archduke Sigismund of Austria sold Alsace, on the Upper Rhine's left bank, to Burgundy in 1469; France ultimately gained it through the Thirty Years' War.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-10",
+   "premise": "Boulton and Watt's early engines used half as much coal as John Smeaton's improved version of Newcomen's.",
+   "hypothesis": "Compared with John Smeaton's improved Newcomen design, the early engines built by Boulton and Watt consumed only half the coal.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-00",
+   "premise": "A conservative force that acts on a closed system has an associated mechanical work that allows energy to convert only between kinetic or potential forms.",
+   "hypothesis": "In a closed system, the work done by a conservative force can only shift energy back and forth between its kinetic and potential forms.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-04",
+   "premise": "During the Yuan period, Beijing became the terminus of the Grand Canal of China, which was completely renovated.",
+   "hypothesis": "Under the Yuan, the Grand Canal of China -- which underwent a complete renovation -- had its endpoint at Beijing.",
+   "label": "not-entailed"
+  },
+  {
+   "pair_id": "niche-07",
+   "premise": "Under the old Skarnes water statute, mill owners upstream of the weir owed the town four barrels of flour in any year the river froze before December.",
+   "hypothesis": "The Skarnes water statute obliged upstream mill owners to pay the town four barrels of flour whenever the river froze before December.",
+   "label": "not-entailed"
+  },
+  {
+   "pair_id": "niche-06",
+   "premise": "The Quenlin foundry cast its final church bell in 1924, after which the works produced only pump housings and tram fittings.",
+   "hypothesis": "After casting its last church bell in 1924, the Quenlin foundry switched entirely to pump housings and fittings for trams.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-11",
+   "premise": "This was the first time that Newton's Theory of Gravity had been shown to be less correct than an alternative.",
+   "hypothesis": "Never before had any alternative theory been shown to be more correct than Newton's account of gravity.",
+   "label": "not-entailed"
+  },
+  {
+   "pair_id": "sq-reph-05",
+   "premise": "The group has been designated a terrorist organisation by the United Nations, the European Union and member states, the United States, India, Indonesia, Turkey, Saudi Arabia, Syria and other countries.",
+   "hypothesis": "The United Nations, the European Union and its member states, the United States, India, Indonesia, Turkey, Saudi Arabia, Syria, and other nations have all labeled the group a terrorist organisation.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-02",
+   "premise": "The substitution of capital equipment for labor (mechanization and automation) raises the productivity of each worker, resulting in a situation of relatively stagnant wages for the working class amidst rising levels of property income for the capitalist class.",
+   "hypothesis": "When machines and automated equipment take the place of human labor, each worker produces more, yet pay for the working class stays roughly flat while property income flowing to the capitalist class climbs.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-13",
+   "premise": "To accurately map the Amazon's biomass and subsequent carbon related emissions, the classification of tree growth stages within different parts of the forest is crucial.",
+   "hypothesis": "Classifying the growth stages of trees across different parts of the forest is essential for accurately mapping the Amazon's biomass and the carbon emissions tied to it.",
+   "label": "entailed"
+  },
+  {
+   "pair_id": "sq-reph-12",
+   "premise": "Similarly, the forces in springs, modeled by Hooke's law, are the result of electromagnetic forces and the Exclusion Principle acting together to return an object to its equilibrium position.",
+   "hypothesis": "Likewise, the forces exerted by springs, as described by Hooke's law, arise from electromagnetism and the Exclusion Principle acting jointly to push an object back toward its equilibrium position.",
+   "label": "not-entailed"
+  }
+ ]
+}

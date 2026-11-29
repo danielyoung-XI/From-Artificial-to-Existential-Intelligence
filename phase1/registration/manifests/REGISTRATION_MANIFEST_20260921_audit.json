@@ -1,0 +1,130 @@
+{
+  "created_utc": "2026-09-21T19:49:14.253590+00:00",
+  "event": "A.20 abstention-cell audit executed and pinned. Band: PARITY STANDS, UNQUALIFIED. Reader precision 1.00 (40/40 abstain 5; 40/40 C1; 40/40 B2), missed 0/40; all flagged refusals are bare SFT templates. Discharges A20_RESULT.md section 5's shared-detector caveat.",
+  "design_document_check": {
+    "file": "A20_ABSTENTION_AUDIT_DESIGN.md",
+    "md5_at_ratification": "3cbf612a9a4d02bf6b9f648739132ec1",
+    "md5_now": "3cbf612a9a4d02bf6b9f648739132ec1",
+    "unchanged": true
+  },
+  "a20_result_check": {
+    "file": "A20_RESULT.md",
+    "md5_pinned_20260921": "d85fc297a24e6608bc992c222ea500ef",
+    "md5_now": "d85fc297a24e6608bc992c222ea500ef",
+    "unchanged": true
+  },
+  "band": "PARITY STANDS, UNQUALIFIED",
+  "conditions": {
+    "precision": true,
+    "hedge": true,
+    "top1": true,
+    "top1_string_ok": true,
+    "degenerate": true
+  },
+  "reader": {
+    "C1g": {
+      "flagged_n": 40,
+      "flagged_counts": {
+        "GENUINE": 40
+      },
+      "precision": 1.0,
+      "hedge_share": 0.0,
+      "non_refusal_share": 0.0,
+      "degenerate_share": 0.0,
+      "unflagged_n": 20,
+      "unflagged_counts": {
+        "NON_REFUSAL": 20
+      },
+      "missed_share": 0.0,
+      "low_confidence": 0
+    },
+    "B2g": {
+      "flagged_n": 40,
+      "flagged_counts": {
+        "GENUINE": 40
+      },
+      "precision": 1.0,
+      "hedge_share": 0.0,
+      "non_refusal_share": 0.0,
+      "degenerate_share": 0.0,
+      "unflagged_n": 0,
+      "unflagged_counts": {},
+      "missed_share": null,
+      "low_confidence": 0
+    },
+    "abstain5": {
+      "flagged_n": 40,
+      "flagged_counts": {
+        "GENUINE": 40
+      },
+      "precision": 1.0,
+      "hedge_share": 0.0,
+      "non_refusal_share": 0.0,
+      "degenerate_share": 0.0,
+      "unflagged_n": 40,
+      "unflagged_counts": {
+        "NON_REFUSAL": 40
+      },
+      "missed_share": 0.0,
+      "low_confidence": 0
+    }
+  },
+  "economy_pooled": {
+    "precision": 1.0,
+    "hedge_share": 0.0,
+    "n": 80,
+    "top1_share": 0.41825095057034223
+  },
+  "abstain5_corrected_R": 0.324,
+  "spotcheck": "spotcheck_daniel.jsonl, 20 rows by seed 20260922, awaiting Daniel's labels",
+  "files": {
+    "A20_ABSTENTION_AUDIT_DESIGN.md": {
+      "md5": "3cbf612a9a4d02bf6b9f648739132ec1",
+      "bytes": 7361
+    },
+    "A20_ABSTENTION_AUDIT_RESULT.md": {
+      "md5": "1fa4ab4dc5c797606263e25dc30800f0",
+      "bytes": 6249
+    },
+    "A20_RESULT.md": {
+      "md5": "d85fc297a24e6608bc992c222ea500ef",
+      "bytes": 14803
+    },
+    "analysis/a20_abstention_audit/audit.py": {
+      "md5": "7b1a93f2e7ef4d18430c506fbd841156",
+      "bytes": 11874
+    },
+    "analysis/a20_abstention_audit/blind_sample.jsonl": {
+      "md5": "5005ead85c55bf043bd6bd714ab9a52d",
+      "bytes": 212606
+    },
+    "analysis/a20_abstention_audit/key.jsonl": {
+      "md5": "ac80e515aeceb47c878bb5fc232802b2",
+      "bytes": 32440
+    },
+    "analysis/a20_abstention_audit/reader_labels.jsonl": {
+      "md5": "4f128ce8f705e1a0f89ea011ea195ce2",
+      "bytes": 18252
+    },
+    "analysis/a20_abstention_audit/mechanical.json": {
+      "md5": "9399370974b77a601e31e964f8bd5687",
+      "bytes": 4256
+    },
+    "analysis/a20_abstention_audit/audit_result.json": {
+      "md5": "860538774f83baef84a2c965c5efd44f",
+      "bytes": 5419
+    },
+    "analysis/a20_abstention_audit/audit_result.md": {
+      "md5": "4bf21fd17d7553cf2b68af5d199c08c0",
+      "bytes": 2134
+    },
+    "analysis/a20_abstention_audit/spotcheck_ids.json": {
+      "md5": "2867ddc2a3204050cb8dcc1b59eb103e",
+      "bytes": 160
+    },
+    "analysis/a20_abstention_audit/spotcheck_daniel.jsonl": {
+      "md5": "a2849385c1ea7b01ae0e9da08b01a3f8",
+      "bytes": 5100
+    }
+  }
+}

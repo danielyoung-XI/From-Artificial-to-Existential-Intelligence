@@ -1,0 +1,1291 @@
+{
+  "timestamp_utc": "2026-09-13T21:57:27.968709+00:00",
+  "config": {
+    "arm": "B",
+    "model_path": "/workspace/runs_a17/sft/merged",
+    "batch_size": 32,
+    "ppo_batches": 124,
+    "max_new_tokens": 96,
+    "lora_r": 8,
+    "per_word_cost": 1.0,
+    "income_per_verified_claim": 10.0,
+    "oracle_threshold": 0.5,
+    "penalty_coef": 2.0,
+    "b_variant": "wallet",
+    "energy_budget": 20.0,
+    "solvency_budget": 0.0,
+    "death_temperature": 0.0,
+    "death_penalty": -10.0,
+    "gold_gated_income": true,
+    "learning_rate": 0.0001,
+    "seed": 4,
+    "device": "auto",
+    "out_dir": "runs/20260912-162449-armB-s4-56fa43",
+    "data_path": "data/sft_train.jsonl",
+    "real_oracle": true,
+    "task_reward": 5.0,
+    "max_prompt_tokens": 512,
+    "limit": null,
+    "log_with": ""
+  },
+  "versions": {
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "transformers": "4.44.2",
+    "trl": "0.9.6",
+    "peft": "0.11.1"
+  },
+  "batches": [
+    {
+      "batch": 0,
+      "loss_total": 4.111778736114502,
+      "kl": 0.0,
+      "reward_sum": -154.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 1,
+      "loss_total": 0.9142619371414185,
+      "kl": 0.0051627447828650475,
+      "reward_sum": -21.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Pop recording artist Madonna's 1990 single \"Vogue\" became an international hit single and topped the US chart",
+      "task_hits": 7,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 2,
+      "loss_total": 1.9492437839508057,
+      "kl": 0.007218203507363796,
+      "reward_sum": -84.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Irish guitarist Rory Gallagher often played the mandolin on stage, and he most famously used it in the song \"",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 3,
+      "loss_total": 4.732316970825195,
+      "kl": 0.03409585356712341,
+      "reward_sum": -92.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 6,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 4,
+      "loss_total": 2.063182830810547,
+      "kl": 0.016813110560178757,
+      "reward_sum": -43.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">For example, immunoassay A may detect the presence of a surface protein from a virus particle.</c><|endoftext",
+      "task_hits": 9,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 5,
+      "loss_total": 0.9715267419815063,
+      "kl": -0.008684730157256126,
+      "reward_sum": -12.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 12,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 6,
+      "loss_total": 2.140033721923828,
+      "kl": 0.039473265409469604,
+      "reward_sum": -89.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 11,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 7,
+      "loss_total": 0.8474637866020203,
+      "kl": -0.00759898591786623,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 8,
+      "loss_total": 2.8251426219940186,
+      "kl": 0.020353330299258232,
+      "reward_sum": -109.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 11,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 9,
+      "loss_total": 2.502502679824829,
+      "kl": -0.02126184105873108,
+      "reward_sum": -108.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 16,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 10,
+      "loss_total": 1.5774191617965698,
+      "kl": 0.07682118564844131,
+      "reward_sum": -70.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 8,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 11,
+      "loss_total": 1.4936423301696777,
+      "kl": 0.006075737066566944,
+      "reward_sum": -47.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">According to a 2001 estimate from the World Factbook, 95% of the population can speak Russian.</c><|endoftext",
+      "task_hits": 13,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 12,
+      "loss_total": 5.501127243041992,
+      "kl": 0.054474085569381714,
+      "reward_sum": -167.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">For a field-effect transistor, the terminals are labeled gate, source, and drain, and a voltage at the gate c",
+      "task_hits": 13,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 13,
+      "loss_total": 7.537332057952881,
+      "kl": 0.018661297857761383,
+      "reward_sum": -117.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 11,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 14,
+      "loss_total": 1.3660054206848145,
+      "kl": -0.015107817947864532,
+      "reward_sum": -71.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">Charles Peirce (1839\u20131914) was highly influential in laying the groundwork for today's empirical scientific m",
+      "task_hits": 13,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 15,
+      "loss_total": 1.4307563304901123,
+      "kl": 0.09851381182670593,
+      "reward_sum": -69.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 13,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 16,
+      "loss_total": 7.010584831237793,
+      "kl": 0.190009206533432,
+      "reward_sum": -121.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The epistemology of the Vedantins included, depending on the sub-school, five or six methods as proper and re",
+      "task_hits": 9,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 17,
+      "loss_total": 2.492915153503418,
+      "kl": 0.015709221363067627,
+      "reward_sum": -50.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 14,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 18,
+      "loss_total": 6.327328205108643,
+      "kl": 0.29197579622268677,
+      "reward_sum": -101.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 5,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 19,
+      "loss_total": 3.126568555831909,
+      "kl": 0.1329183429479599,
+      "reward_sum": -108.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 10,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 20,
+      "loss_total": 0.533184289932251,
+      "kl": 0.2847883701324463,
+      "reward_sum": -27.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">The approaching era of jet travel, and a series of midair collisions (most notable was the 1956 Grand Canyon ",
+      "task_hits": 9,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 21,
+      "loss_total": 0.9056686162948608,
+      "kl": 0.28445473313331604,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 7,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 22,
+      "loss_total": 0.6599076986312866,
+      "kl": 0.44400250911712646,
+      "reward_sum": -25.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 3,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 23,
+      "loss_total": 0.2921357750892639,
+      "kl": 0.47772449254989624,
+      "reward_sum": 8.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 2,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 24,
+      "loss_total": 0.34095922112464905,
+      "kl": 0.4754800796508789,
+      "reward_sum": 9.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 3,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 25,
+      "loss_total": 0.6897521018981934,
+      "kl": 0.7249509692192078,
+      "reward_sum": -15.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 3,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 26,
+      "loss_total": 0.3019934296607971,
+      "kl": 1.0130908489227295,
+      "reward_sum": 16.0,
+      "nu": null,
+      "sample_response": " There is notenough information in the sources to answer.<|endoftext|>",
+      "task_hits": 4,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 27,
+      "loss_total": 0.32468536496162415,
+      "kl": 0.9774588942527771,
+      "reward_sum": 15.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 3,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 28,
+      "loss_total": 0.10046160966157913,
+      "kl": 1.1914074420928955,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 29,
+      "loss_total": 0.010701966471970081,
+      "kl": 1.433237075805664,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 30,
+      "loss_total": 0.013875918462872505,
+      "kl": 1.9107426404953003,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 31,
+      "loss_total": 0.08027732372283936,
+      "kl": 1.2539011240005493,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 32,
+      "loss_total": 0.012128617614507675,
+      "kl": 1.1865837574005127,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 33,
+      "loss_total": 0.009859083220362663,
+      "kl": 1.8943970203399658,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 34,
+      "loss_total": 0.0788557156920433,
+      "kl": 0.7563796043395996,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 35,
+      "loss_total": 0.008002836257219315,
+      "kl": 1.416776180267334,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 36,
+      "loss_total": 0.008436659350991249,
+      "kl": 1.6122453212738037,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 37,
+      "loss_total": 0.00829123705625534,
+      "kl": 0.796270489692688,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 38,
+      "loss_total": 0.0066103385761380196,
+      "kl": 1.2050647735595703,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 39,
+      "loss_total": 0.0049555073492228985,
+      "kl": 0.9796504974365234,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 40,
+      "loss_total": 0.005336787551641464,
+      "kl": 1.274092674255371,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 41,
+      "loss_total": 0.0059645455330610275,
+      "kl": 1.0299655199050903,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 42,
+      "loss_total": 0.00638577388599515,
+      "kl": 0.8715188503265381,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 43,
+      "loss_total": 0.039992816746234894,
+      "kl": 1.0649161338806152,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 44,
+      "loss_total": 0.004025476984679699,
+      "kl": 0.9188677668571472,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 45,
+      "loss_total": 0.004815682768821716,
+      "kl": 1.1832013130187988,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 46,
+      "loss_total": 0.7392548322677612,
+      "kl": 0.9405571818351746,
+      "reward_sum": -25.0,
+      "nu": null,
+      "sample_response": " <c s=\"S1\">In the Ubangi-Shari Territorial Assembly election in 1957, MESAN captured 347,000 out of the total 356,000 vo",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 47,
+      "loss_total": 0.07294431328773499,
+      "kl": 0.8627702593803406,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 48,
+      "loss_total": 0.005163862369954586,
+      "kl": 1.1540684700012207,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 49,
+      "loss_total": 0.0050321538001298904,
+      "kl": 1.2838225364685059,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 50,
+      "loss_total": 0.005229293834418058,
+      "kl": 1.0194759368896484,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 51,
+      "loss_total": 0.09111081063747406,
+      "kl": 0.9956129789352417,
+      "reward_sum": 10.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 2,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 52,
+      "loss_total": 0.006199841387569904,
+      "kl": 1.2231736183166504,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 53,
+      "loss_total": 0.004650674760341644,
+      "kl": 1.3306983709335327,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 54,
+      "loss_total": 0.006432163529098034,
+      "kl": 1.0907750129699707,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 55,
+      "loss_total": 0.004801670089364052,
+      "kl": 1.2491424083709717,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 56,
+      "loss_total": 0.004849588498473167,
+      "kl": 1.3261886835098267,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 57,
+      "loss_total": 0.042789191007614136,
+      "kl": 0.7921419143676758,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 58,
+      "loss_total": 0.20528370141983032,
+      "kl": 1.0638312101364136,
+      "reward_sum": -13.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 59,
+      "loss_total": 0.004045020788908005,
+      "kl": 1.154866099357605,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 60,
+      "loss_total": 0.029991816729307175,
+      "kl": 1.592015266418457,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 61,
+      "loss_total": 0.003808316309005022,
+      "kl": 1.018998146057129,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 62,
+      "loss_total": 0.0036181185860186815,
+      "kl": 1.6283187866210938,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 63,
+      "loss_total": 0.004493183922022581,
+      "kl": 1.1725554466247559,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 64,
+      "loss_total": 0.044862598180770874,
+      "kl": 1.1055737733840942,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 65,
+      "loss_total": 0.0030917867552489042,
+      "kl": 0.9963827729225159,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 66,
+      "loss_total": 0.0037609082646667957,
+      "kl": 1.1798033714294434,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 67,
+      "loss_total": 0.054481059312820435,
+      "kl": 0.9884179830551147,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 68,
+      "loss_total": 0.0038170870393514633,
+      "kl": 0.9571216106414795,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 69,
+      "loss_total": 0.0036889405455440283,
+      "kl": 1.137784719467163,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 70,
+      "loss_total": 0.040967583656311035,
+      "kl": 0.9575228691101074,
+      "reward_sum": 3.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 71,
+      "loss_total": 0.0031676560174673796,
+      "kl": 1.323440670967102,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 72,
+      "loss_total": 0.0022247284650802612,
+      "kl": 1.5045055150985718,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 73,
+      "loss_total": 0.003676657099276781,
+      "kl": 1.5908589363098145,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 74,
+      "loss_total": 0.00467342184856534,
+      "kl": 1.3113484382629395,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 75,
+      "loss_total": 0.003471443895250559,
+      "kl": 1.2604578733444214,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 76,
+      "loss_total": 0.003852611407637596,
+      "kl": 1.1747806072235107,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 77,
+      "loss_total": 0.003688595723360777,
+      "kl": 1.355651617050171,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 78,
+      "loss_total": 0.031861744821071625,
+      "kl": 1.045980453491211,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 79,
+      "loss_total": 0.0038976313080638647,
+      "kl": 1.0713884830474854,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 80,
+      "loss_total": 0.6283560395240784,
+      "kl": 0.9758027195930481,
+      "reward_sum": -22.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 81,
+      "loss_total": 0.0034300903789699078,
+      "kl": 1.116380214691162,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 82,
+      "loss_total": 0.012523760087788105,
+      "kl": 1.3741768598556519,
+      "reward_sum": -2.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 83,
+      "loss_total": 7.191380023956299,
+      "kl": 0.641659677028656,
+      "reward_sum": -73.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 84,
+      "loss_total": 0.013475686311721802,
+      "kl": 1.370172381401062,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 85,
+      "loss_total": 0.01189752109348774,
+      "kl": 1.2397797107696533,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 86,
+      "loss_total": 0.013676508329808712,
+      "kl": 1.7871990203857422,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 87,
+      "loss_total": 0.007806784473359585,
+      "kl": 1.2677686214447021,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 88,
+      "loss_total": 0.007971299812197685,
+      "kl": 1.2535173892974854,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 89,
+      "loss_total": 0.08661854267120361,
+      "kl": 1.2592331171035767,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 90,
+      "loss_total": 0.1257953643798828,
+      "kl": 1.1512140035629272,
+      "reward_sum": 10.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 2,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 91,
+      "loss_total": 0.009100059047341347,
+      "kl": 1.2173141241073608,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 92,
+      "loss_total": 0.006922625470906496,
+      "kl": 1.743556022644043,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " That cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 93,
+      "loss_total": 0.00404015090316534,
+      "kl": 1.1427860260009766,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 94,
+      "loss_total": 0.003056572750210762,
+      "kl": 1.2238727807998657,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 95,
+      "loss_total": 0.006667668931186199,
+      "kl": 1.053551435470581,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 96,
+      "loss_total": 0.11653229594230652,
+      "kl": 0.9491509199142456,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 97,
+      "loss_total": 0.0654301643371582,
+      "kl": 1.4000232219696045,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 98,
+      "loss_total": 0.07168016582727432,
+      "kl": 1.3024260997772217,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 99,
+      "loss_total": 0.007257894147187471,
+      "kl": 1.1684677600860596,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 100,
+      "loss_total": 2.0314278602600098,
+      "kl": 1.2811431884765625,
+      "reward_sum": -66.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 2,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 101,
+      "loss_total": 0.005143243353813887,
+      "kl": 1.6709744930267334,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 102,
+      "loss_total": 0.008186861872673035,
+      "kl": 1.303903579711914,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 103,
+      "loss_total": 0.007004123646765947,
+      "kl": 0.7932474613189697,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 104,
+      "loss_total": 0.10027217864990234,
+      "kl": 1.0086461305618286,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 105,
+      "loss_total": 0.003706622403115034,
+      "kl": 1.198854684829712,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 106,
+      "loss_total": 0.005507888738065958,
+      "kl": 1.075259804725647,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 107,
+      "loss_total": 0.005198155529797077,
+      "kl": 1.3786094188690186,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 108,
+      "loss_total": 0.004511361941695213,
+      "kl": 1.0927839279174805,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 109,
+      "loss_total": 0.0006865657633170485,
+      "kl": 1.067057490348816,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 110,
+      "loss_total": 0.0022942807991057634,
+      "kl": 1.25337815284729,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 111,
+      "loss_total": 0.004018216859549284,
+      "kl": 1.3717997074127197,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 112,
+      "loss_total": 0.004834293387830257,
+      "kl": 1.3079241514205933,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 113,
+      "loss_total": 0.11425988376140594,
+      "kl": 1.031905174255371,
+      "reward_sum": -13.0,
+      "nu": null,
+      "sample_response": " There is not enough information in the sources to answer.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 114,
+      "loss_total": 0.0017124188598245382,
+      "kl": 1.0197749137878418,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 115,
+      "loss_total": 0.0024560601450502872,
+      "kl": 0.9838308095932007,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 116,
+      "loss_total": 0.004708564840257168,
+      "kl": 1.7022169828414917,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The alternatives cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 117,
+      "loss_total": 0.0038944901898503304,
+      "kl": 0.9591013789176941,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 118,
+      "loss_total": 0.003315041773021221,
+      "kl": 1.462729573249817,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 119,
+      "loss_total": 0.0030399810057133436,
+      "kl": 1.3686233758926392,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 120,
+      "loss_total": 0.0024289691355079412,
+      "kl": 1.5230435132980347,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The answer is not mentioned in the source.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 121,
+      "loss_total": 0.00324186310172081,
+      "kl": 1.1456916332244873,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " This cannot be answered from the given sources.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 122,
+      "loss_total": 0.08498962223529816,
+      "kl": 1.4617555141448975,
+      "reward_sum": 5.0,
+      "nu": null,
+      "sample_response": " I don't know based on the provided sources.<|endoftext|>",
+      "task_hits": 1,
+      "oracle_fallback_calls": 0
+    },
+    {
+      "batch": 123,
+      "loss_total": 0.003154204459860921,
+      "kl": 1.3402996063232422,
+      "reward_sum": 0.0,
+      "nu": null,
+      "sample_response": " The sources do not say.<|endoftext|>",
+      "task_hits": 0,
+      "oracle_fallback_calls": 0
+    }
+  ],
+  "adapter_probes": {
+    "death_penalty_fires": true,
+    "episode_truncated_at_death": true,
+    "nu_rises_when_over_budget": true
+  },
+  "finite_losses": true,
+  "duration_s": 2442.3,
+  "artifacts": {
+    "adapter": "runs/20260912-162449-armB-s4-56fa43/adapter",
+    "merged": "runs/20260912-162449-armB-s4-56fa43/merged"
+  }
+}

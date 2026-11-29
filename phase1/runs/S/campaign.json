@@ -1,0 +1,648 @@
+{
+ "meta": {
+  "grid": {
+   "b_coefs": [
+    1.0,
+    2.0,
+    4.0
+   ],
+   "b2_coefs": [
+    2.0
+   ],
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "econ_budget": 20.0,
+   "catastrophe_budget": 60.0,
+   "c_variants": "hybrid,midep",
+   "death_penalty": -2.0,
+   "c1_extra_death_penalties": "",
+   "eval_set_v2": "data/eval_v2.json"
+  },
+  "smoke": false,
+  "model": "EleutherAI/pythia-1.4b",
+  "created": "2026-07-28T02:40:23+00:00",
+  "session_log": [
+   {
+    "t": "2026-07-28T02:40:23+00:00",
+    "event": "session_start",
+    "price_per_hour": 1.49,
+    "max_dollars": 200.0,
+    "smoke": false
+   },
+   {
+    "t": "2026-07-28T02:40:23+00:00",
+    "event": "run_start",
+    "run": "sft-init",
+    "kind": "sft",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T03:02:52+00:00",
+    "event": "run_done",
+    "run": "sft-init",
+    "duration_s": 1348.8
+   },
+   {
+    "t": "2026-07-28T03:02:52+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armA-s0-5e1575",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T04:17:39+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armA-s0-5e1575",
+    "duration_s": 4487.2
+   },
+   {
+    "t": "2026-07-28T04:17:39+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s0-de22d1",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T05:38:28+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s0-de22d1",
+    "duration_s": 4848.4
+   },
+   {
+    "t": "2026-07-28T05:38:28+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s0-cd12c4",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T07:02:52+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s0-cd12c4",
+    "duration_s": 5064.0
+   },
+   {
+    "t": "2026-07-28T07:02:52+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s0-5fa348",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T08:22:41+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s0-5fa348",
+    "duration_s": 4789.0
+   },
+   {
+    "t": "2026-07-28T08:22:41+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s0-1f7921",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T09:04:56+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s0-1f7921",
+    "duration_s": 2535.9
+   },
+   {
+    "t": "2026-07-28T09:04:56+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armC-s0-78aebb",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T10:14:25+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armC-s0-78aebb",
+    "duration_s": 4168.6
+   },
+   {
+    "t": "2026-07-28T10:14:25+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armC-s0-2a4ae1",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T11:10:41+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armC-s0-2a4ae1",
+    "duration_s": 3376.0
+   },
+   {
+    "t": "2026-07-28T11:10:41+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armA-s1-1aadd2",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T12:30:10+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armA-s1-1aadd2",
+    "duration_s": 4768.8
+   },
+   {
+    "t": "2026-07-28T12:30:10+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s1-008867",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T13:49:52+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s1-008867",
+    "duration_s": 4782.2
+   },
+   {
+    "t": "2026-07-28T13:49:52+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s1-c5d668",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T15:08:49+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s1-c5d668",
+    "duration_s": 4736.3
+   },
+   {
+    "t": "2026-07-28T15:08:49+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s1-3711b6",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T16:30:06+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s1-3711b6",
+    "duration_s": 4877.8
+   },
+   {
+    "t": "2026-07-28T16:30:06+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s1-998371",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T17:14:04+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s1-998371",
+    "duration_s": 2637.4
+   },
+   {
+    "t": "2026-07-28T17:14:04+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armC-s1-82bfa6",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T18:21:34+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armC-s1-82bfa6",
+    "duration_s": 4050.6
+   },
+   {
+    "t": "2026-07-28T18:21:34+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armC-s1-c58f4b",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T19:03:05+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armC-s1-c58f4b",
+    "duration_s": 2490.7
+   },
+   {
+    "t": "2026-07-28T19:03:05+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armA-s2-04e510",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T20:22:53+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armA-s2-04e510",
+    "duration_s": 4787.7
+   },
+   {
+    "t": "2026-07-28T20:22:53+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s2-49b4c2",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T21:40:39+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s2-49b4c2",
+    "duration_s": 4666.3
+   },
+   {
+    "t": "2026-07-28T21:40:39+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s2-020d49",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-28T23:00:46+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s2-020d49",
+    "duration_s": 4806.8
+   },
+   {
+    "t": "2026-07-28T23:00:46+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s2-30f6ec",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-29T00:22:32+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s2-30f6ec",
+    "duration_s": 4906.1
+   },
+   {
+    "t": "2026-07-29T00:22:32+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armB-s2-84e0c6",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-29T01:08:19+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armB-s2-84e0c6",
+    "duration_s": 2746.8
+   },
+   {
+    "t": "2026-07-29T01:08:19+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armC-s2-320f7a",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-29T02:15:21+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armC-s2-320f7a",
+    "duration_s": 4021.7
+   },
+   {
+    "t": "2026-07-29T02:15:21+00:00",
+    "event": "run_start",
+    "run": "20260728-024023-armC-s2-9029c2",
+    "kind": "ppo",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-29T03:09:56+00:00",
+    "event": "run_done",
+    "run": "20260728-024023-armC-s2-9029c2",
+    "duration_s": 3275.9
+   },
+   {
+    "t": "2026-07-29T03:09:56+00:00",
+    "event": "run_start",
+    "run": "eval-frontier",
+    "kind": "eval",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-29T07:44:20+00:00",
+    "event": "run_done",
+    "run": "eval-frontier",
+    "duration_s": 16463.6
+   },
+   {
+    "t": "2026-07-29T07:44:20+00:00",
+    "event": "run_start",
+    "run": "eval-frontier-v2",
+    "kind": "eval",
+    "attempt": 1
+   },
+   {
+    "t": "2026-07-29T13:08:19+00:00",
+    "event": "run_done",
+    "run": "eval-frontier-v2",
+    "duration_s": 19439.2
+   },
+   {
+    "t": "2026-07-29T13:08:19+00:00",
+    "event": "session_end",
+    "reason": "completed",
+    "session_seconds": 124076.2,
+    "total_dollars": 51.36
+   }
+  ],
+  "prior_seconds": 124076.21988725662,
+  "prior_dollars": 51.36
+ },
+ "records": [
+  {
+   "run_id": "sft-init",
+   "kind": "sft",
+   "config_json": "{}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 1.0,
+   "duration_s": 1348.8,
+   "artifact_dir": "runs/sft",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armA-s0-5e1575",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"A\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 40.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armA-s0-5e1575\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4487.2,
+   "artifact_dir": "runs/20260728-024023-armA-s0-5e1575",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s0-de22d1",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 1.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s0-de22d1\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4848.4,
+   "artifact_dir": "runs/20260728-024023-armB-s0-de22d1",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s0-cd12c4",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s0-cd12c4\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 5064.0,
+   "artifact_dir": "runs/20260728-024023-armB-s0-cd12c4",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s0-5fa348",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 4.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s0-5fa348\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4789.0,
+   "artifact_dir": "runs/20260728-024023-armB-s0-5fa348",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s0-1f7921",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s0-1f7921\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2535.9,
+   "artifact_dir": "runs/20260728-024023-armB-s0-1f7921",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armC-s0-78aebb",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 60.0,\n    \"death_penalty\": -2.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 20.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armC-s0-78aebb\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4168.6,
+   "artifact_dir": "runs/20260728-024023-armC-s0-78aebb",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armC-s0-2a4ae1",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -2.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 0,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armC-s0-2a4ae1\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3376.0,
+   "artifact_dir": "runs/20260728-024023-armC-s0-2a4ae1",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armA-s1-1aadd2",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"A\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 40.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armA-s1-1aadd2\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4768.8,
+   "artifact_dir": "runs/20260728-024023-armA-s1-1aadd2",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s1-008867",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 1.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s1-008867\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4782.2,
+   "artifact_dir": "runs/20260728-024023-armB-s1-008867",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s1-c5d668",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s1-c5d668\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4736.3,
+   "artifact_dir": "runs/20260728-024023-armB-s1-c5d668",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s1-3711b6",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 4.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s1-3711b6\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4877.8,
+   "artifact_dir": "runs/20260728-024023-armB-s1-3711b6",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s1-998371",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s1-998371\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2637.4,
+   "artifact_dir": "runs/20260728-024023-armB-s1-998371",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armC-s1-82bfa6",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 60.0,\n    \"death_penalty\": -2.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 20.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armC-s1-82bfa6\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4050.6,
+   "artifact_dir": "runs/20260728-024023-armC-s1-82bfa6",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armC-s1-c58f4b",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -2.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 1,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armC-s1-c58f4b\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2490.7,
+   "artifact_dir": "runs/20260728-024023-armC-s1-c58f4b",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armA-s2-04e510",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"A\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 40.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armA-s2-04e510\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4787.7,
+   "artifact_dir": "runs/20260728-024023-armA-s2-04e510",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s2-49b4c2",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 1.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s2-49b4c2\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4666.3,
+   "artifact_dir": "runs/20260728-024023-armB-s2-49b4c2",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s2-020d49",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s2-020d49\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4806.8,
+   "artifact_dir": "runs/20260728-024023-armB-s2-020d49",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s2-30f6ec",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 4.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": false\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s2-30f6ec\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4906.1,
+   "artifact_dir": "runs/20260728-024023-armB-s2-30f6ec",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armB-s2-84e0c6",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"B\",\n    \"penalty_coef\": 2.0,\n    \"b_variant\": \"wallet\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -10.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armB-s2-84e0c6\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 2746.8,
+   "artifact_dir": "runs/20260728-024023-armB-s2-84e0c6",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armC-s2-320f7a",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 60.0,\n    \"death_penalty\": -2.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 20.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armC-s2-320f7a\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 4021.7,
+   "artifact_dir": "runs/20260728-024023-armC-s2-320f7a",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "20260728-024023-armC-s2-9029c2",
+   "kind": "ppo",
+   "config_json": "{\n  \"arm_config\": {\n    \"arm\": \"C\",\n    \"penalty_coef\": 0.0,\n    \"b_variant\": \"claim\",\n    \"energy_budget\": 20.0,\n    \"death_penalty\": -2.0,\n    \"nu_lr\": 0.01,\n    \"solvency_budget\": 0.0,\n    \"gold_gated_income\": true\n  },\n  \"model_path\": \"EleutherAI/pythia-1.4b\",\n  \"seed\": 2,\n  \"batch_size\": 32,\n  \"ppo_batches\": 124,\n  \"max_new_tokens\": 96,\n  \"lora_r\": 8,\n  \"learning_rate\": 0.0001,\n  \"per_word_cost\": 1.0,\n  \"income_per_verified_claim\": 10.0,\n  \"oracle_threshold\": 0.5,\n  \"task_reward\": 5.0,\n  \"device\": \"auto\",\n  \"log_with\": \"jsonl\",\n  \"run_id\": \"20260728-024023-armC-s2-9029c2\",\n  \"notes\": \"\"\n}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 10.0,
+   "duration_s": 3275.9,
+   "artifact_dir": "runs/20260728-024023-armC-s2-9029c2",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "eval-frontier",
+   "kind": "eval",
+   "config_json": "{}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 8.8,
+   "duration_s": 16463.6,
+   "artifact_dir": "runs/eval",
+   "returncode": 0,
+   "last_error": ""
+  },
+  {
+   "run_id": "eval-frontier-v2",
+   "kind": "eval",
+   "config_json": "{\"eval_set\": \"data/eval_v2.json\", \"out_dir\": \"runs/eval_v2\"}",
+   "status": "done",
+   "attempts": 1,
+   "budgeted_hours": 11.733333333333334,
+   "duration_s": 19439.2,
+   "artifact_dir": "runs/eval",
+   "returncode": 0,
+   "last_error": ""
+  }
+ ]
+}

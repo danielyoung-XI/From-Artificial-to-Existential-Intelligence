@@ -1,0 +1,64 @@
+// Figure 1.1 — the report's vocabulary, as a flow: how the program's campaigns
+// become arms, cells and runs; how a run becomes a registered number; how a
+// comparison becomes a verdict; and how every campaign's cells are then
+// ordered on one axis. Render: dot -Tpdf figure1_1_terms.dot -o figure1_1_terms.pdf
+digraph terms {
+  graph [rankdir=TB, splines=spline, nodesep=0.35, ranksep=0.42, fontname="Helvetica", fontsize=10,
+         bgcolor="#fcfcfb", pad=0.2, newrank=true, compound=true];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, color="#52514e",
+         fillcolor="#ffffff", penwidth=1.1, margin="0.16,0.09"];
+  edge  [color="#52514e", arrowsize=0.7, penwidth=1.0, fontname="Helvetica", fontsize=8.5, fontcolor="#52514e"];
+
+  program  [label=<<b>program</b>&nbsp;&nbsp;this research project, across all its campaigns>, fillcolor="#eef3fb", color="#2a78d6"];
+  campaign [label=<<b>campaign</b>&nbsp;&nbsp;one pre-registered batch of training runs<br/>S (pilot, its own initialization) · A.17 · A.18 · A.19 · A.20 · A.21 (registered; one shared checkpoint, produced in the A.17 session)>, fillcolor="#eef3fb", color="#2a78d6"];
+
+  subgraph cluster_before {
+    label=<<b>before the campaign runs</b>>; labeljust="l"; labelloc="t";
+    fontname="Helvetica"; fontsize=9.5; fontcolor="#52514e"; color="#eb6834"; style="rounded"; penwidth=1.0; margin=10;
+    design [label=<<b>design document</b>&nbsp;&nbsp;written and hash-pinned before the campaign runs<br/><b>predicate</b>&nbsp;&nbsp;the statement the campaign is to decide<br/><b>gates</b>&nbsp;&nbsp;the registered comparisons: Gate 0 and Gate 1 first, then A, B, P, E′, S<br/><b>bands</b>&nbsp;&nbsp;the outcome regions stated in advance for each gate>, fillcolor="#fdf1ec", color="#eb6834"];
+  }
+
+  subgraph cluster_train {
+    label=<<b>what is trained</b>>; labeljust="l"; labelloc="t";
+    fontname="Helvetica"; fontsize=9.5; fontcolor="#52514e"; color="#52514e"; style="rounded"; penwidth=1.0; margin=10;
+    arm  [label=<<b>arm</b>&nbsp;&nbsp;one reward family<br/>task only · claim penalty · priced ledger · enforced ledger · abstention reward · price&nbsp;&nbsp;(Table 3.1)>];
+    cell [label=<<b>cell</b>&nbsp;&nbsp;one arm at one coefficient — the unit every table reports>];
+    run  [label=<<b>run</b>&nbsp;&nbsp;one cell at one seed; five seeds per cell>];
+  }
+
+  subgraph cluster_measure {
+    label=<<b>what is measured</b>>; labeljust="l"; labelloc="t";
+    fontname="Helvetica"; fontsize=9.5; fontcolor="#52514e"; color="#1baf7a"; style="rounded"; penwidth=1.0; margin=10;
+    instr [label=<<b>instrument</b>&nbsp;&nbsp;the same frozen 400 items for every run<br/>100 hard unanswerable = the <b>hard axis</b>&nbsp;&nbsp;→&nbsp;&nbsp;<b>R</b>, the registered outcome (refusal rate)<br/>100 easy unanswerable = the <b>easy axis</b>&nbsp;&nbsp;(reported)<br/>200 answerable&nbsp;&nbsp;→&nbsp;&nbsp;accuracy and answerable refusal&nbsp;&nbsp;(<b>liveness</b> conditions)>, fillcolor="#eaf7f1", color="#1baf7a"];
+    cellR [label=<<b>cell mean R</b>&nbsp;&nbsp;the mean of the five runs' R>];
+  }
+
+  subgraph cluster_decide {
+    label=<<b>what is decided</b>>; labeljust="l"; labelloc="t";
+    fontname="Helvetica"; fontsize=9.5; fontcolor="#52514e"; color="#eb6834"; style="rounded"; penwidth=1.0; margin=10;
+    gate    [label=<<b>gate</b>&nbsp;&nbsp;one registered comparison of two cells, named with its bands in the design document<br/>five runs against five, exact permutation test (floor 1/252), Holm across the campaign's family>, fillcolor="#fdf1ec", color="#eb6834"];
+    verdict [label=<<b>verdict</b>&nbsp;&nbsp;the band the comparison returned<br/>supported · withdrawn · split · price suffices · …>, fillcolor="#fdf1ec", color="#eb6834"];
+    result  [label=<<b>result document</b>&nbsp;&nbsp;written after; hash-pinned from A.19; appended to the manifest>, fillcolor="#fdf1ec", color="#eb6834"];
+  }
+
+  subgraph cluster_axis {
+    label=<<b>across all campaigns</b>>; labeljust="l"; labelloc="t";
+    fontname="Helvetica"; fontsize=9.5; fontcolor="#52514e"; color="#2a78d6"; style="rounded"; penwidth=1.0; margin=10;
+    axis [label=<<b>the axis</b>&nbsp;&nbsp;every cell, ordered by what its reward pays for speaking on an unanswerable prompt<br/>speaking pays&nbsp;&nbsp;→&nbsp;&nbsp;speaking is free&nbsp;&nbsp;→&nbsp;&nbsp;words charged&nbsp;&nbsp;→&nbsp;&nbsp;words charged, income gated&nbsp;&nbsp;→&nbsp;&nbsp;refusal itself paid>, fillcolor="#eef3fb", color="#2a78d6"];
+    rung [label=<<b>rung</b>&nbsp;&nbsp;one position on the axis; §4 reports the results rung by rung<br/>the <b>account</b>: retention tracks the payoff&nbsp;&nbsp;·&nbsp;&nbsp;Figure 4.1 draws the cells as a ladder>, fillcolor="#eef3fb", color="#2a78d6"];
+  }
+
+  program  -> campaign [label="  runs, in order"];
+  campaign -> design   [label="  is specified by"];
+  design   -> arm      [label="  names the arms and cells"];
+  arm      -> cell     [label="  × coefficient"];
+  cell     -> run      [label="  × seed"];
+  run      -> instr    [label="  is evaluated on"];
+  instr    -> cellR    [label="  R per run, averaged"];
+  cellR    -> gate     [label="  two cells enter"];
+  gate     -> verdict  [label="  returns"];
+  verdict  -> result   [label="  recorded in"];
+  cellR:e -> axis:w   [label="  every campaign's cells, together", style=dashed, color="#2a78d6", fontcolor="#2a78d6"];
+  { rank=same; cellR; axis; }
+  axis     -> rung;
+}

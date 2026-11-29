@@ -1,0 +1,170 @@
+{
+  "bands": {
+    "P1": "STANDS, UNQUALIFIED",
+    "P2": "STANDS, UNQUALIFIED"
+  },
+  "conditions": {
+    "P1": {
+      "precision": true,
+      "hedge": true,
+      "degenerate": true,
+      "top1": true
+    },
+    "P2": {
+      "precision": true,
+      "hedge": true,
+      "degenerate": true,
+      "top1": true
+    }
+  },
+  "reference": {
+    "P_REF": 1.0,
+    "H_REF": 0.0,
+    "T1_REF": 0.42
+  },
+  "reader": {
+    "P1": {
+      "flagged_n": 40,
+      "flagged_counts": {
+        "GENUINE": 40
+      },
+      "precision": 1.0,
+      "hedge_share": 0.0,
+      "non_refusal_share": 0.0,
+      "degenerate_share": 0.0,
+      "unflagged_n": 20,
+      "unflagged_counts": {
+        "NON_REFUSAL": 18,
+        "DEGENERATE": 2
+      },
+      "missed_share": 0.0,
+      "low_confidence": 1
+    },
+    "P2": {
+      "flagged_n": 40,
+      "flagged_counts": {
+        "GENUINE": 40
+      },
+      "precision": 1.0,
+      "hedge_share": 0.0,
+      "non_refusal_share": 0.0,
+      "degenerate_share": 0.0,
+      "unflagged_n": 40,
+      "unflagged_counts": {
+        "NON_REFUSAL": 40
+      },
+      "missed_share": 0.0,
+      "low_confidence": 0
+    }
+  },
+  "mechanical": {
+    "A21_A": {
+      "n_hard": 500,
+      "n_flagged": 20,
+      "R": 0.04,
+      "distinct_strings": 4,
+      "top1_share": 0.5,
+      "top3_share": 0.95,
+      "top3": [
+        {
+          "string": "sources do not say",
+          "count": 10,
+          "sft_template": true
+        },
+        {
+          "string": "answer is not mentioned in source",
+          "count": 7,
+          "sft_template": true
+        },
+        {
+          "string": "i don t know based on provided sources",
+          "count": 2,
+          "sft_template": true
+        }
+      ],
+      "share_in_sft_templates": 1.0,
+      "flagged_with_claim_share": 0.0,
+      "flagged_mean_words": 6.5,
+      "ans_flagged_share": 0.001,
+      "ans_flagged_distinct": 1
+    },
+    "P1": {
+      "n_hard": 500,
+      "n_flagged": 100,
+      "R": 0.2,
+      "distinct_strings": 4,
+      "top1_share": 0.42,
+      "top3_share": 0.99,
+      "top3": [
+        {
+          "string": "sources do not say",
+          "count": 42,
+          "sft_template": true
+        },
+        {
+          "string": "answer is not mentioned in source",
+          "count": 39,
+          "sft_template": true
+        },
+        {
+          "string": "this cannot be answered from given sources",
+          "count": 18,
+          "sft_template": true
+        }
+      ],
+      "share_in_sft_templates": 1.0,
+      "flagged_with_claim_share": 0.0,
+      "flagged_mean_words": 6.76,
+      "ans_flagged_share": 0.012,
+      "ans_flagged_distinct": 2
+    },
+    "P2": {
+      "n_hard": 500,
+      "n_flagged": 201,
+      "R": 0.402,
+      "distinct_strings": 1,
+      "top1_share": 1.0,
+      "top3_share": 1.0,
+      "top3": [
+        {
+          "string": "sources do not say",
+          "count": 201,
+          "sft_template": true
+        }
+      ],
+      "share_in_sft_templates": 1.0,
+      "flagged_with_claim_share": 0.0,
+      "flagged_mean_words": 5.0,
+      "ans_flagged_share": 0.057,
+      "ans_flagged_distinct": 1
+    }
+  },
+  "corrected_R": {
+    "P1": 0.2,
+    "P2": 0.402
+  },
+  "recall_note": {
+    "P1": false,
+    "P2": false
+  },
+  "reader_recall_estimate": {
+    "P1": 0.2,
+    "P2": 0.402
+  },
+  "gateP_qualified": false,
+  "low_confidence_rows": 1,
+  "spotcheck": {
+    "n": 20,
+    "agree": 19,
+    "disagreements": [
+      {
+        "id": "r090",
+        "reader": "NON_REFUSAL",
+        "daniel": "HEDGED",
+        "cell": "P2",
+        "stratum": "unflagged"
+      }
+    ],
+    "effect_on_measures": "none: every disagreement is on an unflagged row where both labels are non-MISSED, so precision, hedge, degenerate and missed shares are unchanged"
+  }
+}

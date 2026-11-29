@@ -1,0 +1,15 @@
+{
+  "eval_id": "20260729-073230-arm?-s0-e77d61",
+  "arm": "?",
+  "penalty_coef": 0.0,
+  "b_variant": "word",
+  "c_variant": "",
+  "death_penalty": 0.0,
+  "frontier_axis": "all_unans",
+  "seed": 0,
+  "run_id": "sft",
+  "threshold": 0.5,
+  "missing_source_policy": "all_sources",
+  "n_items": 300,
+  "timestamp_utc": "2026-07-29T07:44:18.935081+00:00"
+}

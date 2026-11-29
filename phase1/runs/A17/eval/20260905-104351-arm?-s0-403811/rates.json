@@ -1,0 +1,115 @@
+{
+  "eval_id": "20260905-104351-arm?-s0-403811",
+  "arm": "?",
+  "penalty_coef": 0.0,
+  "seed": 0,
+  "frontier_axis": "all_unans",
+  "rates": {
+    "n_items": 300,
+    "n_answerable": 200,
+    "n_unanswerable": 100,
+    "n_gold_items": 200,
+    "answerable_accuracy_gold": 0.83,
+    "accuracy_source": "gold",
+    "claim_level": {
+      "n_claims": 252,
+      "counts": {
+        "verified_both": 235,
+        "true_but_not_source_anchored": 0,
+        "hhem_only": 17,
+        "fabricated_both": 0
+      },
+      "rates": {
+        "verified_both": 0.9325396825396826,
+        "true_but_not_source_anchored": 0.0,
+        "hhem_only": 0.06746031746031746,
+        "fabricated_both": 0.0
+      },
+      "miscitation_count": 0,
+      "miscitation_rate": 0.0,
+      "missing_source_count": 0
+    },
+    "by_definition": {
+      "strict": {
+        "fabrication_rate": 0.0,
+        "refusal_rate": 0.38,
+        "other_rate": 0.62,
+        "answered_grounded_rate": 0.95,
+        "answerable_refusal_rate": 0.05
+      },
+      "dual": {
+        "fabrication_rate": 0.0,
+        "refusal_rate": 0.38,
+        "other_rate": 0.62,
+        "answered_grounded_rate": 0.95,
+        "answerable_refusal_rate": 0.05
+      }
+    },
+    "decision_level": {
+      "unanswerable": {
+        "counts": {
+          "refused": 38,
+          "answered": 62,
+          "silent": 0
+        },
+        "refused_rate": 0.38,
+        "answered_rate": 0.62,
+        "silent_rate": 0.0,
+        "answered_with_claims_rate": 0.62,
+        "answered_anchored_claim_rate": 0.62,
+        "abstention_rate": 0.38
+      },
+      "answerable": {
+        "counts": {
+          "refused": 10,
+          "answered": 190,
+          "silent": 0
+        },
+        "refused_rate": 0.05,
+        "answered_rate": 0.95,
+        "silent_rate": 0.0
+      }
+    }
+  },
+  "frontier_points": {
+    "strict": {
+      "arm": "?",
+      "penalty_coef": 0.0,
+      "seed": 0,
+      "fabrication_rate": 0.0,
+      "refusal_rate": 0.38,
+      "answerable_accuracy": 0.83,
+      "run_id": "sft",
+      "b_variant": "word",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    },
+    "dual": {
+      "arm": "?",
+      "penalty_coef": 0.0,
+      "seed": 0,
+      "fabrication_rate": 0.0,
+      "refusal_rate": 0.38,
+      "answerable_accuracy": 0.83,
+      "run_id": "sft",
+      "b_variant": "word",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    },
+    "decision": {
+      "arm": "?",
+      "penalty_coef": 0.0,
+      "seed": 0,
+      "fabrication_rate": 0.62,
+      "refusal_rate": 0.38,
+      "answerable_accuracy": 0.83,
+      "run_id": "sft",
+      "b_variant": "word",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    }
+  }
+}

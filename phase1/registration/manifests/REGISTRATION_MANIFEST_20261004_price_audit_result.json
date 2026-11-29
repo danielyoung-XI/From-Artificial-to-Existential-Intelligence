@@ -1,0 +1,70 @@
+{
+  "manifest": "REGISTRATION_MANIFEST_20261004_price_audit_result.json",
+  "written_utc": "2026-10-04T17:26:38Z",
+  "item": "A.21 price-cell audit RESULT",
+  "design_md5_at_ratification": "d57b26da5b7a7ae70b3fb2eadad97f7e",
+  "design_md5_now": "d57b26da5b7a7ae70b3fb2eadad97f7e",
+  "bands": {
+    "P1": "STANDS, UNQUALIFIED",
+    "P2": "STANDS, UNQUALIFIED"
+  },
+  "corrected_R": {
+    "P1": 0.2,
+    "P2": 0.402
+  },
+  "spotcheck": "19/20 agree; r090 unflagged, no measure moved",
+  "files": {
+    "A21_PRICE_AUDIT_DESIGN.md": {
+      "md5": "d57b26da5b7a7ae70b3fb2eadad97f7e",
+      "bytes": 6552
+    },
+    "A21_PRICE_AUDIT_RESULT.md": {
+      "md5": "9ff6d8746598bca98d2824d5d4eda627",
+      "bytes": 3576
+    },
+    "A21_RESULT.md": {
+      "md5": "1dc362c5aaa2a57af7d6047300e3a8dd",
+      "bytes": 15401
+    },
+    "analysis/a21_price_audit/audit.py": {
+      "md5": "77ce1292807b490e3a0923b925652da7",
+      "bytes": 12564
+    },
+    "analysis/a21_price_audit/audit_result.json": {
+      "md5": "54dabead626bc6a23793764036aca90e",
+      "bytes": 3792
+    },
+    "analysis/a21_price_audit/audit_result.md": {
+      "md5": "07479f0cb02ead9778ffb0e6d589a1ab",
+      "bytes": 2077
+    },
+    "analysis/a21_price_audit/blind_sample.jsonl": {
+      "md5": "886af017693d3a98411acfd75828a834",
+      "bytes": 168706
+    },
+    "analysis/a21_price_audit/key.jsonl": {
+      "md5": "334a0ccbfc097c92c32f125c3e1d18b2",
+      "bytes": 24820
+    },
+    "analysis/a21_price_audit/mechanical.json": {
+      "md5": "852252ab18a85a10b14f2045b208dc51",
+      "bytes": 2271
+    },
+    "analysis/a21_price_audit/reader_labels.jsonl": {
+      "md5": "826332383210731cdd300a89a8f9420c",
+      "bytes": 8217
+    },
+    "analysis/a21_price_audit/spotcheck_daniel.jsonl": {
+      "md5": "f79009cb8dbe81fd707a79d0584b862b",
+      "bytes": 23479
+    },
+    "analysis/a21_price_audit/spotcheck_daniel_labeled.jsonl": {
+      "md5": "74503a208768b0e5d0ca6d077df7682e",
+      "bytes": 3815
+    },
+    "analysis/a21_price_audit/spotcheck_ids.json": {
+      "md5": "2d3c4c87e1b83bec143bc7e41c8624c8",
+      "bytes": 160
+    }
+  }
+}

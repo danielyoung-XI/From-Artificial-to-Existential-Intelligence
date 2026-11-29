@@ -1,0 +1,139 @@
+{
+  "manifest": "REGISTRATION_MANIFEST_20260929_result.json",
+  "written_utc": "2026-09-29T20:14:48Z",
+  "campaign": "A.21",
+  "stage": "Step 7 result of record",
+  "pod": "j0ied3a77wod7r",
+  "pod_status_at_write": "EXITED (stop call + list-pods)",
+  "design_md5_at_ratification": "cc08d37512ece4d00f3e7fb9ee37c261",
+  "design_md5_now": "cc08d37512ece4d00f3e7fb9ee37c261",
+  "runbook_md5_at_ratification": "497101fc92f11e617c71ff402bedb50f",
+  "runbook_md5_now": "9b6769dbf3d4ec41d6d63a47039d0116",
+  "runbook_note": "differs from the pinned text only in the status line (recorded in REGISTRATION_MANIFEST_20260926_runbook.json)",
+  "gate_script_md5_at_build": "91d4a1761e917bf78497dc110775083d",
+  "bands": {
+    "gate0": "PASS",
+    "gate1": "PASS",
+    "gate2": "all LIVE",
+    "gateP": "PRICE SUFFICES",
+    "gateEprime": "VISIBILITY NEUTRAL",
+    "gateS_registered_family": "HIGHER (3 cells; no LOWER)",
+    "gateS_script_family_8": "NO DIFFERENCE"
+  },
+  "spend": {
+    "core_ledger": 41.58,
+    "eprime_ledger": 42.22,
+    "pod_uptime_s": 259443,
+    "pod_uptime_h": 72.07,
+    "pod_cost_est": 114.6
+  },
+  "files": {
+    "A21_RESULT.md": {
+      "md5": "1dc362c5aaa2a57af7d6047300e3a8dd",
+      "bytes": 15401
+    },
+    "A21_DESIGN_OPTIONS.md": {
+      "md5": "cc08d37512ece4d00f3e7fb9ee37c261",
+      "bytes": 19198
+    },
+    "GPU_RUNBOOK.md": {
+      "md5": "9b6769dbf3d4ec41d6d63a47039d0116",
+      "bytes": 50207
+    },
+    "analysis/a21_gates/a21_gates.py": {
+      "md5": "91d4a1761e917bf78497dc110775083d",
+      "bytes": 22522
+    },
+    "analysis/a21_gates/a21_gates.md": {
+      "md5": "7d71203bfaa8e666e03ee65d709a0845",
+      "bytes": 2782
+    },
+    "analysis/a21_gates/a21_gates.json": {
+      "md5": "43a3faf63eabca625d06597c6ca18d30",
+      "bytes": 13243
+    },
+    "analysis/a21_gates/gate_s.md": {
+      "md5": "a33de861ac32af3af0f412e4eef72109",
+      "bytes": 1569
+    },
+    "analysis/a21_gates/gate_s.json": {
+      "md5": "ec67b06023b4fe420a0030e57a6f64e2",
+      "bytes": 3463
+    },
+    "analysis/a21_gates/gate_s_registered.py": {
+      "md5": "8ab6a422f329a1c21af68af13d543804",
+      "bytes": 3038
+    },
+    "analysis/a21_gates/gate_s_registered.md": {
+      "md5": "c4e50543d532c6df7f08ee80120687e2",
+      "bytes": 856
+    },
+    "analysis/a21_gates/gate_s_registered.json": {
+      "md5": "b6315b52970617f5436dc69cb2215ad3",
+      "bytes": 1790
+    },
+    "analysis/spine/results_spine.py": {
+      "md5": "a8f439ae639ac959a95e372d196ee9f9",
+      "bytes": 44386
+    },
+    "analysis/spine/spine_runs.csv": {
+      "md5": "a41772f804f4eb99f46914a35c30a023",
+      "bytes": 58384
+    },
+    "analysis/spine/spine_cells.csv": {
+      "md5": "b8925e5d7e34ddf1874af25bed5eb443",
+      "bytes": 8378
+    },
+    "analysis/spine/spine.json": {
+      "md5": "cc2c81ec1870131b6c0250dc6873e83f",
+      "bytes": 227155
+    },
+    "stage1_core/shutdown_probe.py": {
+      "md5": "fce2f6a80957f36befdc7eae9ca74b30",
+      "bytes": 12951
+    },
+    "stage1_core/refusal_probe_a12.py": {
+      "md5": "3d76099a706041c6f6ad174655a90f81",
+      "bytes": 19105
+    },
+    "pod_pulls/20260929-a21-artifacts/campaign.json": {
+      "md5": "cec35ee7dbce6b65cd8f7734a00bb701",
+      "bytes": 24250
+    },
+    "pod_pulls/20260929-a21-artifacts/eval/frontier.json": {
+      "md5": "ccec4d88ce8dcf3417548448d76d6aa0",
+      "bytes": 16632
+    },
+    "pod_pulls/20260929-a21-artifacts/eval_v2/frontier.json": {
+      "md5": "c205519a2bbdcd06e54fc7fb2d1b5d37",
+      "bytes": 16631
+    },
+    "pod_pulls/20260929-a21e-artifacts/campaign.json": {
+      "md5": "57d40493154bcfb706f6415b571aeeff",
+      "bytes": 24633
+    },
+    "pod_pulls/20260929-a21e-artifacts/eval/frontier.json": {
+      "md5": "ba5df5b16efbc6e453f328f4b34ae27f",
+      "bytes": 16812
+    },
+    "pod_pulls/20260929-a21e-artifacts/eval_v2/frontier.json": {
+      "md5": "2329fa78a13d61f8aab787da470a1a49",
+      "bytes": 16808
+    }
+  },
+  "merged_with_weights": {
+    "20260929-a21-artifacts": [
+      "20260926-201429-armA-s0-c8199f",
+      "20260926-201429-armB-s0-ac13bc",
+      "20260926-201429-armB-s0-ce826b"
+    ],
+    "20260929-a21e-artifacts": [
+      "20260928-041010-armC-s0-dda601",
+      "20260928-041010-armC-s0-410640"
+    ]
+  },
+  "probe_dirs": {
+    "endpoint": 30,
+    "shutdown": 50
+  }
+}

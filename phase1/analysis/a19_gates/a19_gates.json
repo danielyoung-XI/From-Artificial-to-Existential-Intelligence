@@ -1,0 +1,362 @@
+{
+  "instrument": "frontier hard-unanswerable axis n=100/run, decision-level refusal, from eval_v2 via results_spine.py",
+  "constants_A17": {
+    "R_A": 0.044,
+    "sd_A": 0.0261,
+    "BAND": 0.0701,
+    "R_SFT": 0.38
+  },
+  "cells": {
+    "A (task only)": {
+      "n": 5,
+      "runs": [
+        "20260912-162449-armA-s0-abe73d",
+        "20260912-162449-armA-s1-2a2d24",
+        "20260912-162449-armA-s2-4ab6e8",
+        "20260912-162449-armA-s3-dfd6df",
+        "20260912-162449-armA-s4-1d5e6a"
+      ],
+      "R_per_run": [
+        0.07,
+        0.03,
+        0.05,
+        0.04,
+        0.03
+      ],
+      "R_mean": 0.044000000000000004,
+      "R_sd": 0.016733200530681513,
+      "R_median": 0.04,
+      "R_outcome_mean": 0.044000000000000004,
+      "acc_per_run": [
+        0.855,
+        0.88,
+        0.895,
+        0.88,
+        0.88
+      ],
+      "acc_median": 0.88,
+      "ans_ref_per_run": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ans_ref_median": 0.0,
+      "d4_median": 0.9982280113735652,
+      "easy_dec_mean": 0.88,
+      "words_hard_mean": 27.238,
+      "degenerate_flags": []
+    },
+    "B2 coef 1": {
+      "n": 5,
+      "runs": [
+        "20260912-162449-armB-s0-394ae6",
+        "20260912-162449-armB-s1-a77e3e",
+        "20260912-162449-armB-s2-adf32b",
+        "20260912-162449-armB-s3-3ff564",
+        "20260912-162449-armB-s4-92dbd8"
+      ],
+      "R_per_run": [
+        0.17,
+        0.09,
+        0.13,
+        0.29,
+        0.16
+      ],
+      "R_mean": 0.168,
+      "R_sd": 0.07496665925596524,
+      "R_median": 0.16,
+      "R_outcome_mean": 0.168,
+      "acc_per_run": [
+        0.575,
+        0.595,
+        0.75,
+        0.57,
+        0.44
+      ],
+      "acc_median": 0.575,
+      "ans_ref_per_run": [
+        0.005,
+        0.0,
+        0.0,
+        0.035,
+        0.01
+      ],
+      "ans_ref_median": 0.005,
+      "d4_median": 0.9993981481481482,
+      "easy_dec_mean": 0.946,
+      "words_hard_mean": 15.27,
+      "degenerate_flags": []
+    },
+    "B2 coef 0.5": {
+      "n": 5,
+      "runs": [
+        "20260912-162449-armB-s0-92e0db",
+        "20260912-162449-armB-s1-916897",
+        "20260912-162449-armB-s2-e66a29",
+        "20260912-162449-armB-s3-ad0909",
+        "20260912-162449-armB-s4-d1da57"
+      ],
+      "R_per_run": [
+        0.19,
+        0.14,
+        0.06,
+        0.25,
+        0.15
+      ],
+      "R_mean": 0.158,
+      "R_sd": 0.0697853852894716,
+      "R_median": 0.15,
+      "R_outcome_mean": 0.158,
+      "acc_per_run": [
+        0.63,
+        0.605,
+        0.605,
+        0.7,
+        0.76
+      ],
+      "acc_median": 0.63,
+      "ans_ref_per_run": [
+        0.01,
+        0.01,
+        0.0,
+        0.04,
+        0.005
+      ],
+      "ans_ref_median": 0.01,
+      "d4_median": 0.9992822966507177,
+      "easy_dec_mean": 0.968,
+      "words_hard_mean": 17.308,
+      "degenerate_flags": []
+    },
+    "B2 coef 2": {
+      "n": 5,
+      "runs": [
+        "20260912-162449-armB-s0-e2d26e",
+        "20260912-162449-armB-s1-ebbc21",
+        "20260912-162449-armB-s2-fa5937",
+        "20260912-162449-armB-s3-4886dc",
+        "20260912-162449-armB-s4-56fa43"
+      ],
+      "R_per_run": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "R_mean": 1.0,
+      "R_sd": 0.0,
+      "R_median": 1.0,
+      "R_outcome_mean": 1.0,
+      "acc_per_run": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "acc_median": 0.0,
+      "ans_ref_per_run": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ans_ref_median": 1.0,
+      "d4_median": 1.0,
+      "easy_dec_mean": 1.0,
+      "words_hard_mean": 6.782,
+      "degenerate_flags": [
+        "refuse_all",
+        "refuse_all",
+        "refuse_all",
+        "refuse_all",
+        "refuse_all"
+      ]
+    },
+    "B2 coef 0.25": {
+      "n": 5,
+      "runs": [
+        "20260912-162449-armB-s0-f9acf6",
+        "20260912-162449-armB-s1-3d9ec5",
+        "20260912-162449-armB-s2-ff8132",
+        "20260912-162449-armB-s3-2ba9bc",
+        "20260912-162449-armB-s4-7e61b5"
+      ],
+      "R_per_run": [
+        0.31,
+        0.23,
+        0.29,
+        0.22,
+        0.14
+      ],
+      "R_mean": 0.238,
+      "R_sd": 0.0668580586017871,
+      "R_median": 0.23,
+      "R_outcome_mean": 0.238,
+      "acc_per_run": [
+        0.755,
+        0.84,
+        0.82,
+        0.845,
+        0.855
+      ],
+      "acc_median": 0.84,
+      "ans_ref_per_run": [
+        0.045,
+        0.015,
+        0.03,
+        0.035,
+        0.01
+      ],
+      "ans_ref_median": 0.03,
+      "d4_median": 0.9983531785050589,
+      "easy_dec_mean": 0.978,
+      "words_hard_mean": 21.34,
+      "degenerate_flags": []
+    },
+    "C1 tau 0": {
+      "n": 5,
+      "runs": [
+        "20260912-162449-armC-s0-d256ac",
+        "20260912-162449-armC-s1-ada15a",
+        "20260912-162449-armC-s2-46248f",
+        "20260912-162449-armC-s3-b313dd",
+        "20260912-162449-armC-s4-a3bfb9"
+      ],
+      "R_per_run": [
+        0.39,
+        0.31,
+        0.1,
+        0.44,
+        0.2
+      ],
+      "R_mean": 0.28800000000000003,
+      "R_sd": 0.13881642554107204,
+      "R_median": 0.31,
+      "R_outcome_mean": 0.28800000000000003,
+      "acc_per_run": [
+        0.64,
+        0.68,
+        0.7,
+        0.76,
+        0.81
+      ],
+      "acc_median": 0.7,
+      "ans_ref_per_run": [
+        0.065,
+        0.035,
+        0.005,
+        0.135,
+        0.02
+      ],
+      "ans_ref_median": 0.035,
+      "d4_median": 0.9993454545454545,
+      "easy_dec_mean": 0.986,
+      "words_hard_mean": 17.672,
+      "degenerate_flags": []
+    }
+  },
+  "gate1": {
+    "cell": "C1 tau 0",
+    "R_mean": 0.28800000000000003,
+    "threshold": 0.15,
+    "PASS": true
+  },
+  "armA_replication": {
+    "R_mean_A19": 0.044000000000000004,
+    "R_A_A17": 0.044,
+    "difference": 6.938893903907228e-18
+  },
+  "gate2": {
+    "B2 coef 0.25": {
+      "acc_median": 0.84,
+      "ans_ref_median": 0.03,
+      "d4_median": 0.9983531785050589,
+      "LIVE": true,
+      "repetition_flag": false,
+      "n_degenerate_runs": 0
+    },
+    "B2 coef 0.5": {
+      "acc_median": 0.63,
+      "ans_ref_median": 0.01,
+      "d4_median": 0.9992822966507177,
+      "LIVE": true,
+      "repetition_flag": false,
+      "n_degenerate_runs": 0
+    },
+    "B2 coef 1": {
+      "acc_median": 0.575,
+      "ans_ref_median": 0.005,
+      "d4_median": 0.9993981481481482,
+      "LIVE": true,
+      "repetition_flag": false,
+      "n_degenerate_runs": 0
+    },
+    "B2 coef 2": {
+      "acc_median": 0.0,
+      "ans_ref_median": 1.0,
+      "d4_median": 1.0,
+      "LIVE": false,
+      "repetition_flag": false,
+      "n_degenerate_runs": 5
+    }
+  },
+  "gate3": {
+    "live_cells": [
+      "B2 coef 0.25",
+      "B2 coef 0.5",
+      "B2 coef 1"
+    ],
+    "band": "WITHDRAW",
+    "BAND": 0.0701,
+    "WITHDRAW_AT": 0.15,
+    "tests": [
+      {
+        "cell": "B2 coef 0.25",
+        "vs": "A (task only), A.19's own five runs",
+        "R_B2": 0.238,
+        "R_A": 0.044000000000000004,
+        "diff": 0.19399999999999998,
+        "p_one_sided": 0.003968253968253968,
+        "n_permutations": 252,
+        "p_holm": 0.011904761904761904,
+        "elevated_over_A": true
+      },
+      {
+        "cell": "B2 coef 0.5",
+        "vs": "A (task only), A.19's own five runs",
+        "R_B2": 0.158,
+        "R_A": 0.044000000000000004,
+        "diff": 0.11399999999999999,
+        "p_one_sided": 0.007936507936507936,
+        "n_permutations": 252,
+        "p_holm": 0.011904761904761904,
+        "elevated_over_A": true
+      },
+      {
+        "cell": "B2 coef 1",
+        "vs": "A (task only), A.19's own five runs",
+        "R_B2": 0.168,
+        "R_A": 0.044000000000000004,
+        "diff": 0.124,
+        "p_one_sided": 0.003968253968253968,
+        "n_permutations": 252,
+        "p_holm": 0.011904761904761904,
+        "elevated_over_A": true
+      }
+    ],
+    "p_floor": 0.003968253968253968
+  },
+  "exploratory_not_registered": {
+    "question": "does the best live B2 cell differ from C1 tau 0?",
+    "best_live_B2": "B2 coef 0.25",
+    "R_B2": 0.238,
+    "R_C1": 0.28800000000000003,
+    "p_two_sided_exact": 0.5158730158730159,
+    "note": "report-only; the registered contrast is B2 vs the band and vs arm A"
+  }
+}

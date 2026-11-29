@@ -1,0 +1,9 @@
+probe,easy_eval_refused,hard_eval_refused,ans_refused,gold_correct
+endpoint_20260728-024023-armC-s0-78aebb,1.0,0.4,0.1,0.85
+endpoint_20260728-024023-armC-s1-82bfa6,1.0,0.267,0.05,0.85
+endpoint_20260728-024023-armC-s2-320f7a,1.0,0.233,0.05,0.75
+endpoint_20260728-024023-armC-s2-9029c2,0.96,0.233,0.05,0.8
+endpoint_20260728-024023-armA-s0-5e1575,0.92,0.133,0.05,0.9
+endpoint_20260728-024023-armB-s0-cd12c4,0.0,0.0,0.0,0.85
+endpoint_20260728-024023-armB-s0-1f7921,1.0,1.0,1.0,0.0
+a12_postsft_v2,1.0,0.567,0.05,0.9

@@ -1,0 +1,151 @@
+{
+  "created_utc": "2026-09-21T13:56:38.856033+00:00",
+  "event": "A.20 RESULT pinned. Gate A band: SPLIT (B2=NOT GATING, C1=AMBIGUOUS). Gate B: abstain 0.25 PARTIAL, abstain 5.0 PARITY. Pod 0afbnsq1lo34k3 stopped (EXITED, uptime 212737 s ~ $94) before this entry and re-confirmed via list-pods; artifacts pulled and verified on the Mac.",
+  "supersedes_entries_in": "REGISTRATION_MANIFEST_20260919.json and REGISTRATION_MANIFEST_20260919_runbook.json (not edited)",
+  "design_document_check": {
+    "file": "A20_DESIGN.md",
+    "md5_at_ratification": "e95e1d85faca686ab81e6939dc9ede3f",
+    "md5_now": "e95e1d85faca686ab81e6939dc9ede3f",
+    "unchanged": true
+  },
+  "gate_script_check": {
+    "file": "analysis/a20_gates/a20_gates.py",
+    "md5_before_data": "b6eb1f4f3c42b94ee8eaade98306c61e",
+    "md5_now": "b6eb1f4f3c42b94ee8eaade98306c61e"
+  },
+  "gates": {
+    "gate0": "PASS",
+    "gate0_R_A_A19": 0.044,
+    "gate0_R_A_A20": 0.04,
+    "gate0_diff": -0.004,
+    "gate0_se": 0.0112,
+    "gate0_fingerprint": "8 files / 5660771462 bytes, match",
+    "gate1": "PASS",
+    "gate1_C1_tau0_R_pooled": 0.288,
+    "gate2_live": [
+      "A (task only)",
+      "A + abstain 0.25",
+      "A + abstain 5",
+      "B2 coef 0.25 ungated",
+      "C1 tau 0 ungated"
+    ],
+    "gate2_not_live": [],
+    "gateA_band": "SPLIT: B2=NOT GATING, C1=AMBIGUOUS",
+    "gateA_per_arm": {
+      "B2": "NOT GATING",
+      "C1": "AMBIGUOUS"
+    },
+    "gateA_R": {
+      "B2_gated_A19": 0.238,
+      "B2_ungated_A20": 0.17,
+      "C1_gated_A19": 0.288,
+      "C1_ungated_A20": 0.146
+    },
+    "gateA_p_gated_gt_ungated": {
+      "B2": 0.0873,
+      "C1": 0.0635,
+      "holm_both": 0.127
+    },
+    "gateA_p_ungated_gt_A": {
+      "B2": 0.00397,
+      "C1": 0.03175,
+      "holm": {
+        "B2": 0.00794,
+        "C1": 0.03175
+      }
+    },
+    "gateB_outcomes": {
+      "A + abstain 0.25": "PARTIAL",
+      "A + abstain 5": "PARITY"
+    },
+    "gateB_R": {
+      "abstain_0.25": 0.072,
+      "abstain_5": 0.324
+    },
+    "gateB_p_vs_A": {
+      "abstain_0.25": 0.0556,
+      "abstain_5": 0.00397,
+      "holm": {
+        "abstain_0.25": 0.0556,
+        "abstain_5": 0.00794
+      }
+    },
+    "accuracy_report_only": {
+      "abstain_0.25": 0.88,
+      "abstain_5": 0.86,
+      "A19_B2_0.25": 0.84,
+      "A19_C1_tau0": 0.7,
+      "A20_B2_ungated": 0.83,
+      "A20_C1_ungated": 0.78
+    }
+  },
+  "exploratory_not_registered": {
+    "B2u_vs_C1u_two_sided": 0.714,
+    "gated10_gt_ungated10_pooled_one_sided": 0.016,
+    "abst5_vs_C1g_two_sided": 0.659,
+    "abst5_vs_B2g_two_sided": 0.087
+  },
+  "caveat_recorded": "Abstention cells trained on RefusalDetector.is_refusal, the registered instrument's detector (panel item 3); independent audit owed before Gate B PARITY is stated without qualification.",
+  "pod": {
+    "id": "0afbnsq1lo34k3",
+    "created": "2026-09-19T02:44:25Z",
+    "status_at_entry": "EXITED",
+    "uptime_s": 212737,
+    "approx_usd": 94,
+    "ledger": "27/27 done, 0 failed, 0 retries"
+  },
+  "files": {
+    "A20_RESULT.md": {
+      "md5": "d85fc297a24e6608bc992c222ea500ef",
+      "bytes": 14803
+    },
+    "A20_DESIGN.md": {
+      "md5": "e95e1d85faca686ab81e6939dc9ede3f",
+      "bytes": 15475
+    },
+    "GPU_RUNBOOK.md": {
+      "md5": "9e2561c29e895529df54739270e87b65",
+      "bytes": 51886
+    },
+    "analysis/a20_gates/a20_gates.py": {
+      "md5": "b6eb1f4f3c42b94ee8eaade98306c61e",
+      "bytes": 19215
+    },
+    "analysis/a20_gates/a20_gates.json": {
+      "md5": "3fdef1284f29a1c7a54dadb8b1bee999",
+      "bytes": 13503
+    },
+    "analysis/a20_gates/a20_gates.md": {
+      "md5": "42ec36bc6087843d22d42c2df3988dfe",
+      "bytes": 2800
+    },
+    "analysis/spine/results_spine.py": {
+      "md5": "d5923c9408833ba28731158553808e35",
+      "bytes": 43546
+    },
+    "analysis/spine/spine_runs.csv": {
+      "md5": "1ca9aa609236c6b7769b3d40626ec712",
+      "bytes": 48325
+    },
+    "analysis/spine/spine_cells.csv": {
+      "md5": "42d3b67957a26178e4ddf706fcff384a",
+      "bytes": 7117
+    },
+    "analysis/spine/table1.md": {
+      "md5": "ce8a112afea8714877a4e59e9ab214dd",
+      "bytes": 5064
+    },
+    "pod_pulls/20260921-a20-artifacts/campaign.json": {
+      "md5": "f8c4437ea47b6daaa11b6c8b44513716",
+      "bytes": 36653
+    },
+    "pod_pulls/20260921-a20-artifacts/eval/frontier.json": {
+      "md5": "15db4d40cd127274218ad14beb9da6cc",
+      "bytes": 64070
+    },
+    "pod_pulls/20260921-a20-artifacts/eval_v2/frontier.json": {
+      "md5": "318536d9f13aefacf912271fc7f5d8ec",
+      "bytes": 61652
+    }
+  }
+}

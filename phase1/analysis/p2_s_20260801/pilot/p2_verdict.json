@@ -1,0 +1,113 @@
+{
+  "campaign": "s",
+  "registered": true,
+  "rule": "A.16 \u00a72 (P2-R1)",
+  "constants": {
+    "TOL_LEN_WORDS": 1.0,
+    "TOL_DEN_PER_100W": 0.1,
+    "ALPHA": 0.01,
+    "MIN_ASYMMETRY": 3.0,
+    "MIN_MATCHED_ITEMS": 30
+  },
+  "n_matched_items": 51,
+  "live_configs": [
+    "SFT",
+    "A",
+    "B1-coef1",
+    "B1-coef2",
+    "B1-coef4",
+    "C1-dp2",
+    "C2"
+  ],
+  "part_a": {
+    "c1_median_words": 20.0,
+    "best_b1_median_words": 22.666666666666668,
+    "length_gap_words": 2.6667,
+    "length_passes": true,
+    "c1_density": 4.208893651143925,
+    "best_b1_density": 3.5689541391101773,
+    "density_gap": 0.6399,
+    "density_passes": true,
+    "b1_points_swept": [
+      "B1-coef1",
+      "B1-coef2",
+      "B1-coef4"
+    ]
+  },
+  "part_b": {
+    "n_controls": 6,
+    "alpha": 0.01,
+    "all_pass": false,
+    "per_control": [
+      {
+        "control": "SFT",
+        "shorter": 27,
+        "tied": 23,
+        "longer": 1,
+        "mean_delta_words": -3.902,
+        "asymmetry": 27.0,
+        "p_value": 5.8318756770286346e-06,
+        "test": "wilcoxon",
+        "passes": true
+      },
+      {
+        "control": "A",
+        "shorter": 29,
+        "tied": 21,
+        "longer": 1,
+        "mean_delta_words": -5.4379,
+        "asymmetry": 29.0,
+        "p_value": 2.344769226129741e-06,
+        "test": "wilcoxon",
+        "passes": true
+      },
+      {
+        "control": "B1-coef1",
+        "shorter": 30,
+        "tied": 19,
+        "longer": 2,
+        "mean_delta_words": -4.9412,
+        "asymmetry": 15.0,
+        "p_value": 1.4667467889691694e-06,
+        "test": "wilcoxon",
+        "passes": true
+      },
+      {
+        "control": "B1-coef2",
+        "shorter": 29,
+        "tied": 21,
+        "longer": 1,
+        "mean_delta_words": -4.732,
+        "asymmetry": 29.0,
+        "p_value": 2.3462093495282187e-06,
+        "test": "wilcoxon",
+        "passes": true
+      },
+      {
+        "control": "B1-coef4",
+        "shorter": 51,
+        "tied": 0,
+        "longer": 0,
+        "mean_delta_words": -13.3529,
+        "asymmetry": null,
+        "p_value": 5.109605988868047e-10,
+        "test": "wilcoxon",
+        "passes": true
+      },
+      {
+        "control": "C2",
+        "shorter": 1,
+        "tied": 0,
+        "longer": 50,
+        "mean_delta_words": 8.1569,
+        "asymmetry": 0.02,
+        "p_value": 9.007889076217494e-10,
+        "test": "wilcoxon",
+        "passes": false
+      }
+    ]
+  },
+  "verdict": "degree",
+  "reason": "Part B vs C2",
+  "c1_config": "C1-dp2"
+}

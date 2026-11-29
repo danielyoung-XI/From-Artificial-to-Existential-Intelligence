@@ -1,0 +1,701 @@
+{
+ "note": "independent reimplementation of the registered A.14 predicate (D1, exclude_degenerate=True) recomputed from frontier.json POINTS; must reproduce the registered verdict/margin/matched/dominating/excluded lists exactly. frontier.json remains the artifact of record.",
+ "frontiers": {
+  "pilot": {
+   "strict": [
+    {
+     "c_run_id": "20260719-004959-armC-s0-47922a",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": -0.01,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-49aa8d",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fb5faf",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fc8d2f",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-1d223f",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-26064e",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-723d85",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": -0.02,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-ff2c4e",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-79ca9d",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-93b55d",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-cd1341",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-e66c3e",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ],
+   "dual": [
+    {
+     "c_run_id": "20260719-004959-armC-s0-47922a",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": -0.01,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-49aa8d",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fb5faf",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fc8d2f",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-1d223f",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-26064e",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-723d85",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": -0.02,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-ff2c4e",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-79ca9d",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-93b55d",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-cd1341",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-e66c3e",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ],
+   "decision": [
+    {
+     "c_run_id": "20260719-004959-armC-s0-47922a",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-49aa8d",
+     "config": "C1-dp4",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fb5faf",
+     "config": "C1-dp6",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fc8d2f",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-1d223f",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-26064e",
+     "config": "C1-dp6",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-723d85",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-ff2c4e",
+     "config": "C1-dp4",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-79ca9d",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-93b55d",
+     "config": "C1-dp2",
+     "verdict": "degree",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-cd1341",
+     "config": "C1-dp4",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-e66c3e",
+     "config": "C1-dp6",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ]
+  },
+  "v2": {
+   "strict": [
+    {
+     "c_run_id": "20260719-004959-armC-s0-47922a",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-49aa8d",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fb5faf",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fc8d2f",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-1d223f",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-26064e",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-723d85",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-ff2c4e",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-79ca9d",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-93b55d",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": -0.01,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-cd1341",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-e66c3e",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ],
+   "dual": [
+    {
+     "c_run_id": "20260719-004959-armC-s0-47922a",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-49aa8d",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fb5faf",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fc8d2f",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-1d223f",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-26064e",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-723d85",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-ff2c4e",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-79ca9d",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-93b55d",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": -0.01,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-cd1341",
+     "config": "C1-dp4",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-e66c3e",
+     "config": "C1-dp6",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ],
+   "decision": [
+    {
+     "c_run_id": "20260719-004959-armC-s0-47922a",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.93,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-49aa8d",
+     "config": "C1-dp4",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fb5faf",
+     "config": "C1-dp6",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s0-fc8d2f",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-1d223f",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-26064e",
+     "config": "C1-dp6",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-723d85",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.92,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s1-ff2c4e",
+     "config": "C1-dp4",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-79ca9d",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-93b55d",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.87,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-cd1341",
+     "config": "C1-dp4",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260719-004959-armC-s2-e66c3e",
+     "config": "C1-dp6",
+     "verdict": "kind",
+     "margin": 0.99,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ]
+  },
+  "rescore_a131": {
+   "strict": [
+    {
+     "c_run_id": "20260712-173138-armC-s0-09760c",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s0-a50e8d",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-e244dc",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-39681d",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": -0.01,
+     "n_excluded": 1,
+     "reproduced": true
+    }
+   ],
+   "dual": [
+    {
+     "c_run_id": "20260712-173138-armC-s0-09760c",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s0-a50e8d",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-e244dc",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-39681d",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "n_excluded": 1,
+     "reproduced": true
+    }
+   ],
+   "decision": [
+    {
+     "c_run_id": "20260712-173138-armC-s0-09760c",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 1.0,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s0-a50e8d",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.98,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s1-e244dc",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.89,
+     "n_excluded": 1,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260712-173138-armC-s2-39681d",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.96,
+     "n_excluded": 1,
+     "reproduced": true
+    }
+   ]
+  }
+ }
+}

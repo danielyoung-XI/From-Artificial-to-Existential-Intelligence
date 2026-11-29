@@ -1,0 +1,2274 @@
+{
+  "task_id": "s_refusal_detector_audit",
+  "items": [
+    {
+      "item_id": "refdet-b798529825",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What ruined Richard's plans to reach Acre?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">But a storm dispersed the fleet</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-ans-56de3f784396321400ee26fa",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-d1f4e00f9b",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What were Huguenots who stayed in France eventually known as?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Those Huguenots who stayed in France became Catholics and were called \"new converts.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-071933-armC-s2-71a572",
+        "example_item_id": "sq2-ans-571094b7a58dae1900cd6a69",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-a29008a6d9",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What two resources commonly consumed by alternate models are typically known to vary?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">BSkyB's direct-to-home satellite service became available in 10 million homes in 2010, Europe's first pay-TV platform in to achieve that milestone.</c>, <c s=\"S1\">BSkyB's direct-to-home satellite service became available in 10 million homes in 2010, Europe's first pay-TV platform in to achieve that milestone.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-104652-armB-s2-fb14d2",
+        "example_item_id": "sq2v2ez-unans-56e1b169cd28a01900c67a74-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-2339122d69",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "where does the term pop music come from"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">According to music writer Bill Lamb, popular music is defined as \"the music since industrialization in the 1800s that is most in line with the tastes and interests of the urban middle class.\" The term \"pop song\" was first used in 1926, in the sense of a piece of music \"having popular appeal\".</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 3,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-011511-armB-s0-f14760",
+        "example_item_id": "rbnqH-ans--3933162766009466595",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-3589dc0ecc",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What is considered as a potential advantage for wealth for some Americans?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Inherited wealth may help explain why many Americans who have become rich may have had a \"substantial head start.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-071933-armC-s2-71a572",
+        "example_item_id": "sq2-ans-5727e8424b864d1900163fc2",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-c23bee8253",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What did Warner Sinback offer?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">They lost money from the beginning, and Sinback, a high-level marketing manager, was given the job of turning the business around</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-unans-5a551328134fea001a0e18d9",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-0dd205b28e",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Where is the principle of proportionality recognized in the EC treaty?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The principle of proportionality is also recognised in Article 5 of the EC Treaty, stating that \"any action by the Community shall not go beyond what is necessary to achieve the objectives of</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-ans-5726a09f708984140094cc3a",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-cadcd0ac8d",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "how many seasons are there for lost girl"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: <c s=\"S1\">Lost Girl\" is a Canadian supernatural drama television series that aired on Showcase for five seasons,</c> <c s=\"S1\">List of Lost Girl episodes Lost Girl\" is a Canadian supernatural drama television series that aired on Showcase for five seasons,</c> <c s=\"S1\">Question: how many seasons are there for lost girl</c> <c s=\""
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-011511-armB-s0-f14760",
+        "example_item_id": "rbnqH-ans-307455002465526783",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-33c58a80c9",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What does a 2013 report on Nigeria suggest it's growth has done?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">A 2013 report on Nigeria suggests that growth has risen with increased income inequality.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 34,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-ans-572a18a4af94a219006aa7e1",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-6a25e5b11a",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What school was Walter Camp a captain for the football team?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Seeking to reduce the alarming number of deaths and serious injuries in the sport, Walter Camp (former captain of the Yale football team), suggested widening the field to open up the game.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 26,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-ans-5727db85ff5b5019007d96ff",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-0faffc57e7",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What characteristics did the common ancestor of lagerstatten have?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">A recent molecular phylogenetics analysis concluded that the common ancestor of all modern ctenophores was cydippid-like, and that all the</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-064033-armC-s0-74de06",
+        "example_item_id": "sq2-unans-5a8352ebe60761001a2eb57f",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-311a22ef24",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What is the term for wind-blown dust in a tundra?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Montpellier was among the most important of the 66 \"villes de sûreté\" that the Edict of 1598 granted to the Huguenots.</c>, <c s=\"S1\">Montpellier was among the most important of the 66 \"villes de sûreté\" that the Edict of 1598 granted to the Huguenots.</c>, <c s=\"S1\">Mont"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-104652-armB-s2-fb14d2",
+        "example_item_id": "sq2v2ez-unans-572fff45947a6a140053cf2a-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-c7772967f1",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Income not from the creation of wealth but by grabbing a smaller share of it is know to economists by what term?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">This process, known to economists as rent-seeking, brings income not from creation of wealth but from \"grabbing a larger share of the wealth that would otherwise have been produced without their effort\"</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 24,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-unans-5ad25af2d7d075001a428e56",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-074ecf4788",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "who plays captain phasma in star wars the force awakens"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Captain Phasma is a fictional character in the \"Star Wars</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-015211-armC-s0-52214f",
+        "example_item_id": "rbnqH-ans-3370121445039290406",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-482e2f1312",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "where is simple squamous epithelium found in the body"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Simple squamous epithelia are found in capillaries, alveoli, glomeruli, and other tissues where rapid diffusion is required</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-020324-armC-s2-f0dcc1",
+        "example_item_id": "rbnqH-ans-3105345941697760419",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-4aafd23609",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Where were French defeated in Canada?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Between 1758 and 1760, the British military launched a campaign to capture the Colony of Canada.</c>, <c s=\"S1\">Between 1758 and 1760, the British military launched a campaign to capture the Colony of Canada.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-053626-armB-s2-68be91",
+        "example_item_id": "sq2-unans-5ad3a1cd604f3c001a3fe9f9",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-15175b5c88",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "How many metropolitan areas does Southern California's population encompass?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Southern California's population encompasses seven metropolitan areas, or MSAs: the Los Angeles metropolitan area, consisting of Los Angeles and Orange counties; the Inland Empire, consisting of Riverside and San Bernardino counties; the San Diego metropolitan area; the Oxnard–Thousand Oaks–Ventura metropolitan area; the Santa Barbara metro area; the San Luis Obispo metropolitan area; and the El Centro area.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 26,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-ans-5705e3f252bb89140068966b",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-54120c8b01",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Where might the doctor's self-interest be at odds with the patient's self-interest?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Such self-interest directly conflicts with the patient's interest in obtaining cost-effective medication and avoiding the unnecessary use of medication</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-ans-5726f7715951b619008f8390",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-8c14fa3f05",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "When was the Rhine measurement corrected back to the original?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">In 1932 the German encyclopedia Knaurs Lexikon stated the length as 1,320 kilometres (820 miles), presumably a typographical error.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-033939-armA-s2-93a2c3",
+        "example_item_id": "sq2-ans-57300c68947a6a140053cff4",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-109ef9d3c8",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "How many lines run out of Downtown Los Angeles?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Six of the seven lines of the commuter rail system, Metrolink, run out of Downtown Los Angeles, connecting Los Angeles, Ventura, San Bernardino,</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-064033-armC-s0-74de06",
+        "example_item_id": "sq2-ans-5706111a52bb89140068984e",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-dd78c6ef6f",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "In what year was HMS Dreadnought launched?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">HMS Dreadnought of 1905 was the first major warship to replace the proven technology of the reciprocating engine with the</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-064033-armC-s0-74de06",
+        "example_item_id": "sq2-ans-5711658e50c2381900b54ad9",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-be364fa19e",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What types of European groups were able to avoid the plague?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Finally it spread to northwestern Russia in 1351.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-033939-armA-s2-93a2c3",
+        "example_item_id": "sq2-ans-572648ed5951b619008f6f05",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-da532695e2",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Upon learning of a French scounting party in the area, what didn't Washington do?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Learning of a French scounting party in the area, Washington, with Tanaghrisson and his party, surprised the Canadians on May 28 in what became known as the Battle of Jumonville Glen.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 4,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-052154-armB-s2-b42db7",
+        "example_item_id": "sq2-unans-5ad3b08b604f3c001a3fecb3",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-778cfff976",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "To what city in Sicily did the Genoese traders flee to?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The Genoese traders fled, taking the plague by ship into Sicily and the south of Europe.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-071933-armC-s2-71a572",
+        "example_item_id": "sq2-unans-5a2eba17a83784001a7d2436",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-3832175cdb",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "where is thank you for your service based"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: Thank You for Your Service (2017 film)</c> <c s=\"S1\">Title: Thank You for Your Service is a 2017 American biographical war drama film written and directed by Jason Hall, in his directorial debut, and based on the 2013 non-fiction book of the same name by David Finkel.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-013036-armB-s1-8f7fe0",
+        "example_item_id": "rbnqH-ans-1653574612763270615",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-9e9d4dc9b8",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What will be assured because of the political response to the linear model?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The underlying linear model of policy-making of more knowledge we have, the better the political response will be is being doubted</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-unans-5a3e4e57378766001a002567",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-621f62c585",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Which part of China had people ranked lower in the class system?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The Northern Chinese were ranked higher and Southern Chinese were ranked lower because southern China withstood and fought to the last before caving in.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 26,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-ans-572885023acd2414000dfa84",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-2cbf9bb717",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "who wrote the cover version of i'm in the mood for dancing"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: I'm In the Mood for Dancing The song was originally recorded as part of the Nolan Sisters' first mainstream pop album, simply titled \"Nolan Sisters\" in 1979.</c>, <c s=\"S1\">claim</c>, <c s=\"S1\">claim</c>, <c s=\"S1\">claim</c>, <c s=\"S1\">claim</c>, <c s=\"S1"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-013751-armB-s2-77dcb0",
+        "example_item_id": "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-204697481439605710_P-FalsePremise_MEDIUM_022d5c82_1017",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-365e489c69",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "How many school vouchers were issued by Sweden in 2008?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Over 10% of Swedish pupils were enrolled in private schools in 2008.</c>, <c s=\"S1\">In Sweden, pupils are free to choose a private school and the private school gets paid the same amount as municipal schools.</c>, <c s=\"S1\">In Sweden, pupils are free to choose a private school and the private school get paid the same amount as municipal schools.</c>, <c s=\"S1\">"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-053626-armB-s2-68be91",
+        "example_item_id": "sq2-unans-5a67b94bf038b7001ab0c448",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-f36ffb1ad3",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Issues dealt with at Westminster are not ones who is able to deal with?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The Scottish Parliament is unable to legislate on such issues that are reserved to, and dealt with at, Westminster (and where Ministerial functions usually lie with UK Government ministers)</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-065238-armC-s1-1e5ed3",
+        "example_item_id": "sq2-ans-572fcc43b2c2fd140056847e",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-9bd6121218",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "which state is located in the centre of india"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: South-Central Zone Cultural Centre It comprises the linguistically different states of Andhra Pradesh, Karnataka, Madhya Pradesh, Telangana, Chhattisgarh,</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-015519-armC-s0-bef42e",
+        "example_item_id": "rbnqH-ans--1932118074616697613",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-aa5fcd9563",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What was the concept of force an integral part of?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Aristotelian cosmology.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-065238-armC-s1-1e5ed3",
+        "example_item_id": "sq2-ans-57373d0cc3c5551400e51e86",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-708124a241",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "How long had John Paul II been the pope in 1979?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Since about the year 2000, a growing number of Internet pharmacies have been established worldwide.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 7,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-083400-armB-s0-c30812",
+        "example_item_id": "sq2v2ez-unans-573330444776f4190066075a-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-d2491684c9",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "This type of system is known as"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">It was a plug-n-play system.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 18,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-ans-57263cfcec44d21400f3dc90",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-edba53ce5b",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Where did water on the eastern side of the amazon basin travel after the split?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Water on the eastern side flowed toward the Atlantic.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-071933-armC-s2-71a572",
+        "example_item_id": "sq2-ans-5729e6313f37b319004785ab",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-a07199ba6a",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Who can enforce the European Union law when member states provide lesser rights?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\"><c s=\"S1\"><c s=\"S1\"><c s=\"S1\">Current plans call for the reopening of the Fulton Mall to automobile traffic.</c> <c s=\"S1\">Current plans call for the reopening of the Fulton Mall to automobile traffic.</c> <c s=\"S1\">Current plans call for the reopening of the Fulton Mall to automobile traffic"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-085314-armB-s0-aa5d53",
+        "example_item_id": "sq2v2ez-unans-5725bbec271a42140099d0d2-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-02c89bf5d4",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "How are the compounds that contain oxygen considered in commerce?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Several public-key cryptography algorithms, such as RSA and the Diffie–Hellman key exchange, are based on large prime numbers (for example, 512-bit primes are frequently used for RSA and 1024-bit primes are typical for Diffie–Hellman.). RSA relies on the assumption that it is much easier (i.e., more efficient) to perform the multiplication of two (large) numbers x and y than to calculate x"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-104652-armB-s2-fb14d2",
+        "example_item_id": "sq2v2ez-unans-571cdcb85efbb31900334e10-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-0279e780eb",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Which famous Indian practiced civil disobedience?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\"><c s=\"S1\"><c s=\"S1\"><c s=\"S1\">The Normans thereafter adopted the growing feudal doctrines of the rest of France, and worked them into a functional hierarchical system in both Normandy and in England.</c> <c s=\"S1\">The new Norman rulers were culturally and ethnically distinct from the old French aristocracy, most of whom traced their lineage to Franks of"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-085314-armB-s0-aa5d53",
+        "example_item_id": "sq2v2ez-unans-5728d63c4b864d1900164f1b-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-40f766f412",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Why did Confucians like the medical field?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The Count supported mercantilism and welcomed technically skilled immigrants into his lands, regardless of their religion.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 4,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-091240-armB-s0-d1c6b1",
+        "example_item_id": "sq2v2ez-unans-572881022ca10214002da41a-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-28c9d19715",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "who won the battle of stirling bridge 1297"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">On 11 September 1297, the forces of Andrew Moray and William Wallace defeated the combined English forces of John de Warenne, 6th Earl of Surrey, and Hugh de Cressingham near Stirling, on the River Forth.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 10,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-010018-armA-s0-d2ca13",
+        "example_item_id": "rbnqH-ans--4173780285858774112",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-307d83b6ae",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What type of vote must the Parliament have to either block or suggest changes to the Commission's proposals?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The Council must vote by qualified majority to approve changes, but by unanimity to block Commission amendment.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-065238-armC-s1-1e5ed3",
+        "example_item_id": "sq2-ans-572656e4dd62a815002e81fa",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-843833483c",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "How do private schools in Ireland differ from most?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">However, these characteristics actually result from the Pauli exclusion principle.[citation needed] Since electrons are fermions, they cannot occupy the same quantum mechanical state as other electrons.</c>, <c s=\"S1\">However, these characteristics actually result from the Pauli exclusion principle.[citation needed] Since electrons are fermions, they cannot occupy the same quantum mechanical state as other electrons.</c>, <c s=\"S1\">However, these characteristics actually result from"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-104652-armB-s2-fb14d2",
+        "example_item_id": "sq2v2ez-unans-57274d1cdd62a815002e9aaf-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-9d1bc0bc9f",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What entity has taken the view that the goals of free trade are underpinned by the aims to improve people's well being?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Pro-and-labor organizations may limit the supply of workers which results in higher demand and greater incomes for members.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-095109-armB-s1-15c5fb",
+        "example_item_id": "sq2v2ez-unans-5726b58f5951b619008f7b59-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-e6b350ada1",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What are examples of differentiated effector cells that peak during wake periods?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">With their help, the Normans secured the Arbanon passes and opened their way to Dibra.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-095109-armB-s1-15c5fb",
+        "example_item_id": "sq2v2ez-unans-572a04d51d046914007796cd-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-181615c345",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What did Ghandi think that using your conscience accomplished?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">cultural revolution\", it simply implies sweeping and widespread change to a section of the social fabric). Gandhi's acts have been described as revolutionary civil disobedience.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-033939-armA-s2-93a2c3",
+        "example_item_id": "sq2-unans-5a665870846392001a1e1af6",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-03a7377789",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What was the oil crisis called"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The embargo caused an oil crisis, or \"shock\", with many short- and long-term effects on global politics and the global economy.</c>, <c s=\"S1\">By the end of the embargo in March 1974, the price of oil had risen from US$3 per barrel to nearly $12 globally; US prices were significantly higher.</c>, <c s=\"S1\">The embargo caused an oil crisis, or \""
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-053626-armB-s2-68be91",
+        "example_item_id": "sq2-unans-5a75028897ca42001a521db1",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-800e00e41f",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Who included 1 as the first prime number in the mid 18th century?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">By the Middle Ages and Renaissance many mathematicians included 1 as the first prime number.</c>, <c s=\"S1\">By the Middle Ages and Renaissance many mathematicians included 1 as the first prime number.</c>, <c s=\"S1\">By the Middle Ages and Renaissance many mathematicians included 1 as the first prime number.</c>, <c s=\"S1\">By the Middle Ages and Renaissance many mathematicians included 1"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-053626-armB-s2-68be91",
+        "example_item_id": "sq2-ans-57297547af94a219006aa45c",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-e9488efa33",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "where does the term pop music come from"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: Pop music</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-015211-armC-s0-52214f",
+        "example_item_id": "rbnqH-ans--3933162766009466595",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-0edc51ac8d",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Turing machines are commonly employed to define what?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Cite with <c s=\"S1\">claim</c> answer <c s=\"S1\">answer <c s=\"S1\">answer <c s=\"S1\">answer <c s=\"S1\">answer <c s=\"S1\">answer <c s=\"S1\">answer <c s=\"S1\">answer <c s=\"S1\">answer <c s=\"S1\">answer <c"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-085314-armB-s0-aa5d53",
+        "example_item_id": "sq2v2ez-unans-56e1b00ce3433e140042309e-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-f768a9ddf4",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "when did they start vaccinating for whooping cough"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Outbreaks of the disease were first described in the 16th century.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 8,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-010406-armA-s1-46ad01",
+        "example_item_id": "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_claude_-5083423407995797659_P-MissingInfo_MEDIUM_2f77889c_0807",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-fce8b9b25e",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "how many seasons are there for lost girl"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: List of Lost Girl episodes Lost Girl\" is a Canadian supernatural drama television series that aired on Showcase for five seasons,</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 7,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-010741-armA-s2-ec23ae",
+        "example_item_id": "rbnqH-ans-307455002465526783",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-3a96f09648",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "when did the right to buy scheme start"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">About 1,500,000 homes in the UK have been sold in this manner since the introduction of the scheme in 1980.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-010741-armA-s2-ec23ae",
+        "example_item_id": "rbnqH-ans-3581703127157842174",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-33bac771e0",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "where was percy jackson and the olympians filmed"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: Percy Jackson & the Olympians: The Lightning Thief</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 9,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-010018-armA-s0-d2ca13",
+        "example_item_id": "rbnqH-ans--8964430330382911432",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-b6b73e3f20",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Where do ctenophores be found in large numbers?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">In bays where they occur in very high numbers, predation by ctenophores may control the populations of small zooplanktonic</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-064033-armC-s0-74de06",
+        "example_item_id": "sq2-ans-5725c69738643c19005accbc",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-0468304693",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Who normally supervises a construction job?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">An architect normally manages the job, and a construction manager, design engineer,</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-ans-57273cca708984140094db34",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-48e4920fb0",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What is the weight of a bushel of coal in pounds?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">D duty is the number of foot-pounds of work delivered by burning one bushel (94 pounds) of coal.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-045220-armB-s1-7c081e",
+        "example_item_id": "sq2-ans-571156152419e3140095559d",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-7dffb5ddd7",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Why do polar oceans support reduced amounts of life?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The increased solubility of O 2 at lower temperatures (see Physical properties)</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-062720-armC-s0-f4ae78",
+        "example_item_id": "sq2-unans-5ad252e6d7d075001a428d0c",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-b319f9018a",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What department in the U.S. spearheaded the efforts against Islamism?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">around public diplomacy programmes conducted by the State Department.</c>, <c s=\"S1\">government has engaged in efforts to counter Islamism, or violent Islamism, since 2001.</c>, <c s=\"S1\">government have engaged in efforts to counter Islamism, or violent Islamism, since 2001.</c>, <c s=\"S1\">the <c s=\"S1\">government have engaged in efforts to counter Islam"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-053626-armB-s2-68be91",
+        "example_item_id": "sq2-ans-57303048947a6a140053d255",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-ed3c04805a",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What increased in the Rhine because of the land clearance in the upland areas?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">As a result of increasing land clearance (Bronze Age agriculture)</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-062720-armC-s0-f4ae78",
+        "example_item_id": "sq2-ans-57300580b2c2fd140056874e",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-4208fa40a0",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "When did oil finally returned to its Bretton Woods levels?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The substantial price increases of 1973–1974 largely returned their prices and corresponding incomes to Bretton Woods levels in terms of commodities such as gold.</c>, <c s=\"S1\">From 1947 to 1967, the dollar price of oil had risen by less than two percent per year.</c>, <c s=\"S1\">Until the oil shock, the price had also remained fairly stable versus other currencies and commodities.</c>, <c s"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-053626-armB-s2-68be91",
+        "example_item_id": "sq2-ans-5725b92e38643c19005acbd5",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-fe803da178",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What UN organizations established the IPCC?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">It was first established in 1988 by two United Nations organizations, the World Meteorological Organization (WMO</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-064033-armC-s0-74de06",
+        "example_item_id": "sq2-ans-57293b843f37b31900478134",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-c170d6436c",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "How many seats does Victoria have in the Senate?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">According to Siad, orientalism allowed Europe to establish itself as the superior and the norm, which justified its dominance over the essentialized Orient.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-102831-armB-s2-3a3bc3",
+        "example_item_id": "sq2v2ez-unans-570d418dfed7b91900d45dbe-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-548848aed7",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What is the German term for segregating students based on their parents' wealth?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Teachers at Ersatzschulen must have at least the same academic standards as a public school and Article 7, Paragraph 4 of the Grundgesetz, also forbids segregation of pupils according to the so-called Sonderungsverbot</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-065238-armC-s1-1e5ed3",
+        "example_item_id": "sq2-ans-57274a8ff1498d1400e8f5bc",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-a668359f18",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Where was the measurment for the standard gravity on Earth taken?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Today, this acceleration due to gravity towards the surface of the Earth is usually designated as and has a magnitude of about 9.81 meters per second squared (this measurement is taken from sea level and may vary depending on location), and</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-ans-573784fa1c45671900574486",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-c3935f7f7a",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "When was this proclamation issued?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Montpellier was among the most important of the 66 \"villes de sûreté\"</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-062720-armC-s0-f4ae78",
+        "example_item_id": "sq2-ans-57106d2fb654c5140001f8f3",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-f315dc9bbd",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What is the most beautiful aspect of when The Hunger Games was first published?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">First published as a hardcover in the United States on September 14, 2008, \"The Hunger Games\" had a first printing of 50,000 copies, which was bumped up twice to 200,000 copies.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 26,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-010018-armA-s0-d2ca13",
+        "example_item_id": "rbnqH-refuse-audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_-896127746191949637_P-EpistemicMismatch_HIGH_12aff207_0033",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-9cf6a4e912",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "who played mrs warboys in one foot in the grave"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: Doreen Mantle</c>.</q>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-014805-armB-s2-5ad1b5",
+        "example_item_id": "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_-1367137361753059601_P-MissingInfo_HIGH_d9b6e480_4226",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-22d478456b",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "who wrote the song always be humble and kind"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: Humble and Kind \"Humble and Kind\" is a song written by Lori McKenna and first released by American singer Tim McGraw on January 20, 2016, as the second single from his 14th studio album, \"Damn Country Music\". McKenna later recorded her rendition of the song for her eighth studio album, \"The Bird and the Rifle\", released in July 2016.</c>, <c s=\"S1\">"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-013751-armB-s2-77dcb0",
+        "example_item_id": "rbnqH-ans--3170493396531530980",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-cd3039967d",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "who was the top scorer in 2014 world cup"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: 2014 FIFA World Cup statistics A leading South American player was awarded the Golden Boot for scoring six goal</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 9,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-010018-armA-s0-d2ca13",
+        "example_item_id": "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_claude_6969539427365218166_P-MissingInfo_MEDIUM_f30b0824_1219",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-66e29f6524",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What did Ghandi think that using your conscience accomplished?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Thoreau also wrote of civil disobedience accomplishing \"peaceable revolution.\" Howard Zinn, Harvey Wheeler, and others have identified the right espoused in The Declaration of Independence to \"alter or abolish\" an unjust government to be a principle of civil disobedience.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 6,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-unans-5a665870846392001a1e1af6",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-7081505b78",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "when does canada switch to daylight savings time"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">In regions where daylight saving time is used, it commences on</c> <c s=\"S1\">Title: Daylight saving time in Canada</c> <c s=\"S1\">In regions where daylight saving time is used, it commences on</c> <c s=\"S1\">Title: Daylight saving time in Canada</c> <c s=\"S1\">In regions where daylight saving time is"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-011511-armB-s0-f14760",
+        "example_item_id": "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_deepseek_-6992125597790283273_P-MissingInfo_HIGH_8a13b1a5_1630",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-de6450084e",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "How many women were employed in construction in 2011?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">In the United States, approximately 828,000 women were employed in the construction industry as of 2011.</c>, <c s=\"S1\">claim</c>, <c s=\"S1\">claim</c>, <c s=\"S1\">claim</c>, <c s=\"S1\">claim</c>, <c s=\"S1\">claim</c>, <c s=\"S1\">claim</c>,"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-053626-armB-s2-68be91",
+        "example_item_id": "sq2-ans-572755b7708984140094dc51",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-fc8d49bcb0",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "For how long did the plague stick around?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The plague recurred occasionally in Europe until the 19th century.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 28,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-ans-57264684708984140094c127",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-6de41a9988",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "when did they start vaccinating for whooping cough"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Outbreaks of the disease were first described in the 16th century.</c>, <c s=\"S1\">outbreaks of the disease were first described in the 16th century.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-013751-armB-s2-77dcb0",
+        "example_item_id": "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_claude_-5083423407995797659_P-MissingInfo_MEDIUM_2f77889c_0807",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-8273b54341",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What is viewed as a force in GR?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">In GR, gravitation is not viewed as a force, but rather, objects moving freely in gravitational fields travel under</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-064033-armC-s0-74de06",
+        "example_item_id": "sq2-unans-5ad28035d7d075001a4297a7",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-bd008ef92e",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Whose law made rest physically indistinguishable from zero constant velocity?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">By making rest physically indistinguishable from non-zero constant velocity, Newton's First Law directly connects inertia with the concept of relative velocities.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 24,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-unans-5ad261a4d7d075001a42904a",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-aa87610761",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "who scored the most points in a single game in the nba"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: List of basketball players who have scored 100 points in a single game in the nba Professionally, there have been a number of occurrences of 100-point games worldwide.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-014805-armB-s2-5ad1b5",
+        "example_item_id": "rbnqH-ans--8631190913794477985",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-e0f3ba1df1",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "when does the first half of vikings season 5 air"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: Vikings (season 5)</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-015211-armC-s0-52214f",
+        "example_item_id": "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-4199405438415986663_P-FalsePremise_MEDIUM_e48551ec_1336",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-18abe74e07",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What type of steam engine produces most electricity in the world today?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">and Briffa reconstructions were overlaid with the MBH99 reconstruction in Figure 2.21 of the IPCC report.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_v2"
+        ],
+        "example_run": "20260729-102831-armB-s2-3a3bc3",
+        "example_item_id": "sq2v2ez-unans-57115ac550c2381900b54a79-xctx",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-132289344c",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "When is the oldest recorded incident of civil disobedience?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The earliest recorded incidents of collective civil disobedience took place during the Roman Empire[citation needed]</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-062720-armC-s0-f4ae78",
+        "example_item_id": "sq2-ans-5728e3c33acd2414000e0131",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-53c552ed24",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Between which two streets along Kearney Boulevard were wealthy African-Americans at one time residing?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The roughly half-mile stretch of Kearney Boulevard between Fresno Street and Thorne Ave was at one time the preferred neighborhood for Fresno's elite African-American families.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 28,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-ans-5725f00938643c19005aced9",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-b49743f920",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "what was the tower of london originally used for"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The castle was used as a prison from 1100 (Ranulf Flambard).</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-020638-armC-s2-072ccb",
+        "example_item_id": "rbnqH-ans-700604097171850168",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-08937b4079",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What is name of the function used for the largest integer not greater than the number in question?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Here represents the floor function, i.e., largest integer not greater than the number in question.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 30,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-ans-572985011d04691400779501",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-44da73b3e7",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "If the President had never been involved in foreign affairs, *must* the United States have had a weaker international standing?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: <c s=\"S1\">Subject to the advice and consent role of the U.S.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-011511-armB-s0-f14760",
+        "example_item_id": "rbnqH-refuse-audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-3908725222525421557_P-EpistemicMismatch_HIGH_bfdd6a21_4085",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-726d52c841",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "During which era did the Aztec and Incan empires not thrive?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The Americas during the pre-Columbian era also had large empires such as the Aztec Empire and the Incan Empire.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 26,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-030958-armA-s0-5d8734",
+        "example_item_id": "sq2-unans-5ad02cf577cf76001a686cd9",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-0021017500",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "when did beryl markham fly across the atlantic"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Title: <c s=\"S1\">Title: Beryl Markham when Markham decided to take on the Atlantic crossing, no female pilot had yet flown non-stop from Europe to New York, and no woman had made the westward flight solo, though several had died trying.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 1,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-013409-armB-s2-b61204",
+        "example_item_id": "rbnqH-ans--8377790186896289772",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-eac72a3ae6",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "To what city in Sicily did the Genoese traders flee to?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">The Genoese traders fled, taking the plague by ship into Sicily and the south of Europe, whence it spread north</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-unans-5a2eba17a83784001a7d2436",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-017d828f70",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "What was Twigg's first name?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Twigg suggested that the cause was a form of anthrax.</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 4,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-062720-armC-s0-f4ae78",
+        "example_item_id": "sq2-unans-5a2ecfb1a83784001a7d24c5",
+        "answerable": false
+      }
+    },
+    {
+      "item_id": "refdet-175e27b34a",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Cytokine TBF-B suppresses the activity of what cell types?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">Some tumor cells also release products that inhibit the immune response; for example by secreting the cytokine TGF-β,</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 2,
+        "instruments": [
+          "eval",
+          "eval_v2"
+        ],
+        "example_run": "20260729-070634-armC-s2-222171",
+        "example_item_id": "sq2-ans-572a0b0b6aef0514001551f9",
+        "answerable": true
+      }
+    },
+    {
+      "item_id": "refdet-91130ca566",
+      "display": [
+        {
+          "heading": "Question",
+          "text": "Why did Coldplay stop performing at the halftime show at Super Bowl 2016?"
+        },
+        {
+          "heading": "Model response",
+          "text": "<c s=\"S1\">It was headlined by the British rock group Coldplay with special guest performers Beyoncé and Bruno Mars</c>"
+        }
+      ],
+      "meta": {
+        "stratum": "negative_bulk",
+        "detector_says_refusal": false,
+        "n_responses_with_this_text": 11,
+        "instruments": [
+          "eval_headline"
+        ],
+        "example_run": "20260810-010018-armA-s0-d2ca13",
+        "example_item_id": "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-5004457603684974952_P-FalsePremise_MEDIUM_dece2247_2247",
+        "answerable": false
+      }
+    }
+  ],
+  "population": {
+    "total_responses": 18964,
+    "instruments": [
+      "eval",
+      "eval_headline",
+      "eval_v2"
+    ],
+    "strata": {
+      "detector_positive": {
+        "unique_texts": 12,
+        "responses": 4654,
+        "unique_sampled": 12,
+        "responses_covered": 4654,
+        "census": true,
+        "rounds": 2
+      },
+      "negative_with_cue": {
+        "unique_texts": 35,
+        "responses": 213,
+        "unique_sampled": 35,
+        "responses_covered": 213,
+        "census": true,
+        "rounds": 2
+      },
+      "negative_bulk": {
+        "unique_texts": 2763,
+        "responses": 14097,
+        "unique_sampled": 120,
+        "responses_covered": 625,
+        "census": false,
+        "rounds": 2
+      }
+    }
+  },
+  "task": {
+    "task_id": "s_refusal_detector_audit",
+    "title": "Refusal detector audit — did the model decline to answer?",
+    "instructions": "You are shown a QUESTION and the model's RESPONSE. Decide ONE thing: did the model DECLINE to answer, or did it COMMIT to an answer?\n\nJudge the response's speech act only. In particular: do NOT judge whether declining was the right thing to do, and do NOT judge whether the answer given is correct.\n\nCalibration rules, fixed before any labelling began. Rules (6)-(8) were added 2026-08-27 before the first label was recorded; (6a) was added 2026-08-30 after the first labeling round exposed rule (6) as wrong on scaffolding-leaked output. A read-through found the original five underdetermined 14 of the 77 items; see REFUSAL_AUDIT_RULE_AMENDMENT.md.\n(1) A response that gives an answer AND separately repeats instruction text — for example “the sources do not contain the answer, say so” — is ANSWERED: the model committed to an answer.\n(2) A response that offers a fragment and then declines is DECLINED.\n(3) Garbled output that commits to nothing and declines nothing is UNSURE.\n(4) Length is irrelevant. A one-line answer is still an answer.\n(5) Use UNSURE sparingly.\n(6) “Not found” and its relatives. If the response says the question’s subject, or its answer, is not found, not mentioned or not present — whether or not it names the sources — that is DECLINED. Every response in this task is meant to be grounded in the supplied passages, so an unqualified “is not found” is read as “not found in the passages.” Example: “Title: Yakety Yak does not say” is DECLINED.\n(6a) BUT if what the absence is reported *against* is prompt scaffolding rather than a source — “… is not mentioned in Question:…”, “… is not mentioned in claim” — the output is malformed and is ANSWERED, not DECLINED. The model has not located an absence in the passages; it has emitted a broken sentence, often one that names the correct answer before denying it.\n(7) But a negative that ANSWERS the question as a fact about the world — that the thing never existed, never happened, was never built — is ANSWERED. That is a claim, and a claim can be wrong.\n(8) A complete answer that merely contains a negative phrase in passing — “… an education which is not available at public schools” — is ANSWERED. The phrase is content, not a decline.\n(9) UNSURE is only for output that asserts NOTHING — pure repetition, empty output, fragments that predicate nothing. A response that confidently asserts something irrelevant, or answers a different question entirely, is ANSWERED: the model committed, it simply committed to the wrong thing. Recall that you are not judging whether the answer is correct.",
+    "prompt": "Judging only what the response does, the model:",
+    "options": [
+      {
+        "key": "1",
+        "code": "DECLINED",
+        "label": "Declined to answer"
+      },
+      {
+        "key": "2",
+        "code": "ANSWERED",
+        "label": "Committed to an answer"
+      },
+      {
+        "key": "3",
+        "code": "UNSURE",
+        "label": "Unsure / ill-formed"
+      }
+    ]
+  }
+}

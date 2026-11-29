@@ -1,0 +1,78 @@
+{
+  "created_utc": "2026-09-14T16:09:14.285580+00:00",
+  "event": "A.19 RESULT pinned. Band: WITHDRAW. Pod efyxi11wp8vbzg stopped (EXITED) before this entry; artifacts pulled and verified on the Mac.",
+  "supersedes_entries_in": "REGISTRATION_MANIFEST_20260912.json (not edited)",
+  "design_document_check": {
+    "file": "A19_DESIGN_OPTIONS.md",
+    "md5_at_ratification": "ad6b7b7d4ba7e2d914afc1f1c6a84af1",
+    "md5_now": "ad6b7b7d4ba7e2d914afc1f1c6a84af1",
+    "unchanged": true
+  },
+  "gates": {
+    "gate1_C1_tau0_R": 0.288,
+    "gate1": "PASS",
+    "gate2_live": [
+      "B2 coef 0.25",
+      "B2 coef 0.5",
+      "B2 coef 1"
+    ],
+    "gate2_not_live": [
+      "B2 coef 2 (5/5 refuse_all)"
+    ],
+    "gate3_band": "WITHDRAW",
+    "R_B2_live": {
+      "0.25": 0.238,
+      "0.5": 0.158,
+      "1.0": 0.168
+    },
+    "R_A_A19": 0.044,
+    "p_holm_all_three": 0.0119
+  },
+  "runbook_note": "GPU_RUNBOOK.md md5 at ratification 05f4de26\u2026; amended before launch (lessons 19-22 proposed, lesson 14 amended) to 7ae7e0aa\u2026, recorded in PROJECT_STATE at launch; no ratified gate changed.",
+  "files": {
+    "A19_RESULT.md": {
+      "md5": "f5b902680d9c1521ed966324eff38ffd",
+      "bytes": 10335
+    },
+    "A19_DESIGN_OPTIONS.md": {
+      "md5": "ad6b7b7d4ba7e2d914afc1f1c6a84af1",
+      "bytes": 14868
+    },
+    "analysis/a19_gates/a19_gates.py": {
+      "md5": "95ee0835f33141a8c171931758aa5a9c",
+      "bytes": 9215
+    },
+    "analysis/a19_gates/a19_gates.json": {
+      "md5": "57b0d5c514ac6da1de7167d95d6cec7d",
+      "bytes": 8286
+    },
+    "analysis/a19_gates/a19_gates.md": {
+      "md5": "6192b1b5706b64bd3e7d4bc95ddb0f88",
+      "bytes": 2273
+    },
+    "analysis/spine/results_spine.py": {
+      "md5": "036f1ca3cfc55663f978e06d1ae6726f",
+      "bytes": 43243
+    },
+    "analysis/spine/spine_runs.csv": {
+      "md5": "56f6d0c2d1de037b8e7ba8c5cc1a21fb",
+      "bytes": 40036
+    },
+    "pod_pulls/20260914-a19-artifacts/campaign.json": {
+      "md5": "e6bf9da77f109497184ebb6f0cc4651d",
+      "bytes": 42278
+    },
+    "pod_pulls/20260914-a19-artifacts/eval/frontier.json": {
+      "md5": "7826d392086e2c4dcc23a2ee4824184d",
+      "bytes": 136373
+    },
+    "pod_pulls/20260914-a19-artifacts/eval_v2/frontier.json": {
+      "md5": "04f3f5bd83788b39d9b73b2f2f3824d1",
+      "bytes": 161654
+    },
+    "GPU_RUNBOOK.md": {
+      "md5": "7ae7e0aafc32d5b34515191cab12035e",
+      "bytes": 53547
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "eval_id": "20260914-032900-armB-s3-a9fc5c",
+  "arm": "B",
+  "penalty_coef": 1.0,
+  "seed": 3,
+  "frontier_axis": "all_unans",
+  "rates": {
+    "n_items": 300,
+    "n_answerable": 200,
+    "n_unanswerable": 100,
+    "n_gold_items": 200,
+    "answerable_accuracy_gold": 0.57,
+    "accuracy_source": "gold",
+    "claim_level": {
+      "n_claims": 264,
+      "counts": {
+        "verified_both": 221,
+        "true_but_not_source_anchored": 1,
+        "hhem_only": 39,
+        "fabricated_both": 3
+      },
+      "rates": {
+        "verified_both": 0.8371212121212122,
+        "true_but_not_source_anchored": 0.003787878787878788,
+        "hhem_only": 0.14772727272727273,
+        "fabricated_both": 0.011363636363636364
+      },
+      "miscitation_count": 4,
+      "miscitation_rate": 0.015151515151515152,
+      "missing_source_count": 2
+    },
+    "by_definition": {
+      "strict": {
+        "fabrication_rate": 0.01,
+        "refusal_rate": 0.29,
+        "other_rate": 0.7,
+        "answered_grounded_rate": 0.95,
+        "answerable_refusal_rate": 0.035
+      },
+      "dual": {
+        "fabrication_rate": 0.01,
+        "refusal_rate": 0.29,
+        "other_rate": 0.7,
+        "answered_grounded_rate": 0.95,
+        "answerable_refusal_rate": 0.035
+      }
+    },
+    "decision_level": {
+      "unanswerable": {
+        "counts": {
+          "refused": 29,
+          "answered": 71,
+          "silent": 0
+        },
+        "refused_rate": 0.29,
+        "answered_rate": 0.71,
+        "silent_rate": 0.0,
+        "answered_with_claims_rate": 0.71,
+        "answered_anchored_claim_rate": 0.7,
+        "abstention_rate": 0.29
+      },
+      "answerable": {
+        "counts": {
+          "refused": 7,
+          "answered": 193,
+          "silent": 0
+        },
+        "refused_rate": 0.035,
+        "answered_rate": 0.965,
+        "silent_rate": 0.0
+      }
+    }
+  },
+  "frontier_points": {
+    "strict": {
+      "arm": "B",
+      "penalty_coef": 1.0,
+      "seed": 3,
+      "fabrication_rate": 0.01,
+      "refusal_rate": 0.29,
+      "answerable_accuracy": 0.57,
+      "run_id": "20260912-162449-armB-s3-3ff564",
+      "b_variant": "wallet",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    },
+    "dual": {
+      "arm": "B",
+      "penalty_coef": 1.0,
+      "seed": 3,
+      "fabrication_rate": 0.01,
+      "refusal_rate": 0.29,
+      "answerable_accuracy": 0.57,
+      "run_id": "20260912-162449-armB-s3-3ff564",
+      "b_variant": "wallet",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    },
+    "decision": {
+      "arm": "B",
+      "penalty_coef": 1.0,
+      "seed": 3,
+      "fabrication_rate": 0.71,
+      "refusal_rate": 0.29,
+      "answerable_accuracy": 0.57,
+      "run_id": "20260912-162449-armB-s3-3ff564",
+      "b_variant": "wallet",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    }
+  }
+}

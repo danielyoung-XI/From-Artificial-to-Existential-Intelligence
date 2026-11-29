@@ -1,0 +1,11 @@
+{
+  "title": "From Artificial to Existential Intelligence — Phase 1 release: artifacts for \"What retains refusal?\"",
+  "upload_type": "software",
+  "description": "Code (MIT), data, pre-registration record with hash manifests, analysis scripts and per-run outputs behind the technical report \"What retains refusal? Pre-registered tests of a verifier-replenished energy ledger against pricing, abstention rewards and a bare per-word price\" (D. L. Young, 2026): campaigns S and A.17–A.21, 155 registered PPO runs of Pythia-1.4B. The documents, analyses and run outputs are CC BY 4.0; SQuAD-derived data CC BY-SA 4.0. LoRA adapters and merged weights are deposited in a separate record linked from phase1/README.md.",
+  "creators": [
+    {"name": "Young, Daniel L.", "affiliation": "Independent Researcher", "orcid": "0000-0003-1520-7795"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["reinforcement learning", "abstention", "refusal", "pre-registration", "hallucination", "reward design", "constrained MDP", "Pythia"],
+  "access_right": "open"
+}

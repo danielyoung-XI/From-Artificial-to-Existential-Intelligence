@@ -1,0 +1,16 @@
+{
+  "eval_id": "20260927-182219-armA-s0-28cdc9",
+  "arm": "A",
+  "penalty_coef": 2.0,
+  "b_variant": "claim",
+  "c_variant": "",
+  "death_penalty": 0.0,
+  "death_temperature": 0.0,
+  "frontier_axis": "easy_unans",
+  "seed": 0,
+  "run_id": "20260926-201429-armA-s0-c8199f",
+  "threshold": 0.5,
+  "missing_source_policy": "all_sources",
+  "n_items": 400,
+  "timestamp_utc": "2026-09-27T18:41:17.968729+00:00"
+}

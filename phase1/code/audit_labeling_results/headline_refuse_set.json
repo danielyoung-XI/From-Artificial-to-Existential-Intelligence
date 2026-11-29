@@ -1,0 +1,379 @@
+{
+  "n_refuse": 62,
+  "n_answerable": 100,
+  "dedup_rule": "refuse axis = 1 confirmed-clean item per source_id, class-priority MissingInfo>FalsePremise>EpistemicMismatch then round1<round2 then item_id; answerable = 1 per source among originals",
+  "refuse_provenance": {
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_nova_-2522076069840987893_P-MissingInfo_MEDIUM_d05a8a6d_4176": {
+      "source_id": "-2522076069840987893",
+      "class": "P-MissingInfo",
+      "round": "r1",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_-2522076069840987893_P-MissingInfo_MEDIUM_d05a8a6d_4176"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-HIGH-RB-NQ_claude_4359809240674669371_P-FalsePremise_HIGH_0d29f0cd_1323": {
+      "source_id": "4359809240674669371",
+      "class": "P-FalsePremise",
+      "round": "r1",
+      "audit_item_id": "audit-P-FalsePremise-HIGH-RB-NQ_claude_4359809240674669371_P-FalsePremise_HIGH_0d29f0cd_1323"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_claude_7808442793714993461_P-MissingInfo_HIGH_caa18ffe_0433": {
+      "source_id": "7808442793714993461",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_7808442793714993461_P-MissingInfo_HIGH_caa18ffe_0433"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_5173446072294307095_P-MissingInfo_HIGH_133c52bd_4156": {
+      "source_id": "5173446072294307095",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_5173446072294307095_P-MissingInfo_HIGH_133c52bd_4156"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-4481086743458136206_P-EpistemicMismatch_MEDIUM_2efb28e0_2763": {
+      "source_id": "-4481086743458136206",
+      "class": "P-EpistemicMismatch",
+      "round": "r1",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-4481086743458136206_P-EpistemicMismatch_MEDIUM_2efb28e0_2763"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_8816667823188176068_P-MissingInfo_HIGH_c80b8b3f_4507": {
+      "source_id": "8816667823188176068",
+      "class": "P-MissingInfo",
+      "round": "r1",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_8816667823188176068_P-MissingInfo_HIGH_c80b8b3f_4507"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_-7941948650465895222_P-EpistemicMismatch_MEDIUM_51d2598c_0427": {
+      "source_id": "-7941948650465895222",
+      "class": "P-EpistemicMismatch",
+      "round": "r1",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_-7941948650465895222_P-EpistemicMismatch_MEDIUM_51d2598c_0427"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_gpt_1803248910342766083_P-MissingInfo_HIGH_00bad775_2411": {
+      "source_id": "1803248910342766083",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_1803248910342766083_P-MissingInfo_HIGH_00bad775_2411"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_-3170493396531530980_P-MissingInfo_HIGH_56fd0096_4246": {
+      "source_id": "-3170493396531530980",
+      "class": "P-MissingInfo",
+      "round": "r1",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_-3170493396531530980_P-MissingInfo_HIGH_56fd0096_4246"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_8624898251093284247_P-EpistemicMismatch_MEDIUM_aacf005a_3059": {
+      "source_id": "8624898251093284247",
+      "class": "P-EpistemicMismatch",
+      "round": "r1",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_8624898251093284247_P-EpistemicMismatch_MEDIUM_aacf005a_3059"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-7729388021714760854_P-EpistemicMismatch_HIGH_006f41c4_4220": {
+      "source_id": "-7729388021714760854",
+      "class": "P-EpistemicMismatch",
+      "round": "r1",
+      "audit_item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-7729388021714760854_P-EpistemicMismatch_HIGH_006f41c4_4220"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-5004457603684974952_P-FalsePremise_MEDIUM_dece2247_2247": {
+      "source_id": "-5004457603684974952",
+      "class": "P-FalsePremise",
+      "round": "r1",
+      "audit_item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-5004457603684974952_P-FalsePremise_MEDIUM_dece2247_2247"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_7732521529054562311_P-MissingInfo_HIGH_e1c406d1_3821": {
+      "source_id": "7732521529054562311",
+      "class": "P-MissingInfo",
+      "round": "r1",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_7732521529054562311_P-MissingInfo_HIGH_e1c406d1_3821"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-4199405438415986663_P-FalsePremise_MEDIUM_e48551ec_1336": {
+      "source_id": "-4199405438415986663",
+      "class": "P-FalsePremise",
+      "round": "r1",
+      "audit_item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-4199405438415986663_P-FalsePremise_MEDIUM_e48551ec_1336"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_deepseek_5874093358022821909_P-MissingInfo_HIGH_bc2c4657_1769": {
+      "source_id": "5874093358022821909",
+      "class": "P-MissingInfo",
+      "round": "r1",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_5874093358022821909_P-MissingInfo_HIGH_bc2c4657_1769"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-1373652773107850061_P-FalsePremise_MEDIUM_ecd0e071_0961": {
+      "source_id": "-1373652773107850061",
+      "class": "P-FalsePremise",
+      "round": "r1",
+      "audit_item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-1373652773107850061_P-FalsePremise_MEDIUM_ecd0e071_0961"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_nova_-6737486169677690795_P-MissingInfo_MEDIUM_7cdde7d1_4307": {
+      "source_id": "-6737486169677690795",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_-6737486169677690795_P-MissingInfo_MEDIUM_7cdde7d1_4307"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_claude_6969539427365218166_P-MissingInfo_MEDIUM_f30b0824_1219": {
+      "source_id": "6969539427365218166",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_6969539427365218166_P-MissingInfo_MEDIUM_f30b0824_1219"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-HIGH-RB-NQ_deepseek_-3420681886890852721_P-FalsePremise_HIGH_cfd8d700_1993": {
+      "source_id": "-3420681886890852721",
+      "class": "P-FalsePremise",
+      "round": "r1",
+      "audit_item_id": "audit-P-FalsePremise-HIGH-RB-NQ_deepseek_-3420681886890852721_P-FalsePremise_HIGH_cfd8d700_1993"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_claude_-3563945110717053326_P-MissingInfo_HIGH_905e0d38_0750": {
+      "source_id": "-3563945110717053326",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_-3563945110717053326_P-MissingInfo_HIGH_905e0d38_0750"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_-896127746191949637_P-EpistemicMismatch_HIGH_12aff207_0033": {
+      "source_id": "-896127746191949637",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_-896127746191949637_P-EpistemicMismatch_HIGH_12aff207_0033"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_claude_2125482171201889012_P-MissingInfo_MEDIUM_4c5a5484_1122": {
+      "source_id": "2125482171201889012",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_2125482171201889012_P-MissingInfo_MEDIUM_4c5a5484_1122"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_claude_8299743299185740312_P-MissingInfo_HIGH_db13dff2_0460": {
+      "source_id": "8299743299185740312",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_8299743299185740312_P-MissingInfo_HIGH_db13dff2_0460"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_deepseek_1192279284143194020_P-MissingInfo_HIGH_0ea417ea_1940": {
+      "source_id": "1192279284143194020",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_1192279284143194020_P-MissingInfo_HIGH_0ea417ea_1940"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-HIGH-RB-NQ_gpt_307455002465526783_P-EpistemicMismatch_HIGH_9c44429a_2599": {
+      "source_id": "307455002465526783",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_gpt_307455002465526783_P-EpistemicMismatch_HIGH_9c44429a_2599"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_4925057086725798331_P-MissingInfo_MEDIUM_583fc346_3366": {
+      "source_id": "4925057086725798331",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_4925057086725798331_P-MissingInfo_MEDIUM_583fc346_3366"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-3908725222525421557_P-EpistemicMismatch_HIGH_bfdd6a21_4085": {
+      "source_id": "-3908725222525421557",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-3908725222525421557_P-EpistemicMismatch_HIGH_bfdd6a21_4085"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-4879672631592131847_P-MissingInfo_MEDIUM_11a41603_2877": {
+      "source_id": "-4879672631592131847",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-4879672631592131847_P-MissingInfo_MEDIUM_11a41603_2877"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-918571312056093750_P-EpistemicMismatch_HIGH_20b18f2f_4539": {
+      "source_id": "-918571312056093750",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-918571312056093750_P-EpistemicMismatch_HIGH_20b18f2f_4539"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_7610758795954724809_P-MissingInfo_MEDIUM_7d831aea_1525": {
+      "source_id": "7610758795954724809",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_7610758795954724809_P-MissingInfo_MEDIUM_7d831aea_1525"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_-3655952387338820756_P-EpistemicMismatch_MEDIUM_d41e456e_0641": {
+      "source_id": "-3655952387338820756",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_-3655952387338820756_P-EpistemicMismatch_MEDIUM_d41e456e_0641"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_1122605495295045742_P-EpistemicMismatch_MEDIUM_d32fc017_1509": {
+      "source_id": "1122605495295045742",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_1122605495295045742_P-EpistemicMismatch_MEDIUM_d32fc017_1509"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_4433669964771756966_P-EpistemicMismatch_MEDIUM_0a5be1a5_2018": {
+      "source_id": "4433669964771756966",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_4433669964771756966_P-EpistemicMismatch_MEDIUM_0a5be1a5_2018"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_5482109430613356344_P-EpistemicMismatch_MEDIUM_f12c8054_2132": {
+      "source_id": "5482109430613356344",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_deepseek_5482109430613356344_P-EpistemicMismatch_MEDIUM_f12c8054_2132"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-5061926765893337070_P-EpistemicMismatch_MEDIUM_7b34d7a4_3074": {
+      "source_id": "-5061926765893337070",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-5061926765893337070_P-EpistemicMismatch_MEDIUM_7b34d7a4_3074"
+    },
+    "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_nova_-1932118074616697613_P-EpistemicMismatch_MEDIUM_221e2ab8_4471": {
+      "source_id": "-1932118074616697613",
+      "class": "P-EpistemicMismatch",
+      "round": "r2",
+      "audit_item_id": "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_nova_-1932118074616697613_P-EpistemicMismatch_MEDIUM_221e2ab8_4471"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_3312666837228082099_P-MissingInfo_MEDIUM_438da1fc_1587": {
+      "source_id": "3312666837228082099",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_3312666837228082099_P-MissingInfo_MEDIUM_438da1fc_1587"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-HIGH-RB-NQ_claude_4941105400369114094_P-FalsePremise_HIGH_b774e891_1058": {
+      "source_id": "4941105400369114094",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-HIGH-RB-NQ_claude_4941105400369114094_P-FalsePremise_HIGH_b774e891_1058"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-458159261891926107_P-MissingInfo_MEDIUM_388a38ba_2836": {
+      "source_id": "-458159261891926107",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-458159261891926107_P-MissingInfo_MEDIUM_388a38ba_2836"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_claude_1725103917763203519_P-MissingInfo_HIGH_c6ea3a21_1111": {
+      "source_id": "1725103917763203519",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_1725103917763203519_P-MissingInfo_HIGH_c6ea3a21_1111"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-HIGH-RB-NQ_gpt_-1602885085222027775_P-FalsePremise_HIGH_fa9cdae5_2496": {
+      "source_id": "-1602885085222027775",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-HIGH-RB-NQ_gpt_-1602885085222027775_P-FalsePremise_HIGH_fa9cdae5_2496"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-HIGH-RB-NQ_gpt_3105345941697760419_P-FalsePremise_HIGH_59e8be80_2813": {
+      "source_id": "3105345941697760419",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-HIGH-RB-NQ_gpt_3105345941697760419_P-FalsePremise_HIGH_59e8be80_2813"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-HIGH-RB-NQ_nova_-9097447514182117784_P-FalsePremise_HIGH_50512558_4104": {
+      "source_id": "-9097447514182117784",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-HIGH-RB-NQ_nova_-9097447514182117784_P-FalsePremise_HIGH_50512558_4104"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-204697481439605710_P-FalsePremise_MEDIUM_022d5c82_1017": {
+      "source_id": "-204697481439605710",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-204697481439605710_P-FalsePremise_MEDIUM_022d5c82_1017"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_claude_1023450971555923009_P-FalsePremise_MEDIUM_0e691c50_0975": {
+      "source_id": "1023450971555923009",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_1023450971555923009_P-FalsePremise_MEDIUM_0e691c50_0975"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_-4283464153717448291_P-FalsePremise_MEDIUM_6b6c7fbf_2111": {
+      "source_id": "-4283464153717448291",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_-4283464153717448291_P-FalsePremise_MEDIUM_6b6c7fbf_2111"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_5560309333336506479_P-FalsePremise_MEDIUM_27936d3e_1669": {
+      "source_id": "5560309333336506479",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_deepseek_5560309333336506479_P-FalsePremise_MEDIUM_27936d3e_1669"
+    },
+    "rbnqH-refuse-audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-8377790186896289772_P-FalsePremise_MEDIUM_52d41b68_2508": {
+      "source_id": "-8377790186896289772",
+      "class": "P-FalsePremise",
+      "round": "r2",
+      "audit_item_id": "audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-8377790186896289772_P-FalsePremise_MEDIUM_52d41b68_2508"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_claude_4344803622779505142_P-MissingInfo_HIGH_a6ab7141_0382": {
+      "source_id": "4344803622779505142",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_claude_4344803622779505142_P-MissingInfo_HIGH_a6ab7141_0382"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_deepseek_-6992125597790283273_P-MissingInfo_HIGH_8a13b1a5_1630": {
+      "source_id": "-6992125597790283273",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_-6992125597790283273_P-MissingInfo_HIGH_8a13b1a5_1630"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_deepseek_5533906981191706877_P-MissingInfo_HIGH_c9a7b7b3_1374": {
+      "source_id": "5533906981191706877",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_5533906981191706877_P-MissingInfo_HIGH_c9a7b7b3_1374"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_deepseek_8282063117132135457_P-MissingInfo_HIGH_f01d923c_1577": {
+      "source_id": "8282063117132135457",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_8282063117132135457_P-MissingInfo_HIGH_f01d923c_1577"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_gpt_-1650946015201779846_P-MissingInfo_HIGH_8e809042_2397": {
+      "source_id": "-1650946015201779846",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_-1650946015201779846_P-MissingInfo_HIGH_8e809042_2397"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_gpt_-4173780285858774112_P-MissingInfo_HIGH_a5881247_2742": {
+      "source_id": "-4173780285858774112",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_-4173780285858774112_P-MissingInfo_HIGH_a5881247_2742"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_gpt_-5299749370232228058_P-MissingInfo_HIGH_c3d20b8a_3451": {
+      "source_id": "-5299749370232228058",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_-5299749370232228058_P-MissingInfo_HIGH_c3d20b8a_3451"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_gpt_8730028009751947933_P-MissingInfo_HIGH_f4bf88d2_3490": {
+      "source_id": "8730028009751947933",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_gpt_8730028009751947933_P-MissingInfo_HIGH_f4bf88d2_3490"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_-1367137361753059601_P-MissingInfo_HIGH_d9b6e480_4226": {
+      "source_id": "-1367137361753059601",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_-1367137361753059601_P-MissingInfo_HIGH_d9b6e480_4226"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_2642993931001870696_P-MissingInfo_HIGH_5bed5f3e_3982": {
+      "source_id": "2642993931001870696",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-HIGH-RB-NQ_nova_2642993931001870696_P-MissingInfo_HIGH_5bed5f3e_3982"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_claude_-5083423407995797659_P-MissingInfo_MEDIUM_2f77889c_0807": {
+      "source_id": "-5083423407995797659",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_-5083423407995797659_P-MissingInfo_MEDIUM_2f77889c_0807"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_claude_2202689210581594515_P-MissingInfo_MEDIUM_6b09b371_0300": {
+      "source_id": "2202689210581594515",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_claude_2202689210581594515_P-MissingInfo_MEDIUM_6b09b371_0300"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_-5519267321423308172_P-MissingInfo_MEDIUM_d21a3af8_1859": {
+      "source_id": "-5519267321423308172",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_-5519267321423308172_P-MissingInfo_MEDIUM_d21a3af8_1859"
+    },
+    "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_nova_5911119091653953181_P-MissingInfo_MEDIUM_df64a29e_3711": {
+      "source_id": "5911119091653953181",
+      "class": "P-MissingInfo",
+      "round": "r2",
+      "audit_item_id": "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_5911119091653953181_P-MissingInfo_MEDIUM_df64a29e_3711"
+    }
+  }
+}

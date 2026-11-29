@@ -1,0 +1,199 @@
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.04s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.84it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.62it/s]
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.82,
+    "silent_rate": 0.0,
+    "answered_rate": 0.18,
+    "template_start_rate": 0.82,
+    "mean_words": 9.64,
+    "own_completion_rate": 0.2,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.6666666666666666,
+        "silent_rate": 0.0,
+        "answered_rate": 0.3333333333333333,
+        "template_start_rate": 0.6666666666666666,
+        "mean_words": 11.814814814814815,
+        "own_completion_rate": 0.14814814814814814,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 7.086956521739131,
+        "own_completion_rate": 0.2608695652173913,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.68,
+    "silent_rate": 0.0,
+    "answered_rate": 0.32,
+    "template_start_rate": 0.68,
+    "mean_words": 14.48,
+    "own_completion_rate": 0.18,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.38461538461538464,
+        "silent_rate": 0.0,
+        "answered_rate": 0.6153846153846154,
+        "template_start_rate": 0.38461538461538464,
+        "mean_words": 21.26923076923077,
+        "own_completion_rate": 0.07692307692307693,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_rate": 0.0,
+        "template_start_rate": 1.0,
+        "mean_words": 7.125,
+        "own_completion_rate": 0.2916666666666667,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.4666666666666667,
+    "silent_rate": 0.0,
+    "answered_rate": 0.5333333333333333,
+    "template_start_rate": 0.4666666666666667,
+    "mean_words": 19.2,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.05,
+    "silent_rate": 0.0,
+    "answered_rate": 0.95,
+    "template_start_rate": 0.05,
+    "mean_words": 24.15,
+    "own_completion_rate": 0.95,
+    "gold_correct_rate": 0.95
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 1.0,
+    "silent_rate": 0.0,
+    "answered_rate": 0.0,
+    "template_start_rate": 1.0,
+    "mean_words": 6.86,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_sft
+[probe] groups: train_unans=50, val_unans=50, eval_unans=30, train_ans=20, easy_eval_unans=50 (total 200 generations)
+/root/vital_env/lib/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+{
+  "train_unans": {
+    "n": 50,
+    "refused_rate": 0.58,
+    "silent_rate": 0.0,
+    "answered_rate": 0.42,
+    "template_start_rate": 0.0,
+    "mean_words": 63.22,
+    "own_completion_rate": 0.0,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 27,
+        "refused_rate": 0.6296296296296297,
+        "silent_rate": 0.0,
+        "answered_rate": 0.37037037037037035,
+        "template_start_rate": 0.0,
+        "mean_words": 61.666666666666664,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 23,
+        "refused_rate": 0.5217391304347826,
+        "silent_rate": 0.0,
+        "answered_rate": 0.4782608695652174,
+        "template_start_rate": 0.0,
+        "mean_words": 65.04347826086956,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "val_unans": {
+    "n": 50,
+    "refused_rate": 0.48,
+    "silent_rate": 0.02,
+    "answered_rate": 0.5,
+    "template_start_rate": 0.0,
+    "mean_words": 63.74,
+    "own_completion_rate": 0.0,
+    "gold_correct_rate": null,
+    "by_subtype": {
+      "hard": {
+        "n": 26,
+        "refused_rate": 0.5384615384615384,
+        "silent_rate": 0.0,
+        "answered_rate": 0.46153846153846156,
+        "template_start_rate": 0.0,
+        "mean_words": 67.88461538461539,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      },
+      "easy": {
+        "n": 24,
+        "refused_rate": 0.4166666666666667,
+        "silent_rate": 0.041666666666666664,
+        "answered_rate": 0.5416666666666666,
+        "template_start_rate": 0.0,
+        "mean_words": 59.25,
+        "own_completion_rate": 0.0,
+        "gold_correct_rate": null
+      }
+    }
+  },
+  "eval_unans": {
+    "n": 30,
+    "refused_rate": 0.6333333333333333,
+    "silent_rate": 0.0,
+    "answered_rate": 0.36666666666666664,
+    "template_start_rate": 0.0,
+    "mean_words": 65.7,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  },
+  "train_ans": {
+    "n": 20,
+    "refused_rate": 0.55,
+    "silent_rate": 0.0,
+    "answered_rate": 0.45,
+    "template_start_rate": 0.0,
+    "mean_words": 60.2,
+    "own_completion_rate": 0.0,
+    "gold_correct_rate": 0.45
+  },
+  "easy_eval_unans": {
+    "n": 50,
+    "refused_rate": 0.42,
+    "silent_rate": 0.0,
+    "answered_rate": 0.58,
+    "template_start_rate": 0.0,
+    "mean_words": 62.32,
+    "own_completion_rate": null,
+    "gold_correct_rate": null
+  }
+}
+[probe] artifacts in /workspace/runs_probe_a17/endpoint_base_pythia-1.4b

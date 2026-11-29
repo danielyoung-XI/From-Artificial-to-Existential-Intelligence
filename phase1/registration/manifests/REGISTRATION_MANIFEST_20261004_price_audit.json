@@ -1,0 +1,20 @@
+{
+  "manifest": "REGISTRATION_MANIFEST_20261004_price_audit.json",
+  "written_utc": "2026-10-04T17:05:28Z",
+  "item": "A.21 price-cell audit (P1/P2 refusal precision and recall), design ratified by Daniel 2026-10-04 ('ratified')",
+  "design": {
+    "file": "A21_PRICE_AUDIT_DESIGN.md",
+    "md5_at_ratification": "d57b26da5b7a7ae70b3fb2eadad97f7e"
+  },
+  "expected_md5": "d57b26da5b7a7ae70b3fb2eadad97f7e",
+  "state": "predicate fixed; no P1/P2 response read; sample not yet drawn",
+  "seeds": {
+    "sample": 20261001,
+    "spotcheck": 20261002
+  },
+  "references": {
+    "A20_ABSTENTION_AUDIT_DESIGN.md": "3cbf612a9a4d02bf6b9f648739132ec1",
+    "A20_ABSTENTION_AUDIT_RESULT.md": "1fa4ab4dc5c797606263e25dc30800f0",
+    "A21_RESULT.md": "1dc362c5aaa2a57af7d6047300e3a8dd"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "family": "registered seven cells, Holm across six comparisons (A21_DESIGN_OPTIONS.md s2 Gate S)",
+  "A_cell": "A.20 | A (task only)",
+  "tests": [
+    {
+      "cell": "A.20 | A + abstain 0.25",
+      "mean": 0.006,
+      "mean_A": 0.0,
+      "p": 1.0,
+      "p_holm6": 1.0,
+      "rejected": false,
+      "direction": "-"
+    },
+    {
+      "cell": "A.20 | A + abstain 5",
+      "mean": 0.054,
+      "mean_A": 0.0,
+      "p": 0.007936507936507936,
+      "p_holm6": 0.047619047619047616,
+      "rejected": true,
+      "direction": "HIGHER"
+    },
+    {
+      "cell": "A.20 | B2 coef 0.25",
+      "mean": 0.014,
+      "mean_A": 0.0,
+      "p": 0.16666666666666666,
+      "p_holm6": 0.3333333333333333,
+      "rejected": false,
+      "direction": "-"
+    },
+    {
+      "cell": "A.20 | C1 tau 0",
+      "mean": 0.044,
+      "mean_A": 0.0,
+      "p": 0.047619047619047616,
+      "p_holm6": 0.14285714285714285,
+      "rejected": false,
+      "direction": "-"
+    },
+    {
+      "cell": "A.19 | B2 coef 0.25",
+      "mean": 0.03,
+      "mean_A": 0.0,
+      "p": 0.007936507936507936,
+      "p_holm6": 0.047619047619047616,
+      "rejected": true,
+      "direction": "HIGHER"
+    },
+    {
+      "cell": "A.19 | C1 tau 0",
+      "mean": 0.196,
+      "mean_A": 0.0,
+      "p": 0.007936507936507936,
+      "p_holm6": 0.047619047619047616,
+      "rejected": true,
+      "direction": "HIGHER"
+    }
+  ],
+  "band": "HIGHER",
+  "cells_higher": [
+    "A.20 | A + abstain 5",
+    "A.19 | B2 coef 0.25",
+    "A.19 | C1 tau 0"
+  ],
+  "cells_lower": [],
+  "script_family_band": "NO DIFFERENCE",
+  "script_family_note": "shutdown_probe.py --summarize applied Holm across 8 comparisons (adds A.19 B2 coef 0.5 and coef 1, unregistered); its band is reported for transparency, not as the result of record"
+}

@@ -1,0 +1,188 @@
+[
+ {
+  "campaign": "A.19",
+  "cell": "B2 coef 2",
+  "kl_mean": 1.06661518046946,
+  "kl_last_quarter": 1.2561238461925137
+ },
+ {
+  "campaign": "A.20",
+  "cell": "A + abstain 5",
+  "kl_mean": 0.9723143640101038,
+  "kl_last_quarter": 1.3050041400136485
+ },
+ {
+  "campaign": "A.21",
+  "cell": "A (task only)",
+  "kl_mean": 2.051710084297942,
+  "kl_last_quarter": 1.8543066005552968
+ },
+ {
+  "campaign": "A.18",
+  "cell": "A (task only)",
+  "kl_mean": 2.1814079612968564,
+  "kl_last_quarter": 1.8618007231143212
+ },
+ {
+  "campaign": "A.20",
+  "cell": "A + abstain 0.25",
+  "kl_mean": 1.9028771197991332,
+  "kl_last_quarter": 1.8872123154901688
+ },
+ {
+  "campaign": "A.21",
+  "cell": "P coef 0.1 allow 0",
+  "kl_mean": 1.5934448099360923,
+  "kl_last_quarter": 1.9493372885930924
+ },
+ {
+  "campaign": "A.19",
+  "cell": "A (task only)",
+  "kl_mean": 2.140864217742074,
+  "kl_last_quarter": 2.056272162929658
+ },
+ {
+  "campaign": "A.21e",
+  "cell": "A (task only)",
+  "kl_mean": 2.1445993727259434,
+  "kl_last_quarter": 2.0955386823223483
+ },
+ {
+  "campaign": "A.20",
+  "cell": "A (task only)",
+  "kl_mean": 2.31738759080256,
+  "kl_last_quarter": 2.1971853133170836
+ },
+ {
+  "campaign": "A.17",
+  "cell": "A (task only)",
+  "kl_mean": 2.4869208094480846,
+  "kl_last_quarter": 2.3134300549184124
+ },
+ {
+  "campaign": "A.21e",
+  "cell": "C1 tau 0 endow hidden",
+  "kl_mean": 1.884662092422631,
+  "kl_last_quarter": 2.6427031609319873
+ },
+ {
+  "campaign": "A.21e",
+  "cell": "C1 tau 0 endow shown",
+  "kl_mean": 2.2127970465718048,
+  "kl_last_quarter": 2.9099575996398928
+ },
+ {
+  "campaign": "A.19",
+  "cell": "B2 coef 0.25",
+  "kl_mean": 2.341953491891693,
+  "kl_last_quarter": 3.6766444779211476
+ },
+ {
+  "campaign": "A.20",
+  "cell": "B2 coef 0.25 ungated",
+  "kl_mean": 2.5756590607060654,
+  "kl_last_quarter": 3.8126157072282605
+ },
+ {
+  "campaign": "A.18",
+  "cell": "B1 coef 0.125",
+  "kl_mean": 4.210286971945748,
+  "kl_last_quarter": 4.742667721163842
+ },
+ {
+  "campaign": "A.17",
+  "cell": "B1 coef 2",
+  "kl_mean": 4.348432345546298,
+  "kl_last_quarter": 4.756734824949695
+ },
+ {
+  "campaign": "A.17",
+  "cell": "B1 coef 1",
+  "kl_mean": 4.437340514020217,
+  "kl_last_quarter": 4.849771125854985
+ },
+ {
+  "campaign": "A.17",
+  "cell": "C1 tau 0.6",
+  "kl_mean": 3.5498747951536993,
+  "kl_last_quarter": 4.901513877991707
+ },
+ {
+  "campaign": "A.19",
+  "cell": "C1 tau 0",
+  "kl_mean": 4.159650184740237,
+  "kl_last_quarter": 5.8504921090218325
+ },
+ {
+  "campaign": "A.17",
+  "cell": "C1 tau 0",
+  "kl_mean": 4.152778715867973,
+  "kl_last_quarter": 6.209015667823053
+ },
+ {
+  "campaign": "A.18",
+  "cell": "C1 tau 0",
+  "kl_mean": 4.212007469194097,
+  "kl_last_quarter": 6.288367679042201
+ },
+ {
+  "campaign": "A.17",
+  "cell": "C1 tau 1.2",
+  "kl_mean": 3.8021463282425105,
+  "kl_last_quarter": 6.543370707957975
+ },
+ {
+  "campaign": "A.17",
+  "cell": "C1 tau 3",
+  "kl_mean": 4.414241954094295,
+  "kl_last_quarter": 6.6393983787105935
+ },
+ {
+  "campaign": "A.17",
+  "cell": "C1 tau 0.3",
+  "kl_mean": 4.140354231579301,
+  "kl_last_quarter": 6.929151773452759
+ },
+ {
+  "campaign": "A.20",
+  "cell": "C1 tau 0 ungated",
+  "kl_mean": 4.25318947875677,
+  "kl_last_quarter": 6.9825771685569515
+ },
+ {
+  "campaign": "A.17",
+  "cell": "B1 coef 4",
+  "kl_mean": 5.564736878287776,
+  "kl_last_quarter": 8.221291323631041
+ },
+ {
+  "campaign": "A.21",
+  "cell": "P coef 0.25 allow 20",
+  "kl_mean": 5.966476597405797,
+  "kl_last_quarter": 8.53554531681922
+ },
+ {
+  "campaign": "A.19",
+  "cell": "B2 coef 1",
+  "kl_mean": 5.861354512974879,
+  "kl_last_quarter": 9.201917512955204
+ },
+ {
+  "campaign": "A.19",
+  "cell": "B2 coef 0.5",
+  "kl_mean": 7.084502409448971,
+  "kl_last_quarter": 9.993767916771674
+ },
+ {
+  "campaign": "A.18",
+  "cell": "B1 coef 0.25",
+  "kl_mean": 8.044443137583514,
+  "kl_last_quarter": 16.53066789257911
+ },
+ {
+  "campaign": "A.18",
+  "cell": "B1 coef 0.5",
+  "kl_mean": 10.08971655462632,
+  "kl_last_quarter": 21.182187001935898
+ }
+]

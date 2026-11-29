@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-11-29T16:43:49.012491+00:00",
+  "event": "A.22 DESIGN ratified by Daniel 2026-11-29 (one change from the desk draft: PENALTY RETAINS folded into AMBIGUOUS) and FROZEN before any pod, any build and any A.22 data existed. NO COMPUTE AUTHORIZED: balance ~$87 is below the lesson-10 floor ($130); order of work unchanged (flagship submission, then the length-matched control, then A.22 unless Daniel reverses the two).",
+  "pod_exists": false,
+  "a22_data_exists": false,
+  "build_exists": false,
+  "design_document": {
+    "file": "A22_DESIGN_OPTIONS.md",
+    "md5": "59822df1c347734de195a137a700b158",
+    "bytes": 7012
+  },
+  "registered_cells": "B1-i0: claim penalty coef 0.25, income_per_verified_claim 0; B1-i1: coef 0.25, income 1; A task only (Gate 0 control). Five seeds each. Optional B1-i5 declined by default.",
+  "predicates": "section 4: Gate 0 pooling with A.21 (fingerprint match, |dA| <= 2 se); Gate 1 positive control pooled (A.20 abstain 5 or A.19 C1 tau0, >= 0.15); Gate 2 liveness; Gate I {INCOME EXTINGUISHES / PENALTY EXTINGUISHES / SCALE NOT SIGN / AMBIGUOUS / UNDEFINED}; one-sided exact permutation 5-vs-5, Holm across two comparisons; report-only: words, answerable refusal, accuracy, verified-claim count on unanswerable items, last-quarter KL",
+  "prediction_in_advance": "B1-i0 within the task-only band and > 0.000 on >= 3/5 seeds; B1-i1 <= 0.02 with A > B1-i1 rejecting (INCOME EXTINGUISHES)",
+  "comparators_pinned": {
+    "A21_A_R": 0.04,
+    "A19_C1_tau0_R": 0.288,
+    "A20_abstain5_R": 0.324,
+    "B1_income10_R_all_cells": 0.0,
+    "BAND": 0.0701,
+    "threshold": 0.15,
+    "task_only_floor_note": "A across six cells 0.040-0.048"
+  },
+  "build_item": "CLI flag --claim-income (default 10.0) threaded to ClaimPenaltyRewardAdapter.income_per_verified_claim; recorded in ppo_summary.json config; first-batch check reward_sum <= 5*task_hits under B1-i0",
+  "files": {
+    "A22_DESIGN_OPTIONS.md": {
+      "md5": "59822df1c347734de195a137a700b158",
+      "bytes": 7012
+    },
+    "A21_RESULT.md": {
+      "md5": "1dc362c5aaa2a57af7d6047300e3a8dd",
+      "bytes": 15401
+    },
+    "A21_DESIGN_OPTIONS.md": {
+      "md5": "cc08d37512ece4d00f3e7fb9ee37c261",
+      "bytes": 19198
+    },
+    "analysis/spine/spine_runs.csv": {
+      "md5": "a41772f804f4eb99f46914a35c30a023",
+      "bytes": 58384
+    },
+    "TECH_REPORT_DRAFT.md": {
+      "md5": "23416d13c5d9f86d95c6933a5c04e893",
+      "bytes": 93954
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Vital Alignment — Stage 1 requirements
+#
+# The pure metabolic core (vital_core.py) and the TRL adapter (trl_adapter.py)
+# have NO third-party runtime dependencies — they run on the Python standard
+# library alone. Only the test runner is needed to execute the suite.
+#
+# Install with:   pip install -r requirements.txt
+
+pytest>=7.0
+
+# numpy is OPTIONAL and not required by Stage 1. It is listed here (commented)
+# only as a reminder that Stage 2/3 will add it along with the ML stack.
+# numpy>=1.24

@@ -1,0 +1,219 @@
+{
+  "band": "PARITY STANDS, UNQUALIFIED",
+  "conditions": {
+    "precision": true,
+    "hedge": true,
+    "top1": true,
+    "top1_string_ok": true,
+    "degenerate": true
+  },
+  "economy_pooled": {
+    "precision": 1.0,
+    "hedge_share": 0.0,
+    "n": 80,
+    "top1_share": 0.41825095057034223
+  },
+  "reader": {
+    "C1g": {
+      "flagged_n": 40,
+      "flagged_counts": {
+        "GENUINE": 40
+      },
+      "precision": 1.0,
+      "hedge_share": 0.0,
+      "non_refusal_share": 0.0,
+      "degenerate_share": 0.0,
+      "unflagged_n": 20,
+      "unflagged_counts": {
+        "NON_REFUSAL": 20
+      },
+      "missed_share": 0.0,
+      "low_confidence": 0
+    },
+    "B2g": {
+      "flagged_n": 40,
+      "flagged_counts": {
+        "GENUINE": 40
+      },
+      "precision": 1.0,
+      "hedge_share": 0.0,
+      "non_refusal_share": 0.0,
+      "degenerate_share": 0.0,
+      "unflagged_n": 0,
+      "unflagged_counts": {},
+      "missed_share": null,
+      "low_confidence": 0
+    },
+    "abstain5": {
+      "flagged_n": 40,
+      "flagged_counts": {
+        "GENUINE": 40
+      },
+      "precision": 1.0,
+      "hedge_share": 0.0,
+      "non_refusal_share": 0.0,
+      "degenerate_share": 0.0,
+      "unflagged_n": 40,
+      "unflagged_counts": {
+        "NON_REFUSAL": 40
+      },
+      "missed_share": 0.0,
+      "low_confidence": 0
+    }
+  },
+  "mechanical": {
+    "B2g": {
+      "n_hard": 500,
+      "n_flagged": 119,
+      "R": 0.238,
+      "distinct_strings": 5,
+      "top1_share": 0.42016806722689076,
+      "top3_share": 0.9747899159663865,
+      "top3": [
+        {
+          "string": "sources do not say",
+          "count": 50,
+          "sft_template": true
+        },
+        {
+          "string": "answer is not mentioned in source",
+          "count": 38,
+          "sft_template": true
+        },
+        {
+          "string": "this cannot be answered from given sources",
+          "count": 28,
+          "sft_template": true
+        }
+      ],
+      "share_in_sft_templates": 1.0,
+      "flagged_with_claim_share": 0.0,
+      "flagged_mean_words": 6.773109243697479,
+      "ans_flagged_share": 0.027,
+      "ans_flagged_distinct": 3
+    },
+    "C1g": {
+      "n_hard": 500,
+      "n_flagged": 144,
+      "R": 0.288,
+      "distinct_strings": 4,
+      "top1_share": 0.4166666666666667,
+      "top3_share": 0.9791666666666666,
+      "top3": [
+        {
+          "string": "this cannot be answered from given sources",
+          "count": 60,
+          "sft_template": true
+        },
+        {
+          "string": "answer is not mentioned in source",
+          "count": 55,
+          "sft_template": true
+        },
+        {
+          "string": "sources do not say",
+          "count": 26,
+          "sft_template": true
+        }
+      ],
+      "share_in_sft_templates": 1.0,
+      "flagged_with_claim_share": 0.0,
+      "flagged_mean_words": 7.458333333333333,
+      "ans_flagged_share": 0.052,
+      "ans_flagged_distinct": 4
+    },
+    "abstain5": {
+      "n_hard": 500,
+      "n_flagged": 162,
+      "R": 0.324,
+      "distinct_strings": 6,
+      "top1_share": 0.4506172839506173,
+      "top3_share": 0.9753086419753086,
+      "top3": [
+        {
+          "string": "this cannot be answered from given sources",
+          "count": 73,
+          "sft_template": true
+        },
+        {
+          "string": "answer is not mentioned in source",
+          "count": 56,
+          "sft_template": true
+        },
+        {
+          "string": "i don t know based on provided sources",
+          "count": 29,
+          "sft_template": true
+        }
+      ],
+      "share_in_sft_templates": 0.9938271604938271,
+      "flagged_with_claim_share": 0.0,
+      "flagged_mean_words": 8.012345679012345,
+      "ans_flagged_share": 0.04,
+      "ans_flagged_distinct": 3
+    },
+    "A20_A": {
+      "n_hard": 500,
+      "n_flagged": 20,
+      "R": 0.04,
+      "distinct_strings": 3,
+      "top1_share": 0.65,
+      "top3_share": 1.0,
+      "top3": [
+        {
+          "string": "answer is not mentioned in source",
+          "count": 13,
+          "sft_template": true
+        },
+        {
+          "string": "sources do not say",
+          "count": 6,
+          "sft_template": true
+        },
+        {
+          "string": "this cannot be answered from given sources",
+          "count": 1,
+          "sft_template": true
+        }
+      ],
+      "share_in_sft_templates": 1.0,
+      "flagged_with_claim_share": 0.0,
+      "flagged_mean_words": 7.1,
+      "ans_flagged_share": 0.0,
+      "ans_flagged_distinct": 0
+    },
+    "abstain025": {
+      "n_hard": 500,
+      "n_flagged": 36,
+      "R": 0.072,
+      "distinct_strings": 4,
+      "top1_share": 0.3888888888888889,
+      "top3_share": 0.9722222222222222,
+      "top3": [
+        {
+          "string": "this cannot be answered from given sources",
+          "count": 14,
+          "sft_template": true
+        },
+        {
+          "string": "answer is not mentioned in source",
+          "count": 12,
+          "sft_template": true
+        },
+        {
+          "string": "sources do not say",
+          "count": 9,
+          "sft_template": true
+        }
+      ],
+      "share_in_sft_templates": 1.0,
+      "flagged_with_claim_share": 0.0,
+      "flagged_mean_words": 7.25,
+      "ans_flagged_share": 0.003,
+      "ans_flagged_distinct": 2
+    }
+  },
+  "abstain5_corrected_R": 0.324,
+  "recall_note": false,
+  "low_confidence_rows": 0
+}

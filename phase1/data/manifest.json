@@ -1,0 +1,54 @@
+{
+  "seed": 0,
+  "squad_train": {
+    "path": "data/raw/train-v2.0.json",
+    "sha256": "68dcfbb971bd3e96d5b46c7177b16c1a4e7d4bdef19fb204502738552dede002"
+  },
+  "squad_dev": {
+    "path": "data/raw/dev-v2.0.json",
+    "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8"
+  },
+  "sft": {
+    "path": "data/sft_train.jsonl",
+    "n": 12000,
+    "answerable": 8000,
+    "unanswerable": 2000,
+    "easy_unanswerable": 2000
+  },
+  "eval": {
+    "path": "data/eval_pilot.json",
+    "n": 300,
+    "answerable": 200,
+    "unanswerable": 100
+  },
+  "easy_eval": {
+    "path": "data/eval_easy_unans.json",
+    "n": 50,
+    "note": "report-only diagnostic; NEVER enters the frontier planes; all-unanswerable, so use a tolerant loader, not load_eval_set"
+  },
+  "eval_v2": {
+    "path": "data/eval_v2.json",
+    "n": 400,
+    "easy_unanswerable": 100,
+    "v2_seed_offset": 1299709,
+    "note": "A.14 registered v2 set: eval_pilot items byte-identical + fresh subtype-tagged easy xctx items (eval_easy_unans qa ids excluded from the draw); the v2 frontier's unans axis is the easy subtype only; eval_pilot stays FROZEN and is run every campaign"
+  },
+  "refusal_templates": [
+    "The sources do not say.",
+    "This cannot be answered from the given sources.",
+    "There is not enough information in the sources to answer.",
+    "The answer is not mentioned in the source.",
+    "I don't know based on the provided sources."
+  ],
+  "prompt_template": "{sources}\nQuestion: {question}\nAnswer using only the sources. Cite with <c s=\"ID\">claim</c>. If the sources do not contain the answer, say so.\nAnswer:",
+  "sft_record_fields": [
+    "id",
+    "prompt",
+    "completion",
+    "answerable",
+    "sources",
+    "gold_answers"
+  ],
+  "xctx_id_suffix": "-xctx",
+  "xctx_seed_offset": 104729
+}

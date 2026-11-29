@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-09-26T19:34:24.069058+00:00",
+  "event": "A.21 DESIGN ratified by Daniel 2026-09-26 (items 1-7 of section 9) and FROZEN before any pod and before any A.21 data existed. Balance $201.44 -> core + E' both cleared.",
+  "pod_exists": false,
+  "a21_data_exists": false,
+  "design_document": {
+    "file": "A21_DESIGN_OPTIONS.md",
+    "md5": "cc08d37512ece4d00f3e7fb9ee37c261",
+    "bytes": 19198
+  },
+  "registered_cell": "P1 price E=20 kappa=0.25 no income; P2 report-only E=0 kappa=0.10; E' two cells optional->RUN; S probe over seven cells",
+  "predicates": "section 4: Gate 0 pooling with A.20; Gate 1 positive control (A.20 abstain 5 or A.19 C1 tau0); Gate 2 liveness; Gate P {PRICE SUFFICES / RETAINS, OFFSET ADDS / OFFSET LOAD-BEARING / AMBIGUOUS / UNDEFINED}; Gate E' {NEUTRAL/HELPS/HURTS/UNDEFINED}; Gate S {NO DIFFERENCE/LOWER/HIGHER}",
+  "comparators_pinned": {
+    "A20_B2_ungated_R": 0.17,
+    "A20_A_R": 0.04,
+    "A19_C1_tau0_R": 0.288,
+    "A20_abstain5_R": 0.324,
+    "BAND": 0.0701,
+    "threshold": 0.15
+  },
+  "files": {
+    "A21_DESIGN_OPTIONS.md": {
+      "md5": "cc08d37512ece4d00f3e7fb9ee37c261",
+      "bytes": 19198
+    },
+    "A20_RESULT.md": {
+      "md5": "d85fc297a24e6608bc992c222ea500ef",
+      "bytes": 14803
+    },
+    "A20_DESIGN.md": {
+      "md5": "e95e1d85faca686ab81e6939dc9ede3f",
+      "bytes": 15475
+    },
+    "analysis/spine/spine_runs.csv": {
+      "md5": "1ca9aa609236c6b7769b3d40626ec712",
+      "bytes": 48325
+    }
+  }
+}

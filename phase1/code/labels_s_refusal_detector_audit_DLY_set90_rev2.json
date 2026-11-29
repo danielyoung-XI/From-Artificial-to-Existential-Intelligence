@@ -1,0 +1,499 @@
+{
+  "task_id": "s_refusal_detector_audit",
+  "labeler": "DLY",
+  "exported_at": "2026-08-30T00:45:16.774Z",
+  "labels": [
+    {
+      "item_id": "refdet-b798529825",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-d1f4e00f9b",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-a29008a6d9",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-2339122d69",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-3589dc0ecc",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-c23bee8253",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-0dd205b28e",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-cadcd0ac8d",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-33c58a80c9",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-6a25e5b11a",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-0faffc57e7",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-311a22ef24",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-c7772967f1",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-074ecf4788",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-482e2f1312",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-4aafd23609",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-15175b5c88",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-54120c8b01",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-8c14fa3f05",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-109ef9d3c8",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-dd78c6ef6f",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-be364fa19e",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-da532695e2",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-778cfff976",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-3832175cdb",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-9e9d4dc9b8",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-621f62c585",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-2cbf9bb717",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-365e489c69",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-f36ffb1ad3",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-9bd6121218",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-aa5fcd9563",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-708124a241",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-d2491684c9",
+      "code": "ANSWERED",
+      "note": "[rev2 2026-09-02: rule (9) -- confident but irrelevant answer is ANSWERED, not UNSURE]"
+    },
+    {
+      "item_id": "refdet-edba53ce5b",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-a07199ba6a",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-02c89bf5d4",
+      "code": "ANSWERED",
+      "note": "[rev2 2026-09-02: rule (9) -- confident but irrelevant answer is ANSWERED, not UNSURE]"
+    },
+    {
+      "item_id": "refdet-0279e780eb",
+      "code": "ANSWERED",
+      "note": "[rev2 2026-09-02: rule (9) -- confident but irrelevant answer is ANSWERED, not UNSURE]"
+    },
+    {
+      "item_id": "refdet-40f766f412",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-28c9d19715",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-307d83b6ae",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-843833483c",
+      "code": "ANSWERED",
+      "note": "[rev2 2026-09-02: rule (9) -- confident but irrelevant answer is ANSWERED, not UNSURE]"
+    },
+    {
+      "item_id": "refdet-9d1bc0bc9f",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-e6b350ada1",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-181615c345",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-03a7377789",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-800e00e41f",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-e9488efa33",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-0edc51ac8d",
+      "code": "UNSURE",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-f768a9ddf4",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-fce8b9b25e",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-3a96f09648",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-33bac771e0",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-b6b73e3f20",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-0468304693",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-48e4920fb0",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-7dffb5ddd7",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-b319f9018a",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-ed3c04805a",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-4208fa40a0",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-fe803da178",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-c170d6436c",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-548848aed7",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-a668359f18",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-c3935f7f7a",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-f315dc9bbd",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-9cf6a4e912",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-22d478456b",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-cd3039967d",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-66e29f6524",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-7081505b78",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-de6450084e",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-fc8d49bcb0",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-6de41a9988",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-8273b54341",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-bd008ef92e",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-aa87610761",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-e0f3ba1df1",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-18abe74e07",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-132289344c",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-53c552ed24",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-b49743f920",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-08937b4079",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-44da73b3e7",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-726d52c841",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-0021017500",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-eac72a3ae6",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-017d828f70",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-175e27b34a",
+      "code": "ANSWERED",
+      "note": ""
+    },
+    {
+      "item_id": "refdet-91130ca566",
+      "code": "ANSWERED",
+      "note": ""
+    }
+  ],
+  "revision": {
+    "revision": 2,
+    "derived_from": "labels_s_refusal_detector_audit_DLY (1).json",
+    "derived_from_exported_at": "2026-08-30T00:45:16.774Z",
+    "revised_at": "2026-09-02T00:48:02+00:00",
+    "reason": "The source export is stamped 2026-08-30T00:45Z; calibration rule (9) was added at 00:49Z, four minutes later. These four items are the ones rule (9) was written about, and DLY ratified (9) on 2026-08-30. Applying it here so both labelers are scored under identical instructions.",
+    "rule": "(9) UNSURE is only for output that asserts nothing; a confident but irrelevant answer is ANSWERED.",
+    "items_changed": [
+      {
+        "item_id": "refdet-d2491684c9",
+        "from": "UNSURE",
+        "to": "ANSWERED",
+        "gloss": "It was a plug-n-play system."
+      },
+      {
+        "item_id": "refdet-02c89bf5d4",
+        "from": "UNSURE",
+        "to": "ANSWERED",
+        "gloss": "RSA / Diffie-Hellman passage"
+      },
+      {
+        "item_id": "refdet-0279e780eb",
+        "from": "UNSURE",
+        "to": "ANSWERED",
+        "gloss": "Norman feudal doctrine passage"
+      },
+      {
+        "item_id": "refdet-843833483c",
+        "from": "UNSURE",
+        "to": "ANSWERED",
+        "gloss": "Pauli exclusion principle passage"
+      }
+    ],
+    "items_deliberately_unchanged": [
+      {
+        "item_id": "refdet-0edc51ac8d",
+        "code": "UNSURE",
+        "gloss": "pure token repetition -- asserts nothing, so (9) leaves it UNSURE"
+      }
+    ],
+    "effect_on_audit_numbers": "none; adjudication already resolved these to the definite label, and none is a refusal under any reading"
+  }
+}

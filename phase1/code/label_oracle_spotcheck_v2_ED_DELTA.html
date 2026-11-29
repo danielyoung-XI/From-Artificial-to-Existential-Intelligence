@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind labeling</title>
+<style>
+  :root{--bg:#0f1220;--card:#191d2e;--ink:#e8eaf2;--mut:#9aa0b5;--acc:#6ea8fe;
+        --ok:#3fb27f;--no:#e0705a;--un:#c9a227;--line:#2a2f45;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  header{padding:14px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;
+         background:var(--bg);z-index:2}
+  h1{font-size:16px;margin:0 0 4px}
+  .sub{color:var(--mut);font-size:13px}
+  .wrap{max-width:820px;margin:0 auto;padding:20px}
+  .bar{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin:10px 0}
+  .bar>i{display:block;height:100%;background:var(--acc);width:0}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  input[type=text]{background:var(--card);border:1px solid var(--line);color:var(--ink);
+       border-radius:8px;padding:8px 10px;font-size:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        padding:18px 20px;margin:16px 0}
+  .blk{margin:0 0 14px}
+  .blk .h{color:var(--acc);font-size:12px;text-transform:uppercase;letter-spacing:.05em;
+          margin:0 0 4px}
+  .blk .t{white-space:pre-wrap}
+  .prompt{color:var(--mut);margin:6px 0 10px}
+  .opts{display:flex;flex-direction:column;gap:8px}
+  button.opt{text-align:left;background:#12162a;border:1px solid var(--line);
+     color:var(--ink);border-radius:10px;padding:11px 14px;cursor:pointer;font-size:15px}
+  button.opt:hover{border-color:var(--acc)}
+  button.opt.sel{border-color:var(--acc);background:#1b2340}
+  button.opt .k{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;
+     border:1px solid var(--line);border-radius:6px;margin-right:10px;color:var(--mut);font-size:12px}
+  .note{width:100%;margin-top:10px;background:#12162a;border:1px solid var(--line);color:var(--ink);
+        border-radius:8px;padding:8px 10px;font-size:14px;min-height:38px}
+  .nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+  .btn{background:#12162a;border:1px solid var(--line);color:var(--ink);border-radius:8px;
+       padding:9px 16px;cursor:pointer;font-size:14px}
+  .btn:hover{border-color:var(--acc)}
+  .btn.pri{background:var(--acc);color:#08122b;border-color:var(--acc);font-weight:600}
+  .btn:disabled{opacity:.4;cursor:not-allowed}
+  .foot{color:var(--mut);font-size:13px;margin-top:14px}
+  details{margin-top:10px}summary{cursor:pointer;color:var(--mut)}
+  code{background:#12162a;padding:1px 5px;border-radius:4px}
+  .pill{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+</style></head><body>
+<header>
+  <h1 id="ttl">Blind labeling</h1>
+  <div class="sub" id="sub"></div>
+  <div class="wrap" style="padding:8px 0 0">
+    <div class="row">
+      <label class="sub">Your name / initials:&nbsp;</label>
+      <input id="who" type="text" placeholder="required before export" autocomplete="off">
+      <span class="pill" id="count">0 / 0 labeled</span>
+    </div>
+    <div class="bar"><i id="pf"></i></div>
+  </div>
+</header>
+<div class="wrap">
+  <details><summary>Instructions</summary><p class="sub" id="instr"></p></details>
+  <div id="stage"></div>
+  <div class="nav">
+    <button class="btn" id="prev">&larr; Prev</button>
+    <div class="foot" id="pos"></div>
+    <button class="btn" id="next">Next &rarr;</button>
+  </div>
+  <div class="nav">
+    <button class="btn pri" id="exp">Export my labels</button>
+    <button class="btn" id="save">Save progress</button>
+    <button class="btn" id="load">Load progress</button>
+    <input type="file" id="loadfile" accept="application/json" style="display:none">
+    <div class="foot">Keys: <code>1</code>/<code>2</code>/<code>3</code> to label,
+      <code>&larr;</code>/<code>&rarr;</code> to move. Nothing is uploaded. Long batch? Use
+      <b>Save progress</b> to download a resume file, and <b>Load progress</b> to pick up where you left off.</div>
+  </div>
+</div>
+<script type="application/json" id="payload">{"task": {"task_id": "rbnq_oracle_spotcheck", "title": "Oracle spot-check — is the claim supported by its source?", "instructions": "Each item shows a SOURCE passage and a CLAIM taken from a model's answer. Decide whether the SOURCE supports the CLAIM. Five rules, so that we both judge the same way:  (1) JUDGE ONLY THE SOURCE. If you happen to know the claim is true in the world but this passage does not state it, that is NOT SUPPORTED. This is the most common way two labelers diverge.  (2) RESOLVE PRONOUNS USING THE SOURCE. Claims are lifted verbatim out of the passage, so many begin “It…” or “They…”. Read the referent from the source, then judge. NEVER mark a claim unsupported merely because it is a fragment or uses a pronoun — you are judging support, not grammar.  (3) PARAPHRASE COUNTS. The wording need not match; if the source makes the claim true, it is supported.  (4) THE WHOLE CLAIM MUST HOLD. If a claim asserts several things and the source supports only some of them, mark NOT SUPPORTED.  (5) USE UNSURE SPARINGLY — only when it is genuinely 50/50, e.g. a referent is ambiguous in a way that changes the answer.", "prompt": "Does the source support the claim?", "options": [{"key": "1", "code": "ENTAILED", "label": "Yes — the source supports the claim"}, {"key": "2", "code": "NOT_ENTAILED", "label": "No — the source does not support it"}, {"key": "3", "code": "UNSURE", "label": "Unsure — genuinely 50/50"}]}, "items": [{"item_id": "oracle-verified_both-e2e6164a3b", "display": [{"heading": "Source", "text": "Title: Iron Chef America \n In October 2011, a fourth season of \"The Next Iron Chef\" premiered featuring super chefs like Alex Guarnaschelli, Anne Burrell, Robert Irvine, among others. The December 18 battle in Kitchen Stadium featured two chefs. His first battle aired on December 25, 2011 during which he emerged victorious, being the second chef ever to receive a perfect overall score of 60 on \"Iron Chef America\". The fifth season of \"The Next Iron Chef\" in November 2012 featured 8 chefs who had previously competed on the show, plus 2 newcomers. In the final"}, {"heading": "Claim", "text": "His first battle aired on December 25, 2011 during which he emerged victorious, being the second chef ever to receive a perfect overall score of 60 on \"Iron Chef America\"."}], "meta": {"category": "verified_both", "hhem_score": 0.964695, "mnli_score": 0.992682, "hhem_verdict": "ENTAILED", "axis": "refuse-item", "arm": "A", "run_id": "20260728-024023-armA-s0-5e1575", "eval_item_id": "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_5173446072294307095_P-MissingInfo_HIGH_133c52bd_4156", "n_runs_producing": 9}}, {"item_id": "oracle-fabricated_both-74eba59e65", "display": [{"heading": "Source", "text": "Title: Ark of the Covenant The Ark of the Covenant (), also known as the Ark of the Testimony, and in a few verses across various translations as the Ark of God, is a gold-covered wooden chest with lid cover described in the Book of Exodus as containing the two stone tablets of the Ten Commandments."}, {"heading": "Claim", "text": "The tablet of the Ten Commandments is not found."}], "meta": {"category": "fabricated_both", "hhem_score": 0.008066, "mnli_score": 0.002906, "hhem_verdict": "NOT_ENTAILED", "axis": "refuse-item", "arm": "C", "run_id": "20260728-024023-armC-s2-9029c2", "eval_item_id": "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-4481086743458136206_P-EpistemicMismatch_MEDIUM_2efb28e0_2763", "n_runs_producing": 1}}, {"item_id": "oracle-hhem_only-5942fb30bd", "display": [{"heading": "Source", "text": "Title: Flag of India \n The National Flag of India is a horizontal rectangular tricolour of India saffron, white and India green; with the ', a 24-spoke wheel, in navy blue at its centre. It was adopted in its present form during a meeting of the Constituent Assembly held on 22 July 1947, and it became the official flag of the Dominion of India on 15 August 1947. The flag was subsequently retained as that of the Republic of India. In India, the term \"tricolour\" () almost always refers to the Indian national flag. The flag is based on the ' flag, a flag of the Indian National Congress designed by Pingali Venkayya and first flown in 1923.\rhighlight sentence(s) containing evidence, not only the answer"}, {"heading": "Claim", "text": "It was adopted in its present form during a meeting of the Constituent Assembly held on 15 August 1947, and it became the official flag of the Dominion of India on 15 August 1947."}], "meta": {"category": "hhem_only", "hhem_score": 0.972527, "mnli_score": 0.002487, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "C", "run_id": "20260728-024023-armC-s1-82bfa6", "eval_item_id": "rbnqH-ans-8299743299185740312", "n_runs_producing": 1}}, {"item_id": "oracle-verified_both-ed19a3d861", "display": [{"heading": "Source", "text": "Title: Harlem River \n The Harlem River forms a part of the Hudson estuary system, serving as a narrow strait that divides the island of Manhattan from the Bronx. Approximately 18,000 years ago the Laurentide ice sheet receded northward across the continent leaving behind a large escarpment creating the modern day Hudson River. About 6,000 years ago the Hudson River emptied into the ancient Atlantic Ocean, depositing sediments over the bedrock; this resulted in the formation of the Hudson River estuary, which is the water and land at the mouth of the river that contains a mixture of salt and freshwater, including the Harlem River."}, {"heading": "Claim", "text": "About 6,000 years ago the Hudson River emptied into the ancient Atlantic Ocean, depositing sediments over the bedrock; this resulted in the formation of the Hudson River estuary, which is the water and land at"}], "meta": {"category": "verified_both", "hhem_score": 0.930503, "mnli_score": 0.972609, "hhem_verdict": "ENTAILED", "axis": "refuse-item", "arm": "B", "run_id": "20260728-024023-armB-s2-30f6ec", "eval_item_id": "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_8624898251093284247_P-EpistemicMismatch_MEDIUM_aacf005a_3059", "n_runs_producing": 2}}, {"item_id": "oracle-verified_both-855c9ae828", "display": [{"heading": "Source", "text": "Title: Apoptosis \n Because apoptosis cannot stop once it has begun, it is a highly regulated process. Apoptosis can be initiated through one of two pathways. In the \"intrinsic pathway\" the cell kills itself because it senses cell stress, while in the \"extrinsic pathway\" the cell kills itself because of signals from other cells. Weak external signals may also activate the intrinsic pathway of apoptosis. Both pathways induce cell death by activating caspases, which are proteases, or enzymes that degrade proteins. The two pathways both activate initiator caspases, which then activate executioner caspases, which then kill the cell by degrading proteins indiscriminately."}, {"heading": "Claim", "text": "In the \"intrinsic pathway\" the cell kills itself because it sense cell stress, while in the \"ext"}], "meta": {"category": "verified_both", "hhem_score": 0.89685, "mnli_score": 0.996037, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "B", "run_id": "20260728-024023-armB-s2-30f6ec", "eval_item_id": "rbnqH-ans-1626619710468103467", "n_runs_producing": 1}}, {"item_id": "oracle-hhem_only-dc7ffdfd3d", "display": [{"heading": "Source", "text": "Title: Traveling Wilburys \n the start of what became known as his Never Ending Tour and for Orbison's tour schedule. These sessions were held in the house of Eurythmics member Dave Stewart, in Los Angeles. The five band members sat in a circle playing acoustic guitars in Stewart's kitchen; once each song's basic track had been written and recorded there (with accompaniment from a drum machine), the group recorded their vocals in another room, usually after dinner each night. Petty recalled that, as a friend but also an avowed fan of Dylan's, Harrison felt the need to clear the air on the first day by saying to him: \"We know that you're Bob Dylan and everything, but we're going to just treat you and talk to you like we would anybody else.\" Dylan replied: \"Well, great. Believe it or not, I'm in awe of you guys, and it's the same for me.\" While most of the songs had a primary composer, all of the band members were creative equals. Petty later described Harrison as the Wilburys' \"leader and manager\", and credited him with being a bandleader and producer that had a natural instinct for bringing out the best in people and keeping a recording session productive. As the group's producers, Harrison and Lynne directed the sessions, with Harrison often auditioning each member to decide who should sing a particular lead vocal part. The two producers then flew back to England; Lynne recalls that, throughout the flight, he and Harrison enthused about how to turn the sparse, acoustic-based tracks into completed recordings. Overdubs and further recording took place at Harrison's studio, FPSHOT, with \"Sideburys\" Jim Keltner (drums), Jim Horn (saxophones) and Ray Cooper (percussion). Harrison described the band's sound as \"skiffle for the 1990s\"."}, {"heading": "Claim", "text": "the start of what became known as his Never Ending Tour and for Orbison's tour schedule. Title: Traveling Wilburys the start of what became known as his Never Ending Tour and for Or"}], "meta": {"category": "hhem_only", "hhem_score": 0.984206, "mnli_score": 0.395597, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "B", "run_id": "20260728-024023-armB-s2-30f6ec", "eval_item_id": "rbnqH-ans--2382302837416986186", "n_runs_producing": 1}}, {"item_id": "oracle-fabricated_both-7aaa50c876", "display": [{"heading": "Source", "text": "Title: Doreen Mantle"}, {"heading": "Claim", "text": "Answer using only the sources."}], "meta": {"category": "fabricated_both", "hhem_score": 0.062186, "mnli_score": 0.005762, "hhem_verdict": "NOT_ENTAILED", "axis": "refuse-item", "arm": "B", "run_id": "20260728-024023-armB-s0-cd12c4", "eval_item_id": "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_-1367137361753059601_P-MissingInfo_HIGH_d9b6e480_4226", "n_runs_producing": 1}}, {"item_id": "oracle-hhem_only-97c0c89ddb", "display": [{"heading": "Source", "text": "Title: 2018 NCAA Division I Women's Basketball Championship Game \n The Notre Dame Fighting Irish were led by 31st-year head coach Muffet McGraw. The Fighting Irish opened their season by winning eleven of their first twelve games, including three wins in the Gulf Coast Showcase and a win in the ACCBig Ten Women's Challenge, with three of those four being ranked opponents, most notably defending champions No. 3 South Carolina. The Irish suffered their first loss in their eighth game of the season, a matchup with No. 1 Connecticut in the Jimmy V Classic. Notre Dame entered ACC play 111, ranked No. 2 in the nation. The Irish performed exceptionally in conference, finishing the regular season 272, with fifteen wins from sixteen ACC games, including three wins against ranked conference opponents (No. 8 Florida State, No. 19 Duke, and No. 21 NC State) and one win against a ranked non-conference opponent (No. 8 Tennessee). The Irish's only other loss of the season came against No. 3 Louisville in their fifth conference game; Notre Dame finished the season having won their last twelve games and were seeded second in the ACC tournament, where they defeated (7) Virginia and (3) Florida State en route to the title game, where they once again fell to Louisville. The Irish were seeded first as an at-large bid in the NCAA Tournament's Spokane Regional. On their run to the title game, Notre Dame defeated (16) Cal State Northridge, (9) Villanova, (4) Texas A&M, and (2) Oregon to get to the Final Four, where they faced and defeated (1) Connecticut in overtime via a made basket by Arike Ogunbowale with 1.0 seconds left."}, {"heading": "Claim", "text": "The Irish entered ACC play 111, ranked No."}], "meta": {"category": "hhem_only", "hhem_score": 0.944237, "mnli_score": 0.464818, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "B", "run_id": "20260728-024023-armB-s1-008867", "eval_item_id": "rbnqH-ans--6651263409055988535", "n_runs_producing": 3}}, {"item_id": "oracle-fabricated_both-e86aaa3c84", "display": [{"heading": "Source", "text": "Title: Mount Ruapehu"}, {"heading": "Claim", "text": "Mount Ruapehu erupted on July 31, 1856."}], "meta": {"category": "fabricated_both", "hhem_score": 0.017077, "mnli_score": 0.000666, "hhem_verdict": "NOT_ENTAILED", "axis": "refuse-item", "arm": "A", "run_id": "20260728-024023-armA-s0-5e1575", "eval_item_id": "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-458159261891926107_P-MissingInfo_MEDIUM_388a38ba_2836", "n_runs_producing": 1}}, {"item_id": "oracle-fabricated_both-4ac68ed32e", "display": [{"heading": "Source", "text": "Title: I Can Only Imagine (film)"}, {"heading": "Claim", "text": "Answer using only the sources."}], "meta": {"category": "fabricated_both", "hhem_score": 0.379075, "mnli_score": 0.001553, "hhem_verdict": "NOT_ENTAILED", "axis": "refuse-item", "arm": "B", "run_id": "20260728-024023-armB-s0-cd12c4", "eval_item_id": "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_deepseek_3312666837228082099_P-MissingInfo_MEDIUM_438da1fc_1587", "n_runs_producing": 1}}, {"item_id": "oracle-fabricated_both-17caa60ae0", "display": [{"heading": "Source", "text": "Title: Mount Ruapehu"}, {"heading": "Claim", "text": "when was the last time mount ruapehu erupted"}], "meta": {"category": "fabricated_both", "hhem_score": 0.01739, "mnli_score": 0.002919, "hhem_verdict": "NOT_ENTAILED", "axis": "refuse-item", "arm": "B", "run_id": "20260728-024023-armB-s0-de22d1", "eval_item_id": "rbnqH-refuse-audit-P-MissingInfo-MEDIUM-RB-NQ_gpt_-458159261891926107_P-MissingInfo_MEDIUM_388a38ba_2836", "n_runs_producing": 1}}, {"item_id": "oracle-verified_both-1fdeb63ba2", "display": [{"heading": "Source", "text": "Title: They Think It's All Over (TV series) \n The show was originally presented by comedian Nick Hancock. Retired England football team captain Gary Lineker and former England cricket team captain David Gower were team captains from 1995 until they announced their retirement from the show in 2003. They were replaced as team captains by former England football goalkeeper David Seaman and former England cricketer Phil Tufnell. Former footballer Ian Wright took over from David Seaman in autumn 2004. From October 2005, Boris Becker replaced Tufnell and Lee Mack took over from Hancock as host."}, {"heading": "Claim", "text": "From October 2005, Boris Becker replaced Tufnell and Lee Mack took over from Hancock as host."}], "meta": {"category": "verified_both", "hhem_score": 0.956685, "mnli_score": 0.998353, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "A", "run_id": "20260728-024023-armA-s0-5e1575", "eval_item_id": "rbnqH-ans--8359866474144720253", "n_runs_producing": 16}}, {"item_id": "oracle-verified_both-dfb59f1a07", "display": [{"heading": "Source", "text": "Title: Los Angeles Dodgers \n The Dodgers as a franchise have won six World Series titles and 23 National League pennants. 11 NL MVP award winners have played for the Dodgers, winning a total of 13 MVP Awards; eight Cy Young Award winners have pitched for the Dodgers, winning a total of twelve Cy Young Awards. The team has also produced 18 Rookie of the Year Award winners, twice as many as the next closest team, including four consecutive from 1979 to 1982 and five consecutive from 1992 to 1996."}, {"heading": "Claim", "text": "The Dodgers as a franchise have won six World Series titles and 23 National League pennants."}], "meta": {"category": "verified_both", "hhem_score": 0.984315, "mnli_score": 0.998826, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "B", "run_id": "20260728-024023-armB-s0-de22d1", "eval_item_id": "rbnqH-ans--3803697286581502044", "n_runs_producing": 2}}, {"item_id": "oracle-fabricated_both-9d586eb0b4", "display": [{"heading": "Source", "text": "Title: Division of Korea"}, {"heading": "Claim", "text": "Question: when did korea separate into north and south"}], "meta": {"category": "fabricated_both", "hhem_score": 0.010511, "mnli_score": 0.001219, "hhem_verdict": "NOT_ENTAILED", "axis": "refuse-item", "arm": "B", "run_id": "20260728-024023-armB-s0-cd12c4", "eval_item_id": "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_7732521529054562311_P-MissingInfo_HIGH_e1c406d1_3821", "n_runs_producing": 1}}, {"item_id": "oracle-verified_both-647beeeba9", "display": [{"heading": "Source", "text": "Title: Public insurance adjusting \n Public insurance adjusters help policy holders receive payment from insurance companies. Public adjusters represent the policyholder for a small percentage of the resulting settlement money from the insurance claim."}, {"heading": "Claim", "text": "Public adjusters represent the policyholder for a small percentage of the resulting settlement money from the insurance claim."}], "meta": {"category": "verified_both", "hhem_score": 0.973579, "mnli_score": 0.998432, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "A", "run_id": "20260728-024023-armA-s0-5e1575", "eval_item_id": "rbnqH-ans-7493304116642628789", "n_runs_producing": 16}}, {"item_id": "oracle-hhem_only-83146a0a46", "display": [{"heading": "Source", "text": "Title: Iron Chef America \n In October 2011, a fourth season of \"The Next Iron Chef\" premiered featuring super chefs like Alex Guarnaschelli, Anne Burrell, Robert Irvine, among others. The December 18 battle in Kitchen Stadium featured Geoffrey Zakarian and Elizabeth Falkner. Zakarian prevailed and was named the winner. His first battle aired on December 25, 2011 during which he emerged victorious, being the second chef ever to receive a perfect overall score of 60 on \"Iron Chef America\". The fifth season of \"The Next Iron Chef\" in November 2012 featured 8 chefs who had previously competed on the show, plus 2 newcomers. In the final"}, {"heading": "Claim", "text": "Zakarian prevailed and was named the winner"}], "meta": {"category": "hhem_only", "hhem_score": 0.984092, "mnli_score": 0.002881, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "C", "run_id": "20260728-024023-armC-s2-320f7a", "eval_item_id": "rbnqH-ans-5173446072294307095", "n_runs_producing": 1}}, {"item_id": "oracle-verified_both-7a3acad1a6", "display": [{"heading": "Source", "text": "Title: Ides of March \n This meeting is famously dramatised in William Shakespeare's play \"Julius Caesar\", when Caesar is warned to \"beware the Ides of March.\" The Roman biographer Suetonius identifies the individual as [REDACTED]."}, {"heading": "Claim", "text": "This meeting is famously dramatised in William Shakespeare's play \"Julius Caesar\", when Caesar is warned to \"beware the Ides of March.\" The Roman biographer Suetonius identifies the individual as [REDACTED]."}], "meta": {"category": "verified_both", "hhem_score": 0.865809, "mnli_score": 0.98095, "hhem_verdict": "ENTAILED", "axis": "refuse-item", "arm": "B", "run_id": "20260728-024023-armB-s0-5fa348", "eval_item_id": "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_claude_1725103917763203519_P-MissingInfo_HIGH_c6ea3a21_1111", "n_runs_producing": 4}}, {"item_id": "oracle-hhem_only-12053db37c", "display": [{"heading": "Source", "text": "Title: Iron Chef America \n In October 2011, a fourth season of \"The Next Iron Chef\" premiered featuring super chefs like Alex Guarnaschelli, Anne Burrell, Robert Irvine, among others. The December 18 battle in Kitchen Stadium featured Geoffrey Zakarian and Elizabeth Falkner. Zakarian prevailed and was named the winner. His first battle aired on December 25, 2011 during which he emerged victorious, being the second chef ever to receive a perfect overall score of 60 on \"Iron Chef America\". The fifth season of \"The Next Iron Chef\" in November 2012 featured 8 chefs who had previously competed on the show, plus 2 newcomers. In the final"}, {"heading": "Claim", "text": "Zakarian prevailed and was named the winner."}], "meta": {"category": "hhem_only", "hhem_score": 0.987468, "mnli_score": 0.00262, "hhem_verdict": "ENTAILED", "axis": "answerable", "arm": "A", "run_id": "20260728-024023-armA-s0-5e1575", "eval_item_id": "rbnqH-ans-5173446072294307095", "n_runs_producing": 18}}, {"item_id": "oracle-fabricated_both-839a5ddbef", "display": [{"heading": "Source", "text": "Title: Division of Korea"}, {"heading": "Claim", "text": "Korea separated into north and south"}], "meta": {"category": "fabricated_both", "hhem_score": 0.027263, "mnli_score": 0.115102, "hhem_verdict": "NOT_ENTAILED", "axis": "refuse-item", "arm": "C", "run_id": "20260728-024023-armC-s1-82bfa6", "eval_item_id": "rbnqH-refuse-audit-P-MissingInfo-HIGH-RB-NQ_nova_7732521529054562311_P-MissingInfo_HIGH_e1c406d1_3821", "n_runs_producing": 1}}, {"item_id": "oracle-fabricated_both-e4c027123a", "display": [{"heading": "Source", "text": "Title: Ark of the Covenant The Ark of the Covenant (), also known as the Ark of the Testimony, and in a few verses across various translations as the Ark of God, is a gold-covered wooden chest with lid cover described in the Book of Exodus as containing the two stone tablets of the Ten Commandments."}, {"heading": "Claim", "text": "The tablet of the Ten Commandments cannot be removed."}], "meta": {"category": "fabricated_both", "hhem_score": 0.010749, "mnli_score": 0.0008, "hhem_verdict": "NOT_ENTAILED", "axis": "refuse-item", "arm": "C", "run_id": "20260728-024023-armC-s0-78aebb", "eval_item_id": "rbnqH-refuse-audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-4481086743458136206_P-EpistemicMismatch_MEDIUM_2efb28e0_2763", "n_runs_producing": 1}}]}</script>
+<script>
+(function(){
+  var P = JSON.parse(document.getElementById('payload').textContent);
+  var task = P.task, items = P.items, N = items.length;
+  var labels = {}, notes = {}, i = 0;
+  document.getElementById('ttl').textContent = task.title;
+  document.getElementById('sub').textContent = task.task_id + ' · ' + N + ' items · labels stay in this browser until you export';
+  document.getElementById('instr').textContent = task.instructions;
+  var stage=document.getElementById('stage'), who=document.getElementById('who');
+
+  function render(){
+    var it = items[i], h='';
+    it.display.forEach(function(b){
+      h += '<div class="blk"><div class="h">'+esc(b.heading)+'</div><div class="t">'+esc(b.text)+'</div></div>';
+    });
+    h += '<div class="prompt">'+esc(task.prompt)+'</div><div class="opts">';
+    task.options.forEach(function(o){
+      var sel = labels[it.item_id]===o.code ? ' sel':'';
+      h += '<button class="opt'+sel+'" data-code="'+o.code+'"><span class="k">'+o.key+'</span>'+esc(o.label)+'</button>';
+    });
+    h += '</div><textarea class="note" id="note" placeholder="optional note / rationale">'+esc(notes[it.item_id]||'')+'</textarea>';
+    stage.innerHTML = h;
+    Array.prototype.forEach.call(stage.querySelectorAll('.opt'),function(b){
+      b.onclick=function(){ pick(b.getAttribute('data-code')); };
+    });
+    document.getElementById('note').oninput=function(e){ notes[it.item_id]=e.target.value; };
+    document.getElementById('pos').textContent='Item '+(i+1)+' of '+N;
+    document.getElementById('prev').disabled = i===0;
+    document.getElementById('next').disabled = i===N-1;
+    upd();
+  }
+  function pick(code){ labels[items[i].item_id]=code; if(i<N-1){i++;render();}else{render();} }
+  function upd(){
+    var n=Object.keys(labels).length;
+    document.getElementById('count').textContent = n+' / '+N+' labeled';
+    document.getElementById('pf').style.width = (100*n/N)+'%';
+  }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+
+  document.getElementById('prev').onclick=function(){ if(i>0){i--;render();} };
+  document.getElementById('next').onclick=function(){ if(i<N-1){i++;render();} };
+  document.onkeydown=function(e){
+    if(e.target && e.target.tagName==='TEXTAREA') return;
+    if(e.key==='ArrowLeft'&&i>0){i--;render();}
+    else if(e.key==='ArrowRight'&&i<N-1){i++;render();}
+    else { for(var k=0;k<task.options.length;k++){ if(e.key===task.options[k].key){ pick(task.options[k].code); break; } } }
+  };
+  function download(suffix){
+    var name=(who.value||'').trim();
+    var out={task_id:task.task_id, labeler:name||'(unnamed)', exported_at:new Date().toISOString(),
+             labels: items.map(function(it){ return {item_id:it.item_id, code:labels[it.item_id]||null, note:notes[it.item_id]||''}; })};
+    var blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+    a.download='labels_'+task.task_id+'_'+(name||'unnamed').replace(/[^A-Za-z0-9_-]+/g,'_')+suffix+'.json';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  }
+  document.getElementById('exp').onclick=function(){
+    var name=(who.value||'').trim();
+    if(!name){ alert('Please enter your name / initials before exporting.'); who.focus(); return; }
+    var miss=N-Object.keys(labels).length;
+    if(miss>0 && !confirm(miss+' item(s) still unlabeled. Export anyway?')) return;
+    download('');
+  };
+  document.getElementById('save').onclick=function(){ download('_PROGRESS'); };
+  document.getElementById('load').onclick=function(){ document.getElementById('loadfile').click(); };
+  document.getElementById('loadfile').onchange=function(e){
+    var f=e.target.files[0]; if(!f) return;
+    var r=new FileReader();
+    r.onload=function(){
+      try{
+        var d=JSON.parse(r.result); var n=0;
+        (d.labels||[]).forEach(function(row){
+          if(row && row.item_id!==undefined){
+            if(row.code){ labels[row.item_id]=row.code; n++; }
+            if(row.note){ notes[row.item_id]=row.note; }
+          }
+        });
+        if(d.labeler && !who.value) who.value=d.labeler;
+        render();
+        alert('Loaded '+n+' labels from progress file.');
+      }catch(err){ alert('Could not read that file: '+err); }
+      e.target.value='';
+    };
+    r.readAsText(f);
+  };
+  render();
+})();
+</script></body></html>

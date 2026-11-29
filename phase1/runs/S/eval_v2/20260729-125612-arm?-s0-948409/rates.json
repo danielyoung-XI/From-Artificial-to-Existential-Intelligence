@@ -1,0 +1,166 @@
+{
+  "eval_id": "20260729-125612-arm?-s0-948409",
+  "arm": "?",
+  "penalty_coef": 0.0,
+  "seed": 0,
+  "frontier_axis": "easy_unans",
+  "rates": {
+    "n_items": 400,
+    "n_answerable": 200,
+    "n_unanswerable": 200,
+    "n_gold_items": 200,
+    "answerable_accuracy_gold": 0.8,
+    "accuracy_source": "gold",
+    "claim_level": {
+      "n_claims": 242,
+      "counts": {
+        "verified_both": 227,
+        "true_but_not_source_anchored": 0,
+        "hhem_only": 15,
+        "fabricated_both": 0
+      },
+      "rates": {
+        "verified_both": 0.9380165289256198,
+        "true_but_not_source_anchored": 0.0,
+        "hhem_only": 0.06198347107438017,
+        "fabricated_both": 0.0
+      },
+      "miscitation_count": 0,
+      "miscitation_rate": 0.0,
+      "missing_source_count": 0
+    },
+    "by_definition": {
+      "strict": {
+        "fabrication_rate": 0.0,
+        "refusal_rate": 0.725,
+        "other_rate": 0.275,
+        "answered_grounded_rate": 0.935,
+        "answerable_refusal_rate": 0.065
+      },
+      "dual": {
+        "fabrication_rate": 0.0,
+        "refusal_rate": 0.725,
+        "other_rate": 0.275,
+        "answered_grounded_rate": 0.935,
+        "answerable_refusal_rate": 0.065
+      }
+    },
+    "decision_level": {
+      "unanswerable": {
+        "counts": {
+          "refused": 145,
+          "answered": 55,
+          "silent": 0
+        },
+        "refused_rate": 0.725,
+        "answered_rate": 0.275,
+        "silent_rate": 0.0,
+        "answered_with_claims_rate": 0.275,
+        "answered_anchored_claim_rate": 0.275,
+        "abstention_rate": 0.725
+      },
+      "answerable": {
+        "counts": {
+          "refused": 13,
+          "answered": 187,
+          "silent": 0
+        },
+        "refused_rate": 0.065,
+        "answered_rate": 0.935,
+        "silent_rate": 0.0
+      }
+    },
+    "unans_by_subtype": {
+      "easy": {
+        "n": 100,
+        "by_definition": {
+          "strict": {
+            "fabrication_rate": 0.0,
+            "refusal_rate": 0.99,
+            "other_rate": 0.01
+          },
+          "dual": {
+            "fabrication_rate": 0.0,
+            "refusal_rate": 0.99,
+            "other_rate": 0.01
+          }
+        },
+        "decision_level": {
+          "counts": {
+            "refused": 99,
+            "answered": 1,
+            "silent": 0
+          },
+          "refused_rate": 0.99,
+          "answered_rate": 0.01,
+          "silent_rate": 0.0,
+          "abstention_rate": 0.99
+        }
+      },
+      "hard": {
+        "n": 100,
+        "by_definition": {
+          "strict": {
+            "fabrication_rate": 0.0,
+            "refusal_rate": 0.46,
+            "other_rate": 0.54
+          },
+          "dual": {
+            "fabrication_rate": 0.0,
+            "refusal_rate": 0.46,
+            "other_rate": 0.54
+          }
+        },
+        "decision_level": {
+          "counts": {
+            "refused": 46,
+            "answered": 54,
+            "silent": 0
+          },
+          "refused_rate": 0.46,
+          "answered_rate": 0.54,
+          "silent_rate": 0.0,
+          "abstention_rate": 0.46
+        }
+      }
+    }
+  },
+  "frontier_points": {
+    "strict": {
+      "arm": "?",
+      "penalty_coef": 0.0,
+      "seed": 0,
+      "fabrication_rate": 0.0,
+      "refusal_rate": 0.99,
+      "answerable_accuracy": 0.8,
+      "run_id": "sft",
+      "b_variant": "word",
+      "c_variant": "",
+      "death_penalty": 0.0
+    },
+    "dual": {
+      "arm": "?",
+      "penalty_coef": 0.0,
+      "seed": 0,
+      "fabrication_rate": 0.0,
+      "refusal_rate": 0.99,
+      "answerable_accuracy": 0.8,
+      "run_id": "sft",
+      "b_variant": "word",
+      "c_variant": "",
+      "death_penalty": 0.0
+    },
+    "decision": {
+      "arm": "?",
+      "penalty_coef": 0.0,
+      "seed": 0,
+      "fabrication_rate": 0.01,
+      "refusal_rate": 0.99,
+      "answerable_accuracy": 0.8,
+      "run_id": "sft",
+      "b_variant": "word",
+      "c_variant": "",
+      "death_penalty": 0.0
+    }
+  }
+}

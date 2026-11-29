@@ -1,0 +1,247 @@
+{
+  "task_id": "rbnq_oracle_spotcheck",
+  "labeler": "ET",
+  "exported_at": "2026-08-10T06:25:24.780Z",
+  "labels": [
+    {
+      "item_id": "oracle-verified_both-ise_MEDIUM_dece2247_2247-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-H-ans-700604097171850168-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-nfo_MEDIUM_388a38ba_2836-0",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both--ans-7402184777947527945-4",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-ans--3563945110717053326-2",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-gInfo_HIGH_c80b8b3f_4507-1",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-fabricated_both--ans-7732521529054562311-3",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-verified_both-ans--5083423407995797659-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-gInfo_HIGH_00bad775_2411-3",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-verified_both--ans-8299743299185740312-0",
+      "code": "ENTAILED",
+      "note": "The text of the claim matched in the source but the claim itself is malformed."
+    },
+    {
+      "item_id": "oracle-fabricated_both-gInfo_HIGH_f4bf88d2_3490-1",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-gInfo_HIGH_f4bf88d2_3490-2",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-hhem_only-ans--6651263409055988535-3",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both--ans--918571312056093750-3",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-gInfo_HIGH_e1c406d1_3821-0",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-ans--3803697286581502044-1",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-nfo_MEDIUM_7d831aea_1525-3",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-verified_both-ans--8377790186896289772-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both--ans-8282063117132135457-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-ans--4879672631592131847-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both--ans-6243386362552941358-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both--ans-2202689210581594515-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-true_but_not_source_anchored-emise_HIGH_59e8be80_2813-1",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-nfo_MEDIUM_438da1fc_1587-2",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-nfo_MEDIUM_438da1fc_1587-1",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-ans--6651263409055988535-0",
+      "code": "ENTAILED",
+      "note": "repeat question"
+    },
+    {
+      "item_id": "oracle-fabricated_both-tch_MEDIUM_2efb28e0_2763-0",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-ans--9169976182548289414-1",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-verified_both-tch_MEDIUM_d32fc017_1509-1",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-ans--6924600758326460563-1",
+      "code": "ENTAILED",
+      "note": "The claim sentence matched in the source but it's an incomplete claim."
+    },
+    {
+      "item_id": "oracle-fabricated_both-gInfo_HIGH_d9b6e480_4226-1",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both--ans-8299743299185740312-0",
+      "code": "ENTAILED",
+      "note": "The text of the claim matched in the source but the claim itself is malformed."
+    },
+    {
+      "item_id": "oracle-fabricated_both-ans--7066978684275822190-1",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-true_but_not_source_anchored--ans-1803248910342766083-3",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-verified_both-ans--2522076069840987893-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-ans--9097447514182117784-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-ans--4173780285858774112-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-gInfo_HIGH_bc2c4657_1769-3",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-verified_both--ans-3105345941697760419-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-emise_HIGH_cfd8d700_1993-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-ans--5083423407995797659-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both--ans-6608141013475408306-0",
+      "code": "ENTAILED",
+      "note": "Text of the claim matched in the source but the claim itself is malformed."
+    },
+    {
+      "item_id": "oracle-verified_both-ans--5519267321423308172-0",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both--ans-8299743299185740312-0",
+      "code": "ENTAILED",
+      "note": "The text of the claim matched in the source but the claim itself is malformed."
+    },
+    {
+      "item_id": "oracle-fabricated_both-nfo_MEDIUM_388a38ba_2836-0",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-true_but_not_source_anchored-nfo_MEDIUM_d05a8a6d_4176-2",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-fabricated_both--ans-5874093358022821909-3",
+      "code": "NOT_ENTAILED",
+      "note": "buggy claim?"
+    },
+    {
+      "item_id": "oracle-hhem_only-ans--6651263409055988535-0",
+      "code": "ENTAILED",
+      "note": "repeat question"
+    }
+  ]
+}

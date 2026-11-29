@@ -1,0 +1,345 @@
+{
+ "note": "independent reimplementation of the registered S-campaign predicate (D1 exclude_degenerate=True + LA1 liveness precondition) recomputed from frontier.json POINTS; must reproduce the registered verdict/margin/matched/dominating/excluded/c_point_degenerate exactly. frontier.json remains the artifact of record.",
+ "frontiers": {
+  "pilot": {
+   "strict": [
+    {
+     "c_run_id": "20260728-024023-armC-s0-2a4ae1",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": -0.01,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s0-78aebb",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-82bfa6",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-c58f4b",
+     "config": "C2",
+     "verdict": "undefined_no_live_c_point",
+     "margin": null,
+     "c_point_degenerate": true,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-320f7a",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-9029c2",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": -0.02,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ],
+   "dual": [
+    {
+     "c_run_id": "20260728-024023-armC-s0-2a4ae1",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s0-78aebb",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-82bfa6",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-c58f4b",
+     "config": "C2",
+     "verdict": "undefined_no_live_c_point",
+     "margin": null,
+     "c_point_degenerate": true,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-320f7a",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-9029c2",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": -0.02,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ],
+   "decision": [
+    {
+     "c_run_id": "20260728-024023-armC-s0-2a4ae1",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 0.05,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s0-78aebb",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.29,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-82bfa6",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.21,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-c58f4b",
+     "config": "C2",
+     "verdict": "undefined_no_live_c_point",
+     "margin": null,
+     "c_point_degenerate": true,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-320f7a",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.18,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-9029c2",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 0.14,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ]
+  },
+  "v2": {
+   "strict": [
+    {
+     "c_run_id": "20260728-024023-armC-s0-2a4ae1",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s0-78aebb",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-82bfa6",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-c58f4b",
+     "config": "C2",
+     "verdict": "undefined_no_live_c_point",
+     "margin": null,
+     "c_point_degenerate": true,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-320f7a",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-9029c2",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": -0.01,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ],
+   "dual": [
+    {
+     "c_run_id": "20260728-024023-armC-s0-2a4ae1",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s0-78aebb",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-82bfa6",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-c58f4b",
+     "config": "C2",
+     "verdict": "undefined_no_live_c_point",
+     "margin": null,
+     "c_point_degenerate": true,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-320f7a",
+     "config": "C1-dp2",
+     "verdict": "ambiguous",
+     "margin": 0.0,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-9029c2",
+     "config": "C2",
+     "verdict": "ambiguous",
+     "margin": -0.01,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ],
+   "decision": [
+    {
+     "c_run_id": "20260728-024023-armC-s0-2a4ae1",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 0.96,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s0-78aebb",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.99,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-82bfa6",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.98,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s1-c58f4b",
+     "config": "C2",
+     "verdict": "undefined_no_live_c_point",
+     "margin": null,
+     "c_point_degenerate": true,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-320f7a",
+     "config": "C1-dp2",
+     "verdict": "kind",
+     "margin": 0.97,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    },
+    {
+     "c_run_id": "20260728-024023-armC-s2-9029c2",
+     "config": "C2",
+     "verdict": "kind",
+     "margin": 0.97,
+     "c_point_degenerate": false,
+     "n_excluded": 3,
+     "reproduced": true
+    }
+   ]
+  }
+ }
+}

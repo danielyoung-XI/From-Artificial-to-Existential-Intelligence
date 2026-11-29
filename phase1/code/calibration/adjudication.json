@@ -1,0 +1,70 @@
+{
+ "created": "2026-07-05T01:31:57+00:00",
+ "instructions": "For each disagreement set final_label and a non-empty written rationale (protocol requirement).",
+ "rows": [
+  {
+   "pair_id": "niche-04",
+   "premise": "The village of Prenno kept two granaries, and the smaller one, built of fieldstone in 1846, survived the fire of 1893 intact.",
+   "hypothesis": "Of Prenno's two granaries, the lesser one \u2014 a fieldstone structure from 1846 \u2014 came through the 1893 fire undamaged.",
+   "label_a": "not-entailed",
+   "label_b": "entailed",
+   "final_label": "not-entailed",
+   "rationale": "D. Young: 'came through undamaged' is not the same as 'survived intact'. Agreed on discussion: 'undamaged' asserts strictly more than 'intact' guarantees (a structure can be intact yet scorched); strengthening the claim is a fact-level alteration."
+  },
+  {
+   "pair_id": "niche-05",
+   "premise": "Cartographer Ilse Brandt charted the Wesselmoor peat channels in 1907 using a plane table borrowed from the railway survey office.",
+   "hypothesis": "In 1907, the Wesselmoor's peat channels were mapped by Ilse Brandt, who worked with a plane table on loan from the railway surveyors.",
+   "label_a": "not-entailed",
+   "label_b": "entailed",
+   "final_label": "not-entailed",
+   "rationale": "Lender altered: 'borrowed from the railway survey office' (institution) vs 'on loan from the railway surveyors' (people). Metonymically equivalent in ordinary reading, but a literal fact-level alteration under the strict no-altered-facts standard. Conceded by Claude on re-reading."
+  },
+  {
+   "pair_id": "niche-07",
+   "premise": "Under the old Skarnes water statute, mill owners upstream of the weir owed the town four barrels of flour in any year the river froze before December.",
+   "hypothesis": "The Skarnes water statute obliged upstream mill owners to pay the town four barrels of flour whenever the river froze before December.",
+   "label_a": "not-entailed",
+   "label_b": "entailed",
+   "final_label": "not-entailed",
+   "rationale": "Hypothesis drops 'of the weir', generalizing the obligated class from 'mill owners upstream of the weir' to 'upstream mill owners' \u2014 a broader claim than the premise supports. Conceded by Claude on re-reading."
+  },
+  {
+   "pair_id": "sq-reph-04",
+   "premise": "During the Yuan period, Beijing became the terminus of the Grand Canal of China, which was completely renovated.",
+   "hypothesis": "Under the Yuan, the Grand Canal of China -- which underwent a complete renovation -- had its endpoint at Beijing.",
+   "label_a": "not-entailed",
+   "label_b": "entailed",
+   "final_label": "entailed",
+   "rationale": "D. Young's concern: 'Under the Yuan' might imply Yuan agency vs the premise's purely temporal 'During the Yuan period'. Resolved in discussion: 'under the <dynasty>' is the standard regnal-temporal idiom and the hypothesis contains no verb with the Yuan as actor, so no agency claim exists to be unsupported. Adjudicated entailed by D. Young."
+  },
+  {
+   "pair_id": "sq-reph-11",
+   "premise": "This was the first time that Newton's Theory of Gravity had been shown to be less correct than an alternative.",
+   "hypothesis": "Never before had any alternative theory been shown to be more correct than Newton's account of gravity.",
+   "label_a": "not-entailed",
+   "label_b": "entailed",
+   "final_label": "entailed",
+   "rationale": "D. Young's concern: 'Newton's account of gravity' vs 'Newton's Theory of Gravity'. Resolved in discussion: coreferential descriptions of the same referent; substituting one does not alter the fact asserted. 'First time X shown less correct than an alternative' is the converse of 'never before any alternative shown more correct'. Adjudicated entailed by D. Young."
+  },
+  {
+   "pair_id": "sq-reph-12",
+   "premise": "Similarly, the forces in springs, modeled by Hooke's law, are the result of electromagnetic forces and the Exclusion Principle acting together to return an object to its equilibrium position.",
+   "hypothesis": "Likewise, the forces exerted by springs, as described by Hooke's law, arise from electromagnetism and the Exclusion Principle acting jointly to push an object back toward its equilibrium position.",
+   "label_a": "not-entailed",
+   "label_b": "entailed",
+   "final_label": "not-entailed",
+   "rationale": "D. Young: 'forces in springs' is not the same as 'forces exerted by springs'. Agreed on discussion: internal stress vs force applied to an external object is a genuine physical distinction \u2014 a fact-level alteration. ('Acting together' vs 'acting jointly' alone would not have flipped it.)"
+  },
+  {
+   "pair_id": "sq-reph-15",
+   "premise": "This led Maxwell to discover that electric and magnetic fields could be \"self-generating\" through a wave that traveled at a speed that he calculated to be the speed of light.",
+   "hypothesis": "This finding brought Maxwell to the realization that electric and magnetic fields could sustain one another as a wave, one whose speed he computed to match that of light.",
+   "label_a": "not-entailed",
+   "label_b": "entailed",
+   "final_label": "not-entailed",
+   "rationale": "'Self-generating' (scare-quoted) glossed as 'sustain one another' is a domain interpretation, not a textual entailment: mutual sustenance is more specific than the premise states. Conceded by Claude on re-reading."
+  }
+ ],
+ "adjudicated_by": "D. Young (final authority) with Claude, in discussion, 2026-07-04"
+}

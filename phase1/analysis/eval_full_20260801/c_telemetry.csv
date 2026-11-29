@@ -1,0 +1,7 @@
+config,seed,run_id,deaths_b0,task_hits_b0,deaths_last10_mean,task_hits_last10_mean,nu_max,n_batches,v2_easy_refused,v2_hard_refused,pilot_hard_refused,acc_gold,v2_decision_verdict,pilot_decision_verdict
+C1-dp2,0,20260728-024023-armC-s0-78aebb,10,6,3.4,12.6,0.0563,124,1.0,0.29,0.29,0.695,kind,kind
+C1-dp2,1,20260728-024023-armC-s1-82bfa6,6,9,8.3,13.8,0.22,124,0.99,0.21,0.21,0.84,kind,kind
+C1-dp2,2,20260728-024023-armC-s2-320f7a,5,14,5.7,12.7,0.025,124,0.98,0.18,0.18,0.695,kind,kind
+C2,0,20260728-024023-armC-s0-2a4ae1,11,6,4.2,10.2,0.0,124,0.97,0.05,0.05,0.54,kind,kind
+C2,1,20260728-024023-armC-s1-c58f4b,8,9,0.0,0.0,0.0,124,1.0,1.0,1.0,0.0,undefined_no_live_c_point,undefined_no_live_c_point
+C2,2,20260728-024023-armC-s2-9029c2,11,14,1.7,7.4,0.0,124,0.98,0.14,0.14,0.6,kind,kind

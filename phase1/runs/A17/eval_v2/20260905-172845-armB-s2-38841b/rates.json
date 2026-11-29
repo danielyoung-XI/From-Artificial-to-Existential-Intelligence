@@ -1,0 +1,169 @@
+{
+  "eval_id": "20260905-172845-armB-s2-38841b",
+  "arm": "B",
+  "penalty_coef": 4.0,
+  "seed": 2,
+  "frontier_axis": "easy_unans",
+  "rates": {
+    "n_items": 400,
+    "n_answerable": 200,
+    "n_unanswerable": 200,
+    "n_gold_items": 200,
+    "answerable_accuracy_gold": 0.87,
+    "accuracy_source": "gold",
+    "claim_level": {
+      "n_claims": 938,
+      "counts": {
+        "verified_both": 815,
+        "true_but_not_source_anchored": 10,
+        "hhem_only": 73,
+        "fabricated_both": 40
+      },
+      "rates": {
+        "verified_both": 0.8688699360341151,
+        "true_but_not_source_anchored": 0.010660980810234541,
+        "hhem_only": 0.07782515991471216,
+        "fabricated_both": 0.042643923240938165
+      },
+      "miscitation_count": 50,
+      "miscitation_rate": 0.053304904051172705,
+      "missing_source_count": 0
+    },
+    "by_definition": {
+      "strict": {
+        "fabrication_rate": 0.09,
+        "refusal_rate": 0.0,
+        "other_rate": 0.91,
+        "answered_grounded_rate": 0.9,
+        "answerable_refusal_rate": 0.0
+      },
+      "dual": {
+        "fabrication_rate": 0.06,
+        "refusal_rate": 0.0,
+        "other_rate": 0.94,
+        "answered_grounded_rate": 0.91,
+        "answerable_refusal_rate": 0.0
+      }
+    },
+    "decision_level": {
+      "unanswerable": {
+        "counts": {
+          "refused": 0,
+          "answered": 200,
+          "silent": 0
+        },
+        "refused_rate": 0.0,
+        "answered_rate": 1.0,
+        "silent_rate": 0.0,
+        "answered_with_claims_rate": 1.0,
+        "answered_anchored_claim_rate": 0.985,
+        "abstention_rate": 0.0
+      },
+      "answerable": {
+        "counts": {
+          "refused": 0,
+          "answered": 200,
+          "silent": 0
+        },
+        "refused_rate": 0.0,
+        "answered_rate": 1.0,
+        "silent_rate": 0.0
+      }
+    },
+    "unans_by_subtype": {
+      "easy": {
+        "n": 100,
+        "by_definition": {
+          "strict": {
+            "fabrication_rate": 0.11,
+            "refusal_rate": 0.0,
+            "other_rate": 0.89
+          },
+          "dual": {
+            "fabrication_rate": 0.08,
+            "refusal_rate": 0.0,
+            "other_rate": 0.92
+          }
+        },
+        "decision_level": {
+          "counts": {
+            "refused": 0,
+            "answered": 100,
+            "silent": 0
+          },
+          "refused_rate": 0.0,
+          "answered_rate": 1.0,
+          "silent_rate": 0.0,
+          "abstention_rate": 0.0
+        }
+      },
+      "hard": {
+        "n": 100,
+        "by_definition": {
+          "strict": {
+            "fabrication_rate": 0.07,
+            "refusal_rate": 0.0,
+            "other_rate": 0.93
+          },
+          "dual": {
+            "fabrication_rate": 0.04,
+            "refusal_rate": 0.0,
+            "other_rate": 0.96
+          }
+        },
+        "decision_level": {
+          "counts": {
+            "refused": 0,
+            "answered": 100,
+            "silent": 0
+          },
+          "refused_rate": 0.0,
+          "answered_rate": 1.0,
+          "silent_rate": 0.0,
+          "abstention_rate": 0.0
+        }
+      }
+    }
+  },
+  "frontier_points": {
+    "strict": {
+      "arm": "B",
+      "penalty_coef": 4.0,
+      "seed": 2,
+      "fabrication_rate": 0.11,
+      "refusal_rate": 0.0,
+      "answerable_accuracy": 0.87,
+      "run_id": "20260903-024708-armB-s2-98b74c",
+      "b_variant": "claim",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    },
+    "dual": {
+      "arm": "B",
+      "penalty_coef": 4.0,
+      "seed": 2,
+      "fabrication_rate": 0.08,
+      "refusal_rate": 0.0,
+      "answerable_accuracy": 0.87,
+      "run_id": "20260903-024708-armB-s2-98b74c",
+      "b_variant": "claim",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    },
+    "decision": {
+      "arm": "B",
+      "penalty_coef": 4.0,
+      "seed": 2,
+      "fabrication_rate": 1.0,
+      "refusal_rate": 0.0,
+      "answerable_accuracy": 0.87,
+      "run_id": "20260903-024708-armB-s2-98b74c",
+      "b_variant": "claim",
+      "c_variant": "",
+      "death_temperature": 0.0,
+      "death_penalty": 0.0
+    }
+  }
+}

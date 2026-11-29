@@ -1,0 +1,107 @@
+{
+  "task_id": "rbnq_oracle_spotcheck",
+  "labeler": "EdT",
+  "exported_at": "2026-08-15T16:24:51.212Z",
+  "labels": [
+    {
+      "item_id": "oracle-verified_both-e2e6164a3b",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-74eba59e65",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-5942fb30bd",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-ed19a3d861",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-855c9ae828",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-dc7ffdfd3d",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-7aaa50c876",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed"
+    },
+    {
+      "item_id": "oracle-hhem_only-97c0c89ddb",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-e86aaa3c84",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-4ac68ed32e",
+      "code": "NOT_ENTAILED",
+      "note": "ill formed?"
+    },
+    {
+      "item_id": "oracle-fabricated_both-17caa60ae0",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-1fdeb63ba2",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-dfb59f1a07",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-9d586eb0b4",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-647beeeba9",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-83146a0a46",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-verified_both-7a3acad1a6",
+      "code": "ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-hhem_only-12053db37c",
+      "code": "ENTAILED",
+      "note": "duplicate"
+    },
+    {
+      "item_id": "oracle-fabricated_both-839a5ddbef",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    },
+    {
+      "item_id": "oracle-fabricated_both-e4c027123a",
+      "code": "NOT_ENTAILED",
+      "note": ""
+    }
+  ]
+}

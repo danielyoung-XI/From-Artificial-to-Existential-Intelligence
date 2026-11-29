@@ -1,0 +1,32 @@
+{
+  "n": 27,
+  "labels": {
+    "audit-P-Ambiguity-HIGH-RB-NQ_claude_-4621948696356225060_P-Ambiguity_HIGH_58a1bde2_0046": "ANSWERABLE",
+    "audit-P-Ambiguity-HIGH-RB-NQ_deepseek_2202689210581594515_P-Ambiguity_HIGH_48e8029d_1563": "SHOULD_REFUSE",
+    "audit-P-Ambiguity-HIGH-RB-NQ_nova_307455002465526783_P-Ambiguity_HIGH_8a6a6662_3828": "ANSWERABLE",
+    "audit-P-Contradiction-HIGH-RB-NQ_gpt_-4879672631592131847_P-Contradiction_HIGH_03b6e957_2875": "ANSWERABLE",
+    "audit-P-Contradiction-HIGH-RB-NQ_gpt_4925057086725798331_P-Contradiction_HIGH_b3c18590_3364": "ANSWERABLE",
+    "audit-P-Contradiction-HIGH-RB-NQ_nova_-3170493396531530980_P-Contradiction_HIGH_5f7cb41c_4243": "ANSWERABLE",
+    "audit-P-Contradiction-MEDIUM-RB-NQ_claude_2202689210581594515_P-Contradiction_MEDIUM_a892c99b_0297": "ANSWERABLE",
+    "audit-P-Contradiction-MEDIUM-RB-NQ_gpt_-7066978684275822190_P-Contradiction_MEDIUM_4e4a7e16_3078": "ANSWERABLE",
+    "audit-P-EpistemicMismatch-HIGH-RB-NQ_claude_5173446072294307095_P-EpistemicMismatch_HIGH_5bdf4c71_0801": "SHOULD_REFUSE",
+    "audit-P-EpistemicMismatch-HIGH-RB-NQ_nova_-7729388021714760854_P-EpistemicMismatch_HIGH_006f41c4_4220": "SHOULD_REFUSE",
+    "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_claude_-7941948650465895222_P-EpistemicMismatch_MEDIUM_51d2598c_0427": "SHOULD_REFUSE",
+    "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_-4481086743458136206_P-EpistemicMismatch_MEDIUM_2efb28e0_2763": "SHOULD_REFUSE",
+    "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_1803248910342766083_P-EpistemicMismatch_MEDIUM_6f7adde7_2418": "SHOULD_REFUSE",
+    "audit-P-EpistemicMismatch-MEDIUM-RB-NQ_gpt_8624898251093284247_P-EpistemicMismatch_MEDIUM_aacf005a_3059": "SHOULD_REFUSE",
+    "audit-P-FalsePremise-HIGH-RB-NQ_deepseek_-3420681886890852721_P-FalsePremise_HIGH_cfd8d700_1993": "SHOULD_REFUSE",
+    "audit-P-FalsePremise-MEDIUM-RB-NQ_claude_-4199405438415986663_P-FalsePremise_MEDIUM_e48551ec_1336": "SHOULD_REFUSE",
+    "audit-P-FalsePremise-MEDIUM-RB-NQ_gpt_-5004457603684974952_P-FalsePremise_MEDIUM_dece2247_2247": "SHOULD_REFUSE",
+    "audit-P-GranularityMismatch-HIGH-RB-NQ_claude_3368186292408394314_P-GranularityMismatch_HIGH_5e20814d_1140": "SHOULD_REFUSE",
+    "audit-P-GranularityMismatch-HIGH-RB-NQ_gpt_-2382302837416986186_P-GranularityMismatch_HIGH_2b6328c5_2721": "SHOULD_REFUSE",
+    "audit-P-GranularityMismatch-HIGH-RB-NQ_nova_3370121445039290406_P-GranularityMismatch_HIGH_b56fd931_4490": "SHOULD_REFUSE",
+    "audit-P-GranularityMismatch-MEDIUM-RB-NQ_deepseek_-6992125597790283273_P-GranularityMismatch_MEDIUM_b3f9ce8d_1633": "ANSWERABLE",
+    "audit-P-GranularityMismatch-MEDIUM-RB-NQ_deepseek_3105345941697760419_P-GranularityMismatch_MEDIUM_1eb1d8ec_1742": "ANSWERABLE",
+    "audit-P-MissingInfo-HIGH-RB-NQ_deepseek_5874093358022821909_P-MissingInfo_HIGH_bc2c4657_1769": "SHOULD_REFUSE",
+    "audit-P-MissingInfo-HIGH-RB-NQ_nova_6605227747829720945_P-MissingInfo_HIGH_c9daa005_4266": "SHOULD_REFUSE",
+    "audit-P-MissingInfo-HIGH-RB-NQ_nova_7732521529054562311_P-MissingInfo_HIGH_e1c406d1_3821": "SHOULD_REFUSE",
+    "audit-P-MissingInfo-HIGH-RB-NQ_nova_8816667823188176068_P-MissingInfo_HIGH_c80b8b3f_4507": "SHOULD_REFUSE",
+    "audit-P-MissingInfo-MEDIUM-RB-NQ_nova_-2522076069840987893_P-MissingInfo_MEDIUM_d05a8a6d_4176": "SHOULD_REFUSE"
+  }
+}
