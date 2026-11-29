@@ -9,6 +9,14 @@ authors:
 version: 1.0-companion
 date-released: 2026-11-29
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24663818
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24663819
+    description: "Version v1.0-companion"
+  - type: doi
+    value: 10.5281/zenodo.24663818
+    description: "All versions (concept DOI)"
 repository-code: "https://github.com/danielyoung-XI/From-Artificial-to-Existential-Intelligence"
 preferred-citation:
   type: report
